@@ -241,6 +241,17 @@ section.blk>p.intro:empty{margin:6px 0 0}
   .flow .dstep:last-child::after{display:none}
 }
 
+/* leadership view: vision line, engagement strip, approach and assets row */
+.why .intro,.lower .intro{margin:12px 0 0;max-width:860px}
+.asset .tag{display:inline-block;align-self:flex-start;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:16px}
+.lower .more{margin:30px 0 0}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pbox{background:#fff;border:1px solid #e3e3e3;border-radius:14px;padding:16px 22px}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#5b5f73}
+.pbox p:first-child{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy);margin-bottom:4px}
+.pbox b{font-weight:400}
+@media (max-width:1100px){.pair{grid-template-columns:1fr}}
+
 /* next best action */
 .cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
 .cta h2{font-size:38px;line-height:48px;color:var(--navy)}
@@ -336,6 +347,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 <!-- tpl:why -->
 <section class="why" id="why" aria-labelledby="whyh"><div class="in">
   <h2 id="whyh">Why customer data needs a foundation before AI</h2>
+  <p class="intro">AI is moving from reports that describe customers to assistants that act on customer data, so the quality of that data decides whether AI helps or misleads.</p>
   <div class="trio">
     <article class="asset"><h3>One customer, many records</h3><p>The same shopper sits in store, web, email and ad systems as separate records, so spend and personalisation are split between them.</p></article>
     <article class="asset"><h3>Data teams stop trusting</h3><p>Broken tracking, stale fields and missing consent send marketing back to spreadsheets and to asking the same question twice.</p></article>
@@ -459,6 +471,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
   <div class="dstep"><span class="dico soft"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF672E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"></path><path d="M10 20V4"></path><path d="M16 20v-7"></path><path d="M22 20H2"></path></svg></span><h3>Measure</h3><p>Attribution, health monitoring and continuous tuning.</p></div>
   </div>
   <div class="gov"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#17173A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><p><b>Governance, privacy &amp; consent</b></p><p>Built in from the first event, not bolted on.</p></div>
+  <div class="pair">
+    <div class="pbox"><p><b>Our approach</b></p><p>Read-only first. AI assists the checks, our consultants sign off every finding, and everything is documented and handed over so your team can run it.</p></div>
+    <div class="pbox"><p><b>What we bring</b></p><p>Ready-made assets: a metric register, a match policy template, a benchmark question set and an assessment scorecard.</p></div>
+  </div>
 </div></section>
 <!-- /tpl:deliver -->
 
@@ -466,12 +482,25 @@ section.blk>p.intro:empty{margin:6px 0 0}
 <section class="lower" id="value" aria-labelledby="valh"><div class="in">
   <h2 id="valh">What it means for the business</h2>
   <div class="trio">
-    <article class="asset"><h3>Less wasted spend</h3><p>Customers you already have drop out of acquisition audiences, and budget moves to people you have not yet reached.</p></article>
-    <article class="asset"><h3>One answer to each question</h3><p>With one definition per measure, every report gives the same number and decisions stop waiting on reconciliation.</p></article>
-    <article class="asset"><h3>Lower risk</h3><p>Consent and opt-outs apply from one record, and any AI use is limited, logged and approved by a person.</p></article>
+    <article class="asset"><h3>For the CIO</h3><p>Customer data becomes a governed asset with named owners, and every AI use has written limits, an approver and a log.</p></article>
+    <article class="asset"><h3>For the finance buyer</h3><p>Known customers stop being paid for again in acquisition campaigns, and the assessment has a fixed scope and duration, with each later step a separate decision.</p></article>
+    <article class="asset"><h3>For the business head</h3><p>Marketing builds audiences without an engineering ticket, and every report gives the same answer to the same question.</p></article>
   </div>
 </div></section>
 <!-- /tpl:value -->
+
+<!-- tpl:engage -->
+<section class="lower grey" id="engage" aria-labelledby="engh"><div class="in">
+  <h2 id="engh">How we engage</h2>
+  <p class="intro">Each step is a separate decision, so you can stop after any of them.</p>
+  <div class="trio">
+    <article class="asset"><h3>Agentic CDP Assessment</h3><p>A read-only review with a fixed scope and a clear plan. You decide what happens next.</p><span class="tag">Compass &middot; 2 to 3 weeks</span></article>
+    <article class="asset"><h3>Prove it on one audience</h3><p>One audience built and delivered end to end, so the whole path is tested before you scale.</p><span class="tag">Proof of Confidence &middot; in weeks</span></article>
+    <article class="asset"><h3>Build and run</h3><p>Project delivery for the full plan, then managed services to keep the platform healthy, or our people working inside your team.</p><span class="tag">SoW Sprint &middot; Streamline &middot; Squad</span></article>
+  </div>
+  <p class="more"><a class="btn line" href="https://xponent.ai/engagement-models/">See all engagement models</a></p>
+</div></section>
+<!-- /tpl:engage -->
 
 <!-- Next best action -->
 <section class="cta" aria-labelledby="ctah">
