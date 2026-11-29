@@ -46,7 +46,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
 
 /* hero */
-.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.hero{background:var(--orange);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
 .crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
 .crumb a{text-decoration:none}
 .crumb span{margin:0 14px}
@@ -207,9 +207,9 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
 .dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;line-height:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0}
 .dlv h2{font-size:36px;line-height:1.2;color:var(--navy);margin:0}
-.dlv .lead{margin:0;font-size:17px;line-height:1.6;color:#5b5f73}
+.dlv .lead{margin:0;font-size:17px;line-height:1.6;color:#555}
 .agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.agbar p{margin:0;font-size:14px;line-height:21px;color:#c7cbe0}
+.agbar p{margin:0;font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
 .agbar p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:#fff}
 .agbar b{font-weight:400}
 .dico{width:46px;height:46px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
@@ -218,10 +218,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px}
 .dstep{position:relative;background:#fff;border:1px solid #e3e3e3;border-radius:16px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 20px rgba(23,23,58,.06);color:var(--ink)}
 .dstep h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:17px;line-height:24px;color:var(--navy);margin:0}
-.dstep p{margin:0;font-size:13px;line-height:1.55;color:#5b5f73}
+.dstep p{margin:0;font-size:13px;line-height:1.55;color:#555}
 .dstep:not(:last-child)::after{content:"";position:absolute;right:-21px;top:44px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
 .gov{border:1.5px dashed var(--navy);border-radius:14px;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.gov p{margin:0;font-size:14px;line-height:21px;color:#5b5f73}
+.gov p{margin:0;font-size:14px;line-height:21px;color:#555}
 .gov p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy)}
 .gov b{font-weight:400}
 .why .sub{margin-top:56px}
@@ -247,7 +247,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .lower .more{margin:30px 0 0}
 .pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .pbox{background:#fff;border:1px solid #e3e3e3;border-radius:14px;padding:16px 22px}
-.pbox p{margin:0;font-size:14px;line-height:21px;color:#5b5f73}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
 .pbox p:first-child{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy);margin-bottom:4px}
 .pbox b{font-weight:400}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
@@ -257,6 +257,31 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv .accel{margin-top:6px}
 .dlv .acch{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;color:var(--navy);margin:0 0 14px}
 @media (max-width:1100px){.pair.three{grid-template-columns:1fr}}
+
+/* page completion: stage chain, outcome line, proof sections, other services, orange hero */
+.hero{background:var(--orange)}
+.chain{background:var(--grey);padding:22px 37px}
+.chain .in{max-width:1366px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 40px}
+.chain .steps5{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.chain .steps5 span{background:#fff;border:2px solid var(--orange);border-radius:50px;padding:8px 18px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;line-height:20px;color:var(--navy)}
+.chain .steps5 i{font-style:normal;color:var(--orange);font-size:26px;line-height:1}
+.chain .tagline{margin:0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:17px;line-height:26px;color:var(--navy)}
+.dlv .outcome{margin:0;font-size:17px;line-height:26px;color:var(--ink)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
+.contrast p{margin:0;font-size:20px;line-height:30px}
+.contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:26px}
+.quad .asset,.pair .asset{grid-column:auto}
+.lower .pair{margin-top:26px}
+.asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
+.asset ul li{margin:0 0 6px}
+.asset .more{margin-top:14px;font-size:16px}
+.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a:hover{text-decoration:underline}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.line.big{background:transparent}
+@media (max-width:1100px){.quad{grid-template-columns:1fr}.chain{padding:18px 20px}.chain .in{flex-direction:column;align-items:flex-start}}
 
 /* next best action */
 .cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
@@ -382,7 +407,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
       <p class="lede">One customer record built from store, web, email and loyalty data, with matching rules that business owners approve and a trail behind every merge.</p>
       <a class="btn white big" href="https://xponent.ai/contact-us/">Write to us for a quick CDP assessment</a>
     </div>
-    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Match policy, Governed record"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Match policy</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Governed record</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Foundation</text></svg>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Match policy, Governed record"><rect width="640" height="440" fill="#17173A"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Match policy</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Governed record</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Foundation</text></svg>
   </div>
 </section>
 

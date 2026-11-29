@@ -46,7 +46,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
 
 /* hero */
-.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.hero{background:var(--orange);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
 .crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
 .crumb a{text-decoration:none}
 .crumb span{margin:0 14px}
@@ -207,9 +207,9 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
 .dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;line-height:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0}
 .dlv h2{font-size:36px;line-height:1.2;color:var(--navy);margin:0}
-.dlv .lead{margin:0;font-size:17px;line-height:1.6;color:#5b5f73}
+.dlv .lead{margin:0;font-size:17px;line-height:1.6;color:#555}
 .agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.agbar p{margin:0;font-size:14px;line-height:21px;color:#c7cbe0}
+.agbar p{margin:0;font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
 .agbar p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:#fff}
 .agbar b{font-weight:400}
 .dico{width:46px;height:46px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
@@ -218,10 +218,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px}
 .dstep{position:relative;background:#fff;border:1px solid #e3e3e3;border-radius:16px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 20px rgba(23,23,58,.06);color:var(--ink)}
 .dstep h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:17px;line-height:24px;color:var(--navy);margin:0}
-.dstep p{margin:0;font-size:13px;line-height:1.55;color:#5b5f73}
+.dstep p{margin:0;font-size:13px;line-height:1.55;color:#555}
 .dstep:not(:last-child)::after{content:"";position:absolute;right:-21px;top:44px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
 .gov{border:1.5px dashed var(--navy);border-radius:14px;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.gov p{margin:0;font-size:14px;line-height:21px;color:#5b5f73}
+.gov p{margin:0;font-size:14px;line-height:21px;color:#555}
 .gov p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy)}
 .gov b{font-weight:400}
 .why .sub{margin-top:56px}
@@ -247,7 +247,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .lower .more{margin:30px 0 0}
 .pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .pbox{background:#fff;border:1px solid #e3e3e3;border-radius:14px;padding:16px 22px}
-.pbox p{margin:0;font-size:14px;line-height:21px;color:#5b5f73}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
 .pbox p:first-child{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy);margin-bottom:4px}
 .pbox b{font-weight:400}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
@@ -257,6 +257,31 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv .accel{margin-top:6px}
 .dlv .acch{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;color:var(--navy);margin:0 0 14px}
 @media (max-width:1100px){.pair.three{grid-template-columns:1fr}}
+
+/* page completion: stage chain, outcome line, proof sections, other services, orange hero */
+.hero{background:var(--orange)}
+.chain{background:var(--grey);padding:22px 37px}
+.chain .in{max-width:1366px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 40px}
+.chain .steps5{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.chain .steps5 span{background:#fff;border:2px solid var(--orange);border-radius:50px;padding:8px 18px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;line-height:20px;color:var(--navy)}
+.chain .steps5 i{font-style:normal;color:var(--orange);font-size:26px;line-height:1}
+.chain .tagline{margin:0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:17px;line-height:26px;color:var(--navy)}
+.dlv .outcome{margin:0;font-size:17px;line-height:26px;color:var(--ink)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
+.contrast p{margin:0;font-size:20px;line-height:30px}
+.contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:26px}
+.quad .asset,.pair .asset{grid-column:auto}
+.lower .pair{margin-top:26px}
+.asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
+.asset ul li{margin:0 0 6px}
+.asset .more{margin-top:14px;font-size:16px}
+.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a:hover{text-decoration:underline}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.line.big{background:transparent}
+@media (max-width:1100px){.quad{grid-template-columns:1fr}.chain{padding:18px 20px}.chain .in{flex-direction:column;align-items:flex-start}}
 
 /* next best action */
 .cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
@@ -328,7 +353,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
       <a class="btn white big" href="https://xponent.ai/contact-us/">Write to us for a quick CDP assessment</a>
     </div>
     <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Store, web, email, phone and app records converging on one customer record">
-      <rect width="640" height="440" fill="#0A8F88"/>
+      <rect width="640" height="440" fill="#17173A"/>
       <circle cx="320" cy="220" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/>
       <circle cx="320" cy="220" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/>
       <g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none">
@@ -349,6 +374,13 @@ section.blk>p.intro:empty{margin:6px 0 0}
     </svg>
   </div>
 </section>
+
+<!-- tpl:chain -->
+<section class="chain" aria-label="From fragmented data to intelligence in every channel"><div class="in">
+  <div class="steps5"><span>Fragmented data</span><i aria-hidden="true">&rsaquo;</i><span>One customer</span><i aria-hidden="true">&rsaquo;</i><span>Shared definitions</span><i aria-hidden="true">&rsaquo;</i><span>AI use cases</span><i aria-hidden="true">&rsaquo;</i><span>Audiences in every channel</span></div>
+  <p class="tagline">One trusted customer. One definition of each measure. Intelligence you can explain.</p>
+</div></section>
+<!-- /tpl:chain -->
 
 <!-- tpl:why -->
 <section class="why" id="why" aria-labelledby="whyh"><div class="in">
@@ -477,6 +509,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
   <div class="dstep"><span class="dico soft"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF672E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10"></path><path d="M10 20V4"></path><path d="M16 20v-7"></path><path d="M22 20H2"></path></svg></span><h3>Measure</h3><p>Attribution, health monitoring and continuous tuning.</p></div>
   </div>
   <div class="gov"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#17173A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><p><b>Governance, privacy &amp; consent</b></p><p>Built in from the first event, not bolted on.</p></div>
+  <p class="outcome"><b>Outcome:</b> one trusted customer view, intelligence you can explain, and audiences live in every channel.</p>
   <div class="accel">
     <h3 class="acch">Tools and accelerators</h3>
     <div class="pair three">
@@ -510,8 +543,40 @@ section.blk>p.intro:empty{margin:6px 0 0}
 </div></section>
 <!-- /tpl:value -->
 
+<!-- tpl:proof -->
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent</h2>
+  <div class="contrast"><p><b>Others stop at unified profiles.</b> We take you on to intelligence and activation that drive repeat purchase, loyalty and revenue growth.</p></div>
+  <div class="quad">
+    <article class="asset"><h3>One team, the whole data and AI path</h3><p>Strategy, engineering, governance and managed services sit in one practice, so the CDP is not an island.</p></article>
+    <article class="asset"><h3>AI-native delivery</h3><p>AI agents do the repetitive scans and mapping, and our consultants own the design and sign off every change.</p></article>
+    <article class="asset"><h3>CDP and warehouse working together</h3><p>The CDP stays the system of record, and the warehouse gives AI the context it needs to be useful.</p></article>
+    <article class="asset"><h3>Rules your business owners approve</h3><p>Identity, consent and measure definitions are written down, approved by the people who own them and handed over.</p></article>
+  </div>
+</div></section>
+
+<section class="lower grey" id="industries" aria-labelledby="indh"><div class="in">
+  <h2 id="indh">Industry use cases</h2>
+  <p class="intro">Customer data problems look different by industry. These are the scenarios we start from.</p>
+  <div class="trio">
+    <article class="asset"><h3>Retail and fashion</h3><ul><li>Win back customers before they lapse</li><li>Stop paying to acquire existing customers</li><li>Launch audiences for a new range</li></ul></article>
+    <article class="asset"><h3>Consumer goods</h3><ul><li>Build first-party audiences from loyalty and promotions</li><li>Measure repeat purchase by product line</li><li>Personalise offers from purchase history</li></ul></article>
+    <article class="asset"><h3>Sports and entertainment</h3><ul><li>See each fan across ticketing, retail and app</li><li>Re-engage lapsed members and fans</li><li>Match offers to interests and consent</li></ul></article>
+  </div>
+</div></section>
+
+<section class="lower" id="experience" aria-labelledby="exph"><div class="in">
+  <h2 id="exph">Case study</h2>
+  <p class="intro">Two snippets from recent retail work. The brand is not named.</p>
+  <div class="pair">
+    <article class="asset"><span class="tag">Identity</span><h3>One customer across store, web and email</h3><p>Duplicate customer profiles were found, reviewed and removed, and the identity rules were written down so the fix stayed fixed.</p></article>
+    <article class="asset"><span class="tag">Definitions</span><h3>The same measures in the marketing tools</h3><p>A governed set of customer measures, such as first purchase and value tier, now reaches the email platform on a schedule, so campaigns use the same definitions as reporting.</p></article>
+  </div>
+</div></section>
+<!-- /tpl:proof -->
+
 <!-- tpl:engage -->
-<section class="lower" id="engage" aria-labelledby="engh"><div class="in">
+<section class="lower grey" id="engage" aria-labelledby="engh"><div class="in">
   <h2 id="engh">How we engage</h2>
   <p class="intro">Each step is a separate decision, so you can stop after any of them.</p>
   <div class="trio">
@@ -527,8 +592,19 @@ section.blk>p.intro:empty{margin:6px 0 0}
 <section class="cta" aria-labelledby="ctah">
   <h2 id="ctah">Write to us for a quick CDP assessment</h2>
   <p>Tell us where your customer data is today. We will tell you what to fix first.</p>
-  <a class="btn solid big" href="https://xponent.ai/contact-us/">Write to us</a>
+  <div class="btns"><a class="btn solid big" href="https://xponent.ai/contact-us/">Write to us</a><a class="btn line big" href="https://xponent.ai/contact-us/">Book a 30-minute conversation</a></div>
 </section>
+<!-- tpl:other -->
+<section class="lower" id="other-services" aria-labelledby="osh"><div class="in">
+  <h2 id="osh">Other services</h2>
+  <div class="quad">
+    <article class="asset"><h3>Data strategy and AI advisory</h3><p>Discover and prioritise high value, highly feasible data and AI use cases.</p><p class="more"><a href="https://xponent.ai/product/">Read more &rarr;</a></p></article>
+    <article class="asset"><h3>Data and AI governance</h3><p>Quality, security and compliance for analytics and AI.</p><p class="more"><a href="https://xponent.ai/product/">Read more &rarr;</a></p></article>
+    <article class="asset"><h3>Data platform modernization</h3><p>A modern, cost-aware cloud data platform to build on.</p><p class="more"><a href="https://xponent.ai/product/">Read more &rarr;</a></p></article>
+    <article class="asset"><h3>Managed services</h3><p>Reliable, secure and well-performing data and AI platforms, run for you.</p><p class="more"><a href="https://xponent.ai/product/">Read more &rarr;</a></p></article>
+  </div>
+</div></section>
+<!-- /tpl:other -->
 </main>
 
 <footer class="ftr">
