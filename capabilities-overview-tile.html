@@ -250,6 +250,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
 .pbox p:first-child{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy);margin-bottom:4px}
 .pbox b{font-weight:400}
+a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--orange)}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
 
 /* lead review: accelerators row and what you get */
@@ -513,7 +517,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
     <div class="pair three">
       <div class="pbox"><p><b>Identity Health Audit</b></p><p>A repeatable check of duplicate customers, shared emails or phone numbers, and how well records match.</p></div>
       <div class="pbox"><p><b>Customer Metric Register</b></p><p>Every customer measure defined once, in plain language, and kept in one place.</p></div>
-      <div class="pbox"><p><b>Benchmark Question Set</b></p><p>Questions with known answers, used to test an AI assistant before launch.</p></div>
+      <a class="pbox link" href="benchmark-question-set.html"><p><b>Benchmark Question Set</b></p><p>Questions with known answers, used to test an AI assistant before launch.</p><p class="go">Explore the questions &rarr;</p></a>
     </div>
   </div>
 </div></section>
