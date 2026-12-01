@@ -228,6 +228,13 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
 .btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+/* signs and may-not-be-needed card */
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:17px;line-height:26px}
+
 .btn.ghost:hover{background:#fff;color:var(--orange)}
 @media (max-width:1100px){
   .dlv{padding:56px 20px}
@@ -414,6 +421,28 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 </section>
 
 <nav class="pn" aria-label="Other CDP services"><span class="mid">Also available</span><a href="customer-foundation.html">Customer Foundation</a><a href="ai-customer-intelligence.html">AI Customer Intelligence</a><a href="audience-activation.html">Audience Activation</a></nav>
+<section class="lower fit" id="signs" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">When this is you</h2>
+  <p class="intro">The assessment pays off when you cannot trust what your CDP tells you. It can wait when the answer is already clear.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>You cannot say how many customers you really have</li>
+        <li>Reports and audiences give different answers to the same question</li>
+        <li>You pay for a CDP and use only a fraction of it</li>
+        <li>Consent or privacy gaps worry your team</li>
+        <li>A platform change or an AI project is coming, and you are not sure the data is ready</li>
+      </ul></article>
+    <article class="asset no"><h3>This may not be needed when</h3>
+      <ul>
+        <li>You already know exactly what to fix</li>
+        <li>You do not have a CDP yet</li>
+        <li>One broken connection explains the gap</li>
+      </ul>
+      <p class="more">Ready to build? Go to <a href="customer-foundation.html">Customer Foundation</a> or <a href="audience-activation.html">Audience Activation</a>. Not sure which applies? Write to us and we will say plainly whether the assessment is the right first step.</p></article>
+  </div>
+</div></section>
+
 <section class="band peach" aria-labelledby="s1"><div class="row">
   <div class="sc"><h2 id="s1">Source and Identity Review: What Is Collected and How It Joins</h2>
     <p>The review begins with a list of every customer data source, how it identifies a customer and what consent it holds. The share of customers matched across systems and the number of duplicate records are measured on live data, without changing anything. The output shows which sources join cleanly, which join poorly and which customers cannot be reached for lack of consent.</p></div>
