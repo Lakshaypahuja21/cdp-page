@@ -331,6 +331,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .fq details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);top:30px;right:22px;font-size:0}
 .fq details[open]{border-color:var(--orange)}
 .fq details p{margin:0;padding:0 22px 20px;font-size:17px;line-height:27px}
+.fq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.fq details p a:hover{text-decoration:underline}
 @media (max-width:1100px){
   .tst-track{grid-auto-columns:86%}
   .fq{grid-template-columns:1fr}
@@ -651,12 +653,12 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 <section class="lower grey fqs" id="faq" aria-labelledby="faqh"><div class="in">
   <h2 id="faqh">Frequently asked questions</h2>
   <div class="fq">
-      <details><summary>Placeholder question 1</summary><p>Placeholder answer 1. Write two or three plain sentences here.</p></details>
-      <details><summary>Placeholder question 2</summary><p>Placeholder answer 2. Write two or three plain sentences here.</p></details>
-      <details><summary>Placeholder question 3</summary><p>Placeholder answer 3. Write two or three plain sentences here.</p></details>
-      <details><summary>Placeholder question 4</summary><p>Placeholder answer 4. Write two or three plain sentences here.</p></details>
-      <details><summary>Placeholder question 5</summary><p>Placeholder answer 5. Write two or three plain sentences here.</p></details>
-      <details><summary>Placeholder question 6</summary><p>Placeholder answer 6. Write two or three plain sentences here.</p></details>
+      <details><summary>We already pay for a CDP but barely use it. Where do we start?</summary><p>Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>. It shows how your CDP is set up, what it is doing and what is missing, then ranks the fixes, so you can recover its value before you consider anything new.</p></details>
+      <details><summary>Which CDP or data platform do you recommend?</summary><p>We do not start from a product. We start from your customer data and what you want it to do, and we work with whichever CDP or data platform you already run, so the customer record is not tied to one tool.</p></details>
+      <details><summary>Do we need clean data before we start?</summary><p>No. A CDP takes on the quality of its sources, so the work begins by showing which sources are reliable, which need fixing first and which can wait. <a href="customer-foundation.html">Customer Foundation</a> then cleans and standardises the details as it connects them.</p></details>
+      <details><summary>Can we start with just one part?</summary><p>Yes. The assessment, the customer foundation, AI customer intelligence and audience activation each stand on their own. Start where your customer data is today and add the rest as your needs grow.</p></details>
+      <details><summary>How is this different from our CDP vendor&rsquo;s own services?</summary><p>A vendor&rsquo;s services usually focus on its own product. We look at your customer data across all your tools and build around what you run, whichever platform that is.</p></details>
+      <details><summary>Can AI act on our customer data without people checking it?</summary><p>No. AI assists the checks and a person approves every action. Each AI use case has written limits on what it may read and propose, and every step is logged. See <a href="ai-customer-intelligence.html">AI Customer Intelligence</a>.</p></details>
   </div>
 </div></section>
 <!-- /tpl:faq -->
