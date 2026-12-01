@@ -365,6 +365,49 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .dgrid{grid-template-columns:1fr}
   .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
 }
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.22);margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:15px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:26px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:34px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:21px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
+.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a:hover{text-decoration:underline}
+/* foundation page: scoping strip, fit cards */
+.pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
+.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope p{margin:8px 0 0;max-width:780px;font-size:19px;line-height:29px}
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:17px;line-height:26px}
+.deliver .depth{margin-top:26px}
+.deliver .depth+.dgrid{margin-top:12px}
+@media (max-width:1100px){
+  .scope{padding:28px 20px}
+  .scope h2{font-size:26px;line-height:34px}
+}
+
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
 </style>
 </head>
 <body id="top">
@@ -406,13 +449,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <p class="kicker">CDP Transformation</p>
       <h1 id="h1">Audience Activation</h1>
       <p class="lede">We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales teams, with permissions checked before anything is sent.</p>
-      <a class="btn white big" href="https://xponent.ai/contact-us/">Write to us for a quick CDP assessment</a>
+      <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Plan your first audience</a><a class="btn ghost big" href="#get">See what you get</a></div>
     </div>
     <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Audience Activation: Audience, Consent check, Channels"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Audience</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Consent check</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Channels</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Audience</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Activation</text></svg>
   </div>
 </section>
 
-<nav class="pn" aria-label="Previous and next service"><a href="ai-customer-intelligence.html">&larr; Previous: AI Customer Intelligence</a><a href="index.html">CDP Transformation &rarr;</a></nav>
+<nav class="pn" aria-label="Other CDP services"><span class="mid">Also available</span><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a href="customer-foundation.html">Customer Foundation</a><a href="ai-customer-intelligence.html">AI Customer Intelligence</a></nav>
+<div class="whathead"><h2>What Audience Activation covers</h2>
+  <p>Four parts that work together or on their own. Take all four, or only the part you need.</p></div>
+
 <section class="band peach" aria-labelledby="s0"><div class="row">
   <div class="sc"><h2 id="s0">Audience Strategy: Segments and Journeys Planned Around Your Customers</h2>
     <p>Audience Strategy sets out who you want to reach, why, and through which journeys, before any audience is built. We work with marketing, service and data teams to define person-based segments, map the journeys each one should follow across channels, and agree how every programme will be measured. It starts with the segments that matter most and extends, as your channels, products and priorities grow, into a full programme of audiences and journeys.</p></div>
@@ -439,24 +485,83 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 <section class="band" aria-labelledby="s3"><div class="row flip">
   <div class="sc"><h2 id="s3">Channel Delivery and Feedback: Every Channel Kept Current</h2>
-    <p>Channel Delivery sends each audience to email, advertising platforms and sales teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later.</p></div>
+    <p>Channel Delivery sends each audience to email, advertising platforms and sales teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later. Each connection is tested on a small send before the full audience goes out.</p></div>
   <div class="gfx"><div class="pill">Channel Delivery</div>
     <svg viewBox="0 0 600 340" role="img" aria-label="An audience is delivered to email, ad platforms and sales teams and kept current, and campaign results are returned to the audience"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="100" width="140" height="70" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="84.0" y="140.6" font-size="16" text-anchor="middle">Audience</text><path d="M154 135 L204 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="258" cy="135" r="54" fill="#FF672E"/><text class="b w" x="258" y="132" font-size="16" text-anchor="middle">Delivery</text><text class="w" x="258" y="152" font-size="12" text-anchor="middle" style="fill:#fff">kept current</text><path d="M310 118 L418 66" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M312 135 L418 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M310 152 L418 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="420" y="44" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="71.25" font-size="15" text-anchor="middle">Email</text><rect x="420" y="112" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="138.9" font-size="14" text-anchor="middle">Sales teams</text><rect x="420" y="182" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="208.9" font-size="14" text-anchor="middle">Advertising platforms</text><path d="M503 226 C503 270 258 270 258 192" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="300" y="292" font-size="13" text-anchor="middle">Campaign results go back to each audience</text><rect x="150" y="304" width="300" height="30" rx="15" fill="#FFAA05"/><text x="300.0" y="323.55" font-size="13" text-anchor="middle">Audience members recorded for every send</text></svg>
   </div>
 </div></section>
 
-<section class="band grey" aria-labelledby="ouh"><div class="head">
-  <h2 id="ouh">What marketing teams do with it</h2>
-  <p>Four outcomes that follow once audiences, consent and delivery sit on one customer record.</p>
-</div><div class="quad" style="max-width:1366px;margin:0 auto">
-  <article class="asset"><h3>Win back customers before they stop buying</h3><p>Customers whose activity is slowing are found early and reached with one offer across email, SMS and social.</p></article>
-  <article class="asset"><h3>Stop paying to acquire existing customers</h3><p>Known buyers are excluded from acquisition audiences, so the budget goes to people who have not bought yet.</p></article>
-  <article class="asset"><h3>Feed results back to campaigns</h3><p>Sales and sign-ups are sent back to the channels with their value and the customer behind them, so campaigns aim at outcomes and not clicks.</p></article>
-  <article class="asset"><h3>Personalise with full context</h3><p>Browse and basket journeys take account of what the customer already owns and has agreed to receive.</p></article>
+<section class="scope" aria-labelledby="scoph"><div class="in">
+  <div><h2 id="scoph">Not sure which part you need?</h2>
+    <p>Tell us which channels you use and how audiences are built today. We will sort it into what to set up now, what can wait and what to skip.</p></div>
+  <a class="btn white big" href="https://xponent.ai/contact-us/">Sort what to set up first</a>
 </div></section>
 
-<section class="deliver" aria-labelledby="dh"><div class="in">
+<section class="lower fit" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">Is this the right moment?</h2>
+  <p class="intro">Audience Activation pays off when reaching customers takes too long or too much engineering. It can wait when the customer record is not yet trusted.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>Marketing waits on engineering for every audience</li>
+        <li>An opt-out reaches some tools and not others</li>
+        <li>The same person gets the same offer through several channels</li>
+        <li>Campaign results never make it back to the audience</li>
+      </ul></article>
+    <article class="asset no"><h3>This can wait when</h3>
+      <ul>
+        <li>Customer records still disagree across systems</li>
+        <li>No one will own the audiences once they are live</li>
+        <li>The channels are not chosen yet</li>
+      </ul>
+      <p class="more">Records not yet trusted? Start with <a href="customer-foundation.html">Customer Foundation</a>. Not sure what is in place? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="approach" aria-labelledby="runh"><div class="in">
+  <h2 id="runh">How it runs</h2>
+  <p class="big">Every engagement follows four steps. The first two end in a written audience strategy and consent rules, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find what is in place today</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the audiences that exist today, where each is sent, what permissions each tool holds, and which sends skip the check.</p>
+      <p><b>What you hold</b> A map of your audiences, channels and consent gaps.</p>
+      <p><b>What we need</b> Access to your messaging and advertising tools, and the people who run them.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Design</b><small>Agree who to reach and how</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree the segments and journeys, who you can contact and who you must leave out, and who owns each audience.</p>
+      <p><b>What you hold</b> A written audience strategy and consent rules.</p>
+      <p><b>What we need</b> Decisions from marketing, service and the owner of each audience.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Connect the channels and prove each one</small></span></summary>
+      <div class="body"><p><b>What we do</b> We build the audiences, connect the channels and test each connection on a small send before the full audience goes out.</p>
+      <p><b>What you hold</b> Audiences live in the channels you choose.</p>
+      <p><b>What we need</b> A few people to check the first sends.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Marketing runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the catalogue, the consent rules and the delivery map, and show your team how to add audiences.</p>
+      <p><b>What you hold</b> A programme your marketing team can run without help.</p>
+      <p><b>What we need</b> Named owners for each audience, ready to take it on.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent for your audience activation</h2>
+  <div class="quad">
+    <article class="asset"><h3>Works with the channels you use</h3><p>We connect the email, advertising and sales tools you already have, so nothing has to be replaced to get started.</p></article>
+    <article class="asset"><h3>One team, plan to connection</h3><p>The people who plan the audiences also build and connect them, so a strategy never waits for a handover.</p></article>
+    <article class="asset"><h3>AI-assisted, consultant-signed</h3><p>AI agents do the repetitive checks and mapping, and our consultants own the design and sign off every change.</p></article>
+    <article class="asset"><h3>Finished when marketing is sending</h3><p>The work is complete when your marketing team is sending to the audiences without help, and results are coming back.</p></article>
+  </div>
+</div></section>
+
+<section class="deliver" id="get" aria-labelledby="dh"><div class="in">
   <h2 id="dh">What you get</h2>
+  <div class="depth"><p class="h">Built and running</p></div>
+  <div class="dgrid">
+    <article class="asset"><h3>Audiences ready to use</h3><p>Saved audiences with owners, ready for marketing to use.</p></article>
+    <article class="asset"><h3>Consent rules in force</h3><p>Permissions applied by channel before every send.</p></article>
+    <article class="asset"><h3>Channels connected</h3><p>Each channel connected, tested on a small send and kept current.</p></article>
+  </div>
+  <div class="depth"><p class="h">Written down</p></div>
   <div class="dgrid">
     <article class="asset"><h3>Audience catalogue</h3><p>Each audience with its rule, owner, version history and size.</p></article>
     <article class="asset"><h3>Consent and opt-out rules</h3><p>Permissions by channel and the lists applied before every send.</p></article>
@@ -464,10 +569,21 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
+<section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Questions we are often asked</h2>
+  <div class="faq" style="margin-top:22px">
+    <details><summary>We already send campaigns. Where does this fit?</summary><p>We start by checking what is in place and improve it, rather than replacing what already works.</p></details>
+    <details><summary>Do we have to choose every channel up front?</summary><p>No. Start with one or two channels and extend as the programme grows.</p></details>
+    <details><summary>Can we take only part of this?</summary><p>Yes. Audience strategy, building, consent and delivery are offered together or separately. The audit shows which parts you need.</p></details>
+    <details><summary>How is this different from Customer Foundation?</summary><p>The foundation builds the trusted customer record. Audience Activation uses it to reach customers. If your records are not trusted yet, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
+    <details><summary>How is this different from the assessment?</summary><p>The assessment reviews what you have and gives you a written plan. Audience Activation does the building: it plans the audiences, sets the consent rules and connects the channels. See the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></details>
+  </div>
+</div></section>
+
 <section class="cta" aria-labelledby="ctah">
-  <h2 id="ctah">Write to us for a quick CDP assessment</h2>
-  <p>Tell us where your customer data is today. We will tell you what to fix first.</p>
-  <a class="btn solid big" href="https://xponent.ai/contact-us/">Write to us</a>
+  <h2 id="ctah">Ready to plan your first audience?</h2>
+  <p>Tell us which tools hold your audiences and consent today. We will come back with a plan for the first audience.</p>
+  <a class="btn solid big" href="https://xponent.ai/contact-us/">Plan your first audience</a>
 </section>
 </main>
 
@@ -484,5 +600,9 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
 </body>
 </html>
