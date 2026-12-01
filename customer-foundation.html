@@ -116,7 +116,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .faq summary{cursor:pointer;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange);font-size:30px;line-height:36px}
-.faq details[open] summary::after{content:"\2212"}
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
 .faq details p{margin:0 0 16px;max-width:860px}
 
 
@@ -366,6 +366,29 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
 }
 
+
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.22);margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:15px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:26px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:34px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:21px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
 /* foundation page: scoping strip, fit cards */
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
 .scope{background:var(--orange);color:#fff;padding:36px 37px}
@@ -506,12 +529,26 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 <section class="approach" aria-labelledby="runh"><div class="in">
   <h2 id="runh">How it runs</h2>
-  <p class="big">Every foundation engagement follows four steps. If you have already had our assessment, we start from its findings.</p>
-  <div class="steps">
-    <article class="step"><span class="n">Step 1</span><h3>Audit</h3><p>We list the systems that hold customer details, what each can hand over, and where one person sits under several records.</p><span class="tag">Shortened after our assessment</span></article>
-    <article class="step"><span class="n">Step 2</span><h3>Design</h3><p>We agree the customer model, which source wins when details conflict, and who owns each field.</p></article>
-    <article class="step"><span class="n">Step 3</span><h3>Build and test</h3><p>We connect the sources, build the matching and test it on a sample of real records before it runs on everything.</p></article>
-    <article class="step"><span class="n">Step 4</span><h3>Hand over</h3><p>You receive the working record, the written rules and the weekly quality report, and your team knows how to run them.</p></article>
+  <p class="big">Every foundation engagement follows four steps. The first two end in a written customer model and rules, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find where one person sits under several records</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the systems that hold customer details, what each can hand over, and where one person sits under several records.</p>
+      <p><b>What you hold</b> A map of your sources, with the duplicates and gaps marked.</p>
+      <p><b>What we need</b> Access to the source systems and one person who knows each.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Design</b><small>Agree the customer model before anything is built</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree the customer model, which source wins when details conflict, and who owns each field.</p>
+      <p><b>What you hold</b> A written customer model and matching rules to read before any build starts.</p>
+      <p><b>What we need</b> Decisions from the people who own each field.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Connect the sources and prove the matching</small></span></summary>
+      <div class="body"><p><b>What we do</b> We connect the sources, build the matching and test it on a sample of real records before it runs on everything.</p>
+      <p><b>What you hold</b> A tested matching process that resolves your sample correctly.</p>
+      <p><b>What we need</b> A few people to check the sample merges.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Your team runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the working record, the written rules and the weekly quality report, and show your team how to run them.</p>
+      <p><b>What you hold</b> A record your team can run and explain.</p>
+      <p><b>What we need</b> The named owners, ready to take it on.</p></div></details>
   </div>
 </div></section>
 
@@ -571,5 +608,9 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
 </body>
 </html>
