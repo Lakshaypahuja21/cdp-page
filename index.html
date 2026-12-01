@@ -368,6 +368,18 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
           .cards.c3,.cards.c2,.steps,.value{grid-template-columns:1fr}
   section.blk h2,.approach h2{font-size:28px;line-height:36px}
 }
+/* print and PDF: keep every colour, open every answer, drop the controls */
+@page{size:A4;margin:10mm 8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
+  .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  h1,h2,h3{break-after:avoid;page-break-after:avoid}
+  .gfx svg{max-width:100%;height:auto}
+  .hero .art{display:none !important}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body id="top">
@@ -702,6 +714,12 @@ function upd(){var w=Math.max(t.clientWidth/t.scrollWidth,.1);var p=t.scrollWidt
 document.getElementById("tstPrev").addEventListener("click",function(){t.scrollBy({left:-step(),behavior:"smooth"})});
 document.getElementById("tstNext").addEventListener("click",function(){t.scrollBy({left:step(),behavior:"smooth"})});
 t.addEventListener("scroll",upd);window.addEventListener("resize",upd);upd();})();
+</script>
+<script>
+(function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
+function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
+window.addEventListener('beforeprint',openAll);window.addEventListener('afterprint',restore);
+if(window.matchMedia){var mq=window.matchMedia('print');var h=function(e){if(e.matches)openAll();else restore()};if(mq.addEventListener)mq.addEventListener('change',h);else if(mq.addListener)mq.addListener(h)}})();
 </script>
 </body>
 </html>

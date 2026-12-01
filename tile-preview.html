@@ -35,6 +35,18 @@ a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .spec h3{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;margin:0 0 8px;color:var(--navy)}
 .spec li{margin:3px 0}
 @media (max-width:1000px){.tile .row{grid-template-columns:1fr}.tile .pic,.tile .card{order:0}.page-title{font-size:36px;line-height:44px}}
+/* print and PDF: keep every colour, open every answer, drop the controls */
+@page{size:A4;margin:10mm 8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
+  .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  h1,h2,h3{break-after:avoid;page-break-after:avoid}
+  .gfx svg{max-width:100%;height:auto}
+  .hero .art{display:none !important}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
@@ -66,5 +78,11 @@ a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
     <li>Band colour is teal, the same as the page hero. The other even tiles use their own colours; change it if the team prefers a different one.</li>
   </ul>
 </section>
+<script>
+(function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
+function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
+window.addEventListener('beforeprint',openAll);window.addEventListener('afterprint',restore);
+if(window.matchMedia){var mq=window.matchMedia('print');var h=function(e){if(e.matches)openAll();else restore()};if(mq.addEventListener)mq.addEventListener('change',h);else if(mq.addListener)mq.addListener(h)}})();
+</script>
 </body>
 </html>
