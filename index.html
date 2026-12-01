@@ -646,21 +646,6 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 </div></section>
 <!-- /tpl:proof -->
 
-<!-- tpl:clients -->
-<section class="lower tst" id="clients" aria-labelledby="clh"><div class="in">
-  <h2 id="clh">What clients say about our work</h2>
-  <div class="tst-track" id="tstTrack" tabindex="0" aria-label="Client quotes">
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 1. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 2. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 3. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 4. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 5. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 6. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
-  </div>
-  <div class="tst-ctl"><button type="button" class="tst-btn" id="tstPrev" aria-label="Previous quotes">&larr;</button><div class="tst-bar" aria-hidden="true"><i id="tstBar"></i></div><button type="button" class="tst-btn" id="tstNext" aria-label="Next quotes">&rarr;</button></div>
-</div></section>
-<!-- /tpl:clients -->
-
 <!-- tpl:faq -->
 <section class="lower grey fqs" id="faq" aria-labelledby="faqh"><div class="in">
   <h2 id="faqh">Frequently asked questions</h2>
@@ -707,14 +692,6 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
-<script>
-(function(){var t=document.getElementById("tstTrack");if(!t)return;var bar=document.getElementById("tstBar");
-function step(){var c=t.querySelector(".tcard");return c?c.getBoundingClientRect().width+24:300}
-function upd(){var w=Math.max(t.clientWidth/t.scrollWidth,.1);var p=t.scrollWidth>t.clientWidth?t.scrollLeft/(t.scrollWidth-t.clientWidth):0;bar.style.width=(w*100+(100-w*100)*p)+"%"}
-document.getElementById("tstPrev").addEventListener("click",function(){t.scrollBy({left:-step(),behavior:"smooth"})});
-document.getElementById("tstNext").addEventListener("click",function(){t.scrollBy({left:step(),behavior:"smooth"})});
-t.addEventListener("scroll",upd);window.addEventListener("resize",upd);upd();})();
-</script>
 <script>
 (function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
 function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
