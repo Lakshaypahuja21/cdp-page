@@ -304,6 +304,38 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .acc summary .tt b{font-size:21px;line-height:27px}
   .acc .body{padding:0 16px 18px}
 }
+
+/* client quotes carousel and FAQ tiles (placeholders until content is cleared) */
+.tst .in h2,.fqs .in h2{text-align:center}
+.tst-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px) / 3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:30px;padding-bottom:4px}
+.tst-track::-webkit-scrollbar{display:none}
+.tcard{margin:0;scroll-snap-align:start;background:var(--navy);color:#fff;padding:30px 26px 28px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.tcard .logo{width:150px;height:44px;border:2px dashed rgba(255,255,255,.55);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1;color:rgba(255,255,255,.75)}
+.tcard .qm{font-family:Georgia,serif;font-size:56px;line-height:30px;color:var(--orange);height:24px}
+.tcard blockquote{margin:0;font-size:18px;line-height:28px;color:#fff}
+.tcard .av{width:56px;height:56px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;margin-top:auto}
+.tcard .av svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tcard .nm{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:19px;line-height:24px;margin:0}
+.tcard .rl{font-size:15px;line-height:22px;color:rgba(255,255,255,.8);margin:0}
+.tcard .ph{display:inline-block;background:var(--amber);color:#111;font-size:12.5px;line-height:1;padding:6px 12px;border-radius:50px}
+.tst-ctl{display:flex;align-items:center;gap:16px;margin-top:22px}
+.tst-bar{flex:1;height:4px;background:#d8d8d8;border-radius:2px;overflow:hidden}
+.tst-bar i{display:block;height:100%;width:33%;background:var(--orange);transition:width .2s}
+.tst-btn{width:46px;height:46px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);font-size:22px;line-height:1;cursor:pointer}
+.tst-btn:hover{background:var(--navy);color:#fff}
+.fq{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 24px;margin-top:30px;align-items:start}
+.fq details{background:#fff;border:2px solid #d8d8d8}
+.fq summary{cursor:pointer;list-style:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:20px 60px 20px 22px;position:relative;color:var(--navy)}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:22px;top:14px;color:var(--orange);font-size:34px;line-height:34px}
+.fq details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);top:30px;right:22px;font-size:0}
+.fq details[open]{border-color:var(--orange)}
+.fq details p{margin:0;padding:0 22px 20px;font-size:17px;line-height:27px}
+@media (max-width:1100px){
+  .tst-track{grid-auto-columns:86%}
+  .fq{grid-template-columns:1fr}
+  .fq summary{font-size:18px;line-height:26px}
+}
 /* what we do heading */
 .lower.wwd{padding:28px 37px 30px}
 @media (max-width:1100px){.lower.wwd{padding:20px 20px 24px}}
@@ -600,6 +632,36 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 </div></section>
 <!-- /tpl:proof -->
 
+<!-- tpl:clients -->
+<section class="lower tst" id="clients" aria-labelledby="clh"><div class="in">
+  <h2 id="clh">What clients say about our work</h2>
+  <div class="tst-track" id="tstTrack" tabindex="0" aria-label="Client quotes">
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 1. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 2. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 3. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 4. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 5. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+      <figure class="tcard"><div class="logo">Client logo</div><span class="qm" aria-hidden="true">&ldquo;</span><blockquote>Placeholder quote 6. Two or three lines from a client about what the work changed for them.</blockquote><span class="av"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"></path></svg></span><figcaption><p class="nm">Client name</p><p class="rl">Role, Company</p></figcaption><span class="ph">Placeholder</span></figure>
+  </div>
+  <div class="tst-ctl"><button type="button" class="tst-btn" id="tstPrev" aria-label="Previous quotes">&larr;</button><div class="tst-bar" aria-hidden="true"><i id="tstBar"></i></div><button type="button" class="tst-btn" id="tstNext" aria-label="Next quotes">&rarr;</button></div>
+</div></section>
+<!-- /tpl:clients -->
+
+<!-- tpl:faq -->
+<section class="lower grey fqs" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Frequently asked questions</h2>
+  <div class="fq">
+      <details><summary>Placeholder question 1</summary><p>Placeholder answer 1. Write two or three plain sentences here.</p></details>
+      <details><summary>Placeholder question 2</summary><p>Placeholder answer 2. Write two or three plain sentences here.</p></details>
+      <details><summary>Placeholder question 3</summary><p>Placeholder answer 3. Write two or three plain sentences here.</p></details>
+      <details><summary>Placeholder question 4</summary><p>Placeholder answer 4. Write two or three plain sentences here.</p></details>
+      <details><summary>Placeholder question 5</summary><p>Placeholder answer 5. Write two or three plain sentences here.</p></details>
+      <details><summary>Placeholder question 6</summary><p>Placeholder answer 6. Write two or three plain sentences here.</p></details>
+  </div>
+</div></section>
+<!-- /tpl:faq -->
+
+
 <!-- tpl:engage -->
 <section class="lower grey" id="engage" aria-labelledby="engh"><div class="in">
   <h2 id="engh">How we engage</h2>
@@ -645,5 +707,13 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
+<script>
+(function(){var t=document.getElementById("tstTrack");if(!t)return;var bar=document.getElementById("tstBar");
+function step(){var c=t.querySelector(".tcard");return c?c.getBoundingClientRect().width+24:300}
+function upd(){var w=Math.max(t.clientWidth/t.scrollWidth,.1);var p=t.scrollWidth>t.clientWidth?t.scrollLeft/(t.scrollWidth-t.clientWidth):0;bar.style.width=(w*100+(100-w*100)*p)+"%"}
+document.getElementById("tstPrev").addEventListener("click",function(){t.scrollBy({left:-step(),behavior:"smooth"})});
+document.getElementById("tstNext").addEventListener("click",function(){t.scrollBy({left:step(),behavior:"smooth"})});
+t.addEventListener("scroll",upd);window.addEventListener("resize",upd);upd();})();
+</script>
 </body>
 </html>
