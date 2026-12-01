@@ -235,6 +235,14 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .prev .fnd p{margin:0;font-size:14px;line-height:20px}
 .prev .fnd .k{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:11.5px;line-height:16px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
 .prev .fnd .ft{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+/* you decide strip */
+.assure{background:var(--navy);color:#fff;padding:40px 37px}
+.assure .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;gap:24px 32px;flex-wrap:wrap}
+.assure .ic{flex:none;width:56px;height:56px;border-radius:50%;background:var(--amber);color:#111;display:flex;align-items:center;justify-content:center;font-size:28px;line-height:1}
+.assure h2{font-size:32px;line-height:40px;color:#fff}
+.assure p{margin:6px 0 0;max-width:820px;font-size:19px;line-height:29px}
+@media (max-width:1100px){.assure{padding:30px 20px}.assure h2{font-size:26px;line-height:34px}}
+
 /* quick check: five questions, indicative readout, runs in the browser and stores nothing */
 .qc .in{max-width:1100px}
 .qc .q{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:20px 24px;margin:0 0 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px}
@@ -544,7 +552,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 <section class="band peach" aria-labelledby="s3"><div class="row">
   <div class="sc"><h2 id="s3">Findings and Roadmap: Signed Off by a Consultant</h2>
-    <p>Every finding is reviewed and signed off by a consultant before it reaches the report. Each one is tested against how your data actually flows, so the plan separates problems that cost you money from ones that only look untidy. The roadmap ranks fixes by effect and effort. The next step is your choice: act on the plan in-house, or ask our team to carry out the work and keep the platform healthy.</p></div>
+    <p>Every finding is reviewed and signed off by a consultant before it reaches the report. Each one is tested against how your data actually flows, so the plan separates problems that cost you money from ones that only look untidy. The roadmap ranks fixes by effect and effort.</p></div>
   <div class="gfx"><div class="pill">Findings and Roadmap</div>
     <svg viewBox="0 0 600 340" role="img" aria-label="Findings are signed off by a consultant and ranked into a roadmap, after which the work is done in-house or by Xponent"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="30" width="150" height="150" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="89" y="58" font-size="15" text-anchor="middle">Findings</text><rect x="32" y="74" width="114" height="10" fill="#E3E3E3"/><rect x="32" y="104" width="114" height="10" fill="#E3E3E3"/><rect x="32" y="134" width="114" height="10" fill="#E3E3E3"/><path d="M164 105 L206 105" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="250" cy="105" r="46" fill="#FF672E"/><text class="b w" x="250" y="102" font-size="14" text-anchor="middle">Consultant</text><text class="b w" x="250" y="120" font-size="14" text-anchor="middle">sign-off</text><path d="M296 105 L338 105" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="340" y="30" width="246" height="150" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="463" y="58" font-size="15" text-anchor="middle">Roadmap ranked</text><text x="358" y="92" font-size="13" text-anchor="start">1  High effect, low effort</text><text x="358" y="122" font-size="13" text-anchor="start">2  High effect, high effort</text><text x="358" y="152" font-size="13" text-anchor="start">3  Lower effect</text><path d="M463 180 L463 214" stroke="#FF672E" stroke-width="2.5" fill="none"/><path d="M463 214 H150 V240 M463 214 H450 V240" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="30" y="242" width="240" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="150.0" y="274.25" font-size="15" text-anchor="middle">Act on the plan in-house</text><rect x="330" y="242" width="240" height="54" rx="8" fill="#FFAA05"/><text class="b" x="450.0" y="274.25" font-size="15" text-anchor="middle">Xponent carries out the work</text></svg>
   </div>
@@ -583,6 +591,12 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
     <article class="asset"><div class="prev"><div class="r"><span class="tg">Quick win</span><span>Standardise how customer details are entered</span></div><div class="r"><span class="tg">Quick win</span><span>Apply consent to ad audiences</span></div><div class="r"><span class="tg big">Bigger move</span><span>Rebuild the rules for matching customers</span></div><div class="r"><span class="tg big">Bigger move</span><span>Retire unused audiences</span></div></div><h3>Prioritised fix list</h3><p>Quick wins first, each with a named owner.</p></article>
     <article class="asset"><div class="prev"><div class="fnd"><p><span class="k">Finding</span>Two systems hold different consent for the same customer</p><p><span class="k">Why it matters</span>An opt-out may not reach every tool</p><p><span class="k">Suggested fix</span>Apply consent before audiences leave the platform</p><div class="ft"><span class="tg">Evidence linked</span><span class="tg big">Signed off</span></div></div></div><h3>Findings report</h3><p>Every finding with its evidence, why it matters and the consultant who signed it off.</p></article>
   </div>
+</div></section>
+
+<section class="assure" aria-labelledby="assureh"><div class="in">
+  <span class="ic" aria-hidden="true">&#10003;</span>
+  <div><h2 id="assureh">You decide what happens next</h2>
+    <p>The plan is yours. Act on it with your own team, or ask us to carry out the work and keep the platform healthy.</p></div>
 </div></section>
 
 <section class="cta" aria-labelledby="ctah">
