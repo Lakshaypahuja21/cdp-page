@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Customer Intelligence | CDP Transformation – xponent.ai</title>
+<meta name="description" content="Know which AI use cases are worth building on your customer data, and keep each one inside limits you have agreed.">
+<style>
+/* Theme tokens measured from xponent.ai. Fonts are the site's own Gilroy files. */
+@font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
+@font-face{font-family:"Gilroy-Medium";src:url("assets/fonts/Gilroy-Medium.ttf") format("truetype");font-weight:500}
+@font-face{font-family:"Gilroy-Regular";src:url("assets/fonts/Gilroy-Regular.ttf") format("truetype");font-weight:400}
+:root{--orange:#FF672E;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font-family:"Gilroy-Medium",Poppins,Arial,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
+h1,h2,h3,h4{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* header (same as site) */
+.hdr{height:122px;display:flex;align-items:center;gap:36px;padding:0 40px;background:#fff}
+.hdr .logo img{display:block;width:119px;height:auto}
+.nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
+.nav a{text-decoration:none;white-space:nowrap}
+.nav a.on{color:var(--orange)}
+.nav .caret{font-size:9px;margin-left:8px}
+.hdr .push{flex:1}
+.btn{display:inline-block;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;text-transform:uppercase;font-size:16px;line-height:1;padding:17px 22px;border-radius:50px;border:2px solid var(--orange);cursor:pointer}
+.btn.solid{background:var(--orange);color:#fff}
+.btn.line{background:#fff;color:var(--orange)}
+.btn.white{background:#fff;color:var(--orange);border-color:#fff;padding:18px 34px}
+.btn.big{font-size:17px}
+.search{font-size:18px;margin-left:6px}
+
+
+/* Capabilities dropdown (the ten team services) */
+.nav .dd{position:relative;padding:40px 0;margin:-40px 0}
+.nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:0 12px 28px rgba(0,0,0,.22);border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
+.nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
+.nav .menu a{display:block;padding:10px 22px;font-size:15px;line-height:22px;white-space:normal}
+.nav .menu a:hover{background:var(--grey);color:var(--orange)}
+.nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
+
+/* hero */
+.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
+.crumb a{text-decoration:none}
+.crumb span{margin:0 14px}
+.hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
+.hero .kicker{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.hero h1{font-size:52px;line-height:62px;color:#fff}
+.hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
+.hero .sub{font-size:15px;line-height:22px;margin:14px 0 0}
+.hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
+
+/* page layout: sibling services menu + content */
+.layout{max-width:1100px;margin:0 auto;padding:36px 37px 20px}
+.content{min-width:0}
+
+/* previous / next */
+.pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px}
+.pn a{text-decoration:none}
+.pn a:hover{color:var(--orange)}
+
+/* quick table of contents */
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.toc a{border:2px solid var(--orange);color:var(--orange);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;text-transform:uppercase;font-size:13px;line-height:1}
+.toc a:hover{background:var(--orange);color:#fff}
+
+section.blk{padding:38px 0 8px}
+section.blk h2{font-size:34px;line-height:42px;color:var(--navy)}
+section.blk>p.intro{margin:12px 0 22px;max-width:860px}
+section.blk>p.intro:empty{margin:6px 0 0}
+.cards{display:grid;gap:18px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.cards.c2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border-top:6px solid var(--orange);box-shadow:0 6px 18px rgba(0,0,0,.14);padding:20px 20px 24px}
+.card h3{font-size:22px;line-height:28px;color:var(--navy);margin-bottom:8px}
+.card p{margin:0;font-size:16.5px;line-height:25px}
+.card .tag{display:inline-block;margin-top:12px;background:var(--amber);color:#111;font-size:12.5px;line-height:1;padding:6px 12px;border-radius:50px}
+.card.ai{border-top-color:var(--teal)}
+.svc .card{display:flex;flex-direction:column}
+.svc ul{margin:0;padding-left:18px;font-size:16px;line-height:24px}
+.svc li{margin:0 0 9px}
+.svc li strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--navy)}
+.svc .tag{align-self:flex-start;margin-top:auto}
+.depth{margin-top:20px}
+.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);margin:0 0 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{background:var(--grey);border-radius:50px;padding:7px 14px;font-size:14.5px;line-height:20px}
+
+/* approach */
+.approach{background:var(--peach);padding:36px 30px 34px;margin-top:34px}
+.approach h2{font-size:34px;line-height:42px;color:var(--navy)}
+.approach .big{margin:12px 0 22px;max-width:900px;font-size:19px;line-height:29px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;padding:18px 18px 20px;box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.step .n{display:inline-block;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:15px;line-height:22px}
+.step h3{font-size:21px;line-height:27px;margin:10px 0 6px}
+.step p{margin:0;font-size:15.5px;line-height:23px}
+.approach .note{margin:18px 0 0;font-size:15.5px}
+
+/* value */
+.value{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value article{border-left:6px solid var(--orange);background:var(--grey);padding:16px 18px 18px}
+.value h3{font-size:21px;line-height:27px;margin-bottom:6px}
+.value p{margin:0;font-size:16px;line-height:24px}
+
+/* FAQ */
+.faq details{border-top:1px solid #d8d8d8;padding:4px 0}
+.faq details:last-of-type{border-bottom:1px solid #d8d8d8}
+.faq summary{cursor:pointer;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange);font-size:30px;line-height:36px}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 16px;max-width:860px}
+
+
+/* service blocks: same pattern as the other product pages */
+.whathead{max-width:1366px;margin:30px auto 0;padding:10px 37px 26px}
+.whathead h2{font-size:38px;line-height:46px;color:var(--navy)}
+.whathead p{margin:10px 0 0;max-width:900px}
+.band{padding:40px 37px}
+.band.peach{background:var(--peach)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
+.sc{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.22);padding:24px 22px 28px}
+.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin:0 0 8px}
+.sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
+.sc p{margin:0}
+.sc p.inc{margin-top:14px;font-size:15.5px;line-height:23px;color:#444}
+.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:12.5px;line-height:1;padding:6px 12px;border-radius:50px}
+.gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
+.gfx svg{width:100%;height:auto;display:block}
+.gfx text{font-family:"Gilroy-Medium",Arial,sans-serif;fill:var(--ink)}
+.gfx .b{font-family:"Gilroy-Bold",Arial,sans-serif}
+.gfx .w{fill:#fff}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 28px 28px;white-space:nowrap}
+.row.flip .sc{order:2}
+.row.flip .gfx{order:1}
+.wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
+@media (max-width:1100px){
+  .whathead{padding:10px 20px 20px}
+  .whathead h2{font-size:30px;line-height:38px}
+  .band{padding:28px 20px}
+  .row,.row.flip{grid-template-columns:1fr;gap:26px}
+  .row.flip .sc,.row.flip .gfx{order:0}
+  .pill{font-size:21px;padding:6px 24px;white-space:normal;text-align:center;width:90%}
+  .gfx{padding-top:82px;min-height:0}
+  .wrap{padding:10px 20px 0}
+}
+
+
+/* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
+.approach{background:var(--orange);color:#fff;padding:60px 37px 56px;margin:40px 0 0}
+.approach .in{max-width:1100px;margin:0 auto}
+.approach h2{color:#fff}
+.approach .big{color:#fff;max-width:860px}
+/* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
+.sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.22);padding:24px 22px 28px;border:0;border-radius:0}
+.sc h2,.step h3,.asset h3,.value article h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
+.sc p,.step p,.asset p,.value article p{margin:0;font-size:18px;line-height:28px}
+.sc .tag,.step .tag,.asset .used span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
+.step .tag{margin-top:14px}
+.approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
+.own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;line-height:26px}
+.own li{display:flex;align-items:center;gap:10px}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange);font-size:15px;line-height:1}
+.value{gap:24px}
+@media (max-width:1100px){
+  .approach{padding:40px 20px}
+  .approach .steps{grid-template-columns:1fr}
+}
+
+.act{margin-top:20px}
+
+/* template sections: quick ToC, why now, what we bring, business value */
+.why,.lower{padding:52px 37px 56px}
+.why .in,.lower .in{max-width:1366px;margin:0 auto}
+.why h2,.lower h2{font-size:38px;line-height:46px;color:var(--navy)}
+.lower .intro{margin:10px 0 0;max-width:860px}
+.lower.grey{background:var(--grey)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.assets{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:26px}
+.asset{grid-column:span 2}
+.asset:nth-child(4){grid-column:2 / span 2}
+.asset:nth-child(5){grid-column:4 / span 2}
+.trio .asset{grid-column:auto}
+.asset .ico{display:flex;width:56px;height:56px;background:var(--peach);align-items:center;justify-content:center;border-radius:12px;margin-bottom:16px}
+.asset .ico svg{width:30px;height:30px;stroke:var(--orange);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asset .used{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.asset .used::before{content:"Used in";font-size:14px;line-height:1;color:#555;margin-right:2px}
+@media (max-width:1100px){
+  .why,.lower{padding:36px 20px}
+  .why h2,.lower h2{font-size:30px;line-height:38px}
+  .trio,.assets{grid-template-columns:1fr}
+  .asset,.asset:nth-child(4),.asset:nth-child(5){grid-column:auto}
+}
+
+/* what we deliver: the team draft's design (six cards in a row with chevrons, rounded cards, rounded bar and strip); site colours and font */
+.dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
+.dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+.dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
+.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;line-height:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin:0}
+.dlv h2{font-size:36px;line-height:1.2;color:var(--navy);margin:0}
+.dlv .lead{margin:0;font-size:17px;line-height:1.6;color:#555}
+.agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.agbar p{margin:0;font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
+.agbar p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:#fff}
+.agbar b{font-weight:400}
+.dico{width:46px;height:46px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
+.dico.soft{background:rgba(255,103,46,.1)}
+.agbar .dico{width:34px;height:34px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px}
+.dstep{position:relative;background:#fff;border:1px solid #e3e3e3;border-radius:16px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 20px rgba(23,23,58,.06);color:var(--ink)}
+.dstep h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:17px;line-height:24px;color:var(--navy);margin:0}
+.dstep p{margin:0;font-size:13px;line-height:1.55;color:#555}
+.dstep:not(:last-child)::after{content:"";position:absolute;right:-21px;top:44px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
+.gov{border:1.5px dashed var(--navy);border-radius:14px;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.gov p{margin:0;font-size:14px;line-height:21px;color:#555}
+.gov p:first-of-type{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy)}
+.gov b{font-weight:400}
+.why .sub{margin-top:56px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange)}
+@media (max-width:1100px){
+  .dlv{padding:56px 20px}
+  .dlv h2{font-size:28px}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow .dstep:nth-child(3n)::after{display:none}
+  .why .sub{margin-top:40px}
+}
+@media (max-width:640px){
+  .flow{grid-template-columns:minmax(0,1fr);gap:26px}
+  .flow .dstep::after,.flow .dstep:nth-child(3n)::after{display:block;right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%) rotate(135deg)}
+  .flow .dstep:last-child::after{display:none}
+}
+
+/* leadership view: vision line, engagement strip, approach and assets row */
+.why .intro,.lower .intro{margin:12px 0 0;max-width:860px}
+.asset .tag{display:inline-block;align-self:flex-start;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:16px}
+.lower .more{margin:30px 0 0}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pbox{background:#fff;border:1px solid #e3e3e3;border-radius:14px;padding:16px 22px}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
+.pbox p:first-child{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--navy);margin-bottom:4px}
+.pbox b{font-weight:400}
+a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;color:var(--orange)}
+@media (max-width:1100px){.pair{grid-template-columns:1fr}}
+
+/* lead review: accelerators row and what you get */
+.pair.three{grid-template-columns:repeat(3,1fr)}
+.dlv .accel{margin-top:6px}
+.dlv .acch{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;color:var(--navy);margin:0 0 14px}
+@media (max-width:1100px){.pair.three{grid-template-columns:1fr}}
+
+/* page completion: outcome line, proof sections, other services, orange hero */
+.dlv .outcome{margin:0;font-size:17px;line-height:26px;color:var(--ink)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
+.contrast p{margin:0;font-size:20px;line-height:30px}
+.contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:26px}
+.quad .asset,.pair .asset{grid-column:auto}
+.lower .pair{margin-top:26px}
+.asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
+.asset ul li{margin:0 0 6px}
+.asset .more{margin-top:14px;font-size:16px}
+.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a:hover{text-decoration:underline}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.line.big{background:transparent}
+@media (max-width:1100px){.quad{grid-template-columns:1fr}}
+
+/* what we do heading */
+.lower.wwd{padding:28px 37px 30px}
+@media (max-width:1100px){.lower.wwd{padding:20px 20px 24px}}
+
+/* next best action */
+.cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
+.cta h2{font-size:38px;line-height:48px;color:var(--navy)}
+.cta p{max-width:720px;margin:12px auto 26px}
+
+/* footer */
+.ftr{border-top:1px solid #e3e3e3;padding:34px 47px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;font-size:16px}
+.ftr nav{display:flex;gap:30px;flex-wrap:wrap}
+.ftr a{text-decoration:none}
+.ftr .push{flex:1}
+.ftr .soc{display:flex;gap:14px}
+.ftr .soc img{width:26px;height:26px;display:block}
+.ftr .legal{width:100%;display:flex;gap:30px;flex-wrap:wrap;font-size:14px;color:#555}
+
+@media (max-width:1100px){
+  .hdr{height:auto;padding:16px 20px;flex-wrap:wrap;gap:14px}
+  .nav{gap:18px;flex-wrap:wrap;margin:0}
+  .nav .dd{padding:0;margin:0}
+  .nav .menu{min-width:0;width:calc(100vw - 40px)}
+  .hero{padding:26px 20px 28px}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero h1{font-size:36px;line-height:44px}
+  .layout{grid-template-columns:1fr;padding:24px 20px}
+          .cards.c3,.cards.c2,.steps,.value{grid-template-columns:1fr}
+  section.blk h2,.approach h2{font-size:28px;line-height:36px}
+}
+
+/* sub-pages: previous / next strip, deliverables band, tile buttons */
+.pn{border-bottom:1px solid #e3e3e3}
+.pn .mid{font-family:"Gilroy-Medium",Arial,sans-serif;font-size:15px;color:#555}
+.deliver{padding:52px 37px 56px}
+.deliver .in{max-width:1366px;margin:0 auto}
+.deliver h2{font-size:38px;line-height:46px;color:var(--navy)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.act{margin-top:20px}
+/* extra bands borrowed in idea from the team draft, rebuilt in site colours and the one card spec */
+.band.grey{background:var(--grey)}
+.band .head{max-width:1366px;margin:0 auto 26px}
+.band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
+.band .head p{margin:10px 0 0;max-width:860px}
+.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin:0 0 14px}
+.pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .who b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
+.pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:17px;line-height:25px}
+.pcard .pf span{color:#555}
+.pcard .pf b{font-family:"Gilroy-Bold",Arial,sans-serif;text-align:right}
+.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
+.pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
+.pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.dgrid.two{grid-template-columns:repeat(2,1fr)}
+.dgrid .asset,.quad .asset{grid-column:auto}
+.prev{background:var(--grey);padding:16px;margin:0 0 18px;min-height:190px;display:flex;flex-direction:column;gap:9px;justify-content:center}
+.prev .r{display:flex;align-items:center;gap:12px;font-size:15px;line-height:20px}
+.prev .r em{font-style:normal;width:96px;flex:none}
+.prev .trk{flex:1;height:14px;border-radius:7px;background:#e3e3e3;overflow:hidden}
+.prev .trk i{display:block;height:100%;background:var(--orange)}
+.prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:12.5px;line-height:1;padding:6px 0;border-radius:50px;background:var(--amber);color:#111}
+.prev .tg.big{background:var(--orange);color:#fff}
+.prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.prev .fl .col{display:flex;flex-direction:column;gap:8px}
+.prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:8px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
+.prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
+.prev .fl .nd.no{border-style:dashed}
+.prev .fl .hub{background:var(--orange);color:#fff;border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px}
+.prev .fl .ar{color:var(--orange);font-size:20px}
+.prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.prev .doc .bar{display:block;height:8px;background:#e3e3e3}
+.prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
+.prev .doc .ft{display:flex;gap:8px;margin-top:4px}
+@media (max-width:1100px){
+  .band .head{padding:0}
+  .band .head h2{font-size:30px;line-height:38px}
+  .quad,.dgrid.two{grid-template-columns:1fr}
+  .deliver{padding:36px 20px}
+  .deliver h2{font-size:30px;line-height:38px}
+  .dgrid{grid-template-columns:1fr}
+  .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
+}
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.22);margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:15px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:26px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:34px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:21px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
+.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a:hover{text-decoration:underline}
+/* foundation page: scoping strip, fit cards */
+.pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
+.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope p{margin:8px 0 0;max-width:780px;font-size:19px;line-height:29px}
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:17px;line-height:26px}
+.deliver .depth{margin-top:26px}
+.deliver .depth+.dgrid{margin-top:12px}
+@media (max-width:1100px){
+  .scope{padding:28px 20px}
+  .scope h2{font-size:26px;line-height:34px}
+}
+
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
+/* print and PDF: keep every colour, open every answer, drop the controls */
+@page{size:A4;margin:10mm 8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
+  .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  h1,h2,h3{break-after:avoid;page-break-after:avoid}
+  .gfx svg{max-width:100%;height:auto}
+  .hero .art{display:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+  <a class="logo" href="https://xponent.ai/"><img src="assets/img/logo.png" alt="xponent.ai"></a>
+  <nav class="nav" aria-label="Main">
+    <div class="dd">
+      <a class="on" href="https://xponent.ai/product/" aria-haspopup="true">Capabilities<span class="caret">&#9660;</span></a>
+      <ul class="menu" aria-label="Capabilities">
+        <li><a href="https://xponent.ai/product/">Data strategy and AI advisory services</a></li>
+        <li><a href="https://xponent.ai/product/">Databricks data engineering services</a></li>
+        <li><a href="https://xponent.ai/product/">Databricks Genie &amp; Agentic AI solutions</a></li>
+        <li><a class="cur" aria-current="page" href="index.html">Customer Data Platform (CDP) transformation</a></li>
+        <li><a href="https://xponent.ai/product/">SAP-Databricks solution engineering</a></li>
+        <li><a href="https://xponent.ai/product/">Data platform modernization</a></li>
+        <li><a href="https://xponent.ai/product/">Data migration services</a></li>
+        <li><a href="https://xponent.ai/product/">Data &amp; AI governance solutions</a></li>
+        <li><a href="https://xponent.ai/product/">Data &amp; AI cost management &amp; optimization</a></li>
+        <li><a href="https://xponent.ai/product/">Databricks managed services</a></li>
+      </ul>
+    </div>
+    <a href="https://xponent.ai/retail/">Industries &amp; Use Cases<span class="caret">&#9660;</span></a>
+    <a href="https://xponent.ai/engagement-models/">Engagement Models<span class="caret">&#9660;</span></a>
+    <a href="https://xponent.ai/about/">About Us</a>
+    <a href="https://xponent.ai/career/">Career</a>
+  </nav>
+  <span class="push"></span>
+  <a class="btn solid" href="https://xponent.ai/resources-library/">Resources</a>
+  <a class="btn line" href="https://xponent.ai/contact-us/">Contact us</a>
+  <span class="search" aria-hidden="true">&#9906;</span>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-grid">
+    <div>
+      <p class="kicker">CDP Transformation</p>
+      <h1 id="h1">AI Customer Intelligence</h1>
+      <p class="lede">Know which AI use cases are worth building on your customer data, and keep each one inside limits you have agreed.</p>
+      <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Find your first AI use case</a><a class="btn ghost big" href="#get">See what you get</a></div>
+    </div>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="AI Customer Intelligence: Definitions, Use cases, Controls"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Definitions</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Use cases</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Controls</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">AI Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Intelligence</text></svg>
+  </div>
+</section>
+
+<nav class="pn" aria-label="Other CDP services"><span class="mid">Also available</span><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a href="customer-foundation.html">Customer Foundation</a><a href="audience-activation.html">Audience Activation</a></nav>
+<div class="whathead"><h2>What AI Customer Intelligence covers</h2>
+  <p>Four parts that work together or on their own. Take all four, or only the part you need.</p></div>
+
+<section class="band peach" aria-labelledby="s1"><div class="row">
+  <div class="sc"><h2 id="s1">Shared Metric Definitions: Each Measure Defined Once</h2>
+    <p>Shared Metric Definitions record every customer measure in one register: active customer, lapsing customer, lifetime value and the rest. Each entry states its formula, its source data, its owner and the date it was approved. Reports, audiences and every AI use case read from the register, so two teams asking the same question receive the same number.</p></div>
+  <div class="gfx"><div class="pill">Metric Definitions</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="A metric register where each measure has a formula and owner, read by reports, audiences and AI use cases"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="20" width="300" height="230" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="20" width="300" height="38" rx="12" fill="#FF672E"/><text class="b w" x="170.0" y="44.25" font-size="15" text-anchor="middle">METRIC REGISTER</text><text class="b" x="40" y="84" font-size="13" text-anchor="start">Measure</text><text class="b" x="150" y="84" font-size="13" text-anchor="start">Formula</text><text class="b" x="250" y="84" font-size="13" text-anchor="start">Owner</text><text x="40" y="120" font-size="13" text-anchor="start">Active customer</text><rect x="150" y="110" width="64" height="8" fill="#E3E3E3"/><rect x="244" y="102" width="64" height="26" rx="13" fill="#FFAA05"/><text x="276.0" y="119.2" font-size="12" text-anchor="middle">Owner</text><text x="40" y="170" font-size="13" text-anchor="start">Lapsing customer</text><rect x="150" y="160" width="64" height="8" fill="#E3E3E3"/><rect x="244" y="152" width="64" height="26" rx="13" fill="#FFAA05"/><text x="276.0" y="169.2" font-size="12" text-anchor="middle">Owner</text><text x="40" y="220" font-size="13" text-anchor="start">Lifetime value</text><rect x="150" y="210" width="64" height="8" fill="#E3E3E3"/><rect x="244" y="202" width="64" height="26" rx="13" fill="#FFAA05"/><text x="276.0" y="219.2" font-size="12" text-anchor="middle">Owner</text><path d="M320 135 L420 64" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="422" y="40" width="160" height="48" rx="8" fill="#FFAA05"/><text x="502.0" y="69.25" font-size="15" text-anchor="middle">Reports</text><path d="M320 135 L420 134" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="422" y="110" width="160" height="48" rx="8" fill="#FFAA05"/><text x="502.0" y="139.25" font-size="15" text-anchor="middle">Audiences</text><path d="M320 135 L420 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="422" y="180" width="160" height="48" rx="8" fill="#FFAA05"/><text x="502.0" y="209.25" font-size="15" text-anchor="middle">AI use cases</text><rect x="20" y="276" width="560" height="46" rx="23" fill="#FF672E"/><text class="b w" x="300.0" y="304.95" font-size="17" text-anchor="middle">ONE DEFINITION, EVERY USE</text></svg>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="s2"><div class="row flip">
+  <div class="sc"><h2 id="s2">AI Use Case Discovery: High Value, Highly Feasible First</h2>
+    <p>AI Use Case Discovery lists the customer questions worth answering with AI, such as which customers are likely to stop buying or which category a customer is likely to buy next. Each candidate is scored for value, data readiness and risk. The shortlist names the data needed, an owner and the measure of success for every use case.</p></div>
+  <div class="gfx"><div class="pill">AI Use Case Discovery</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Candidate AI use cases placed on a grid of value against feasibility, with the high value, high feasibility corner marked as the place to start"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="60" y="16" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="16" width="255" height="122" fill="#FBDACE" stroke="#FF672E" stroke-width="2"/><rect x="60" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><text x="72" y="36" font-size="12" fill="#777">Valuable, harder</text><text class="b" x="337" y="36" font-size="13" style="fill:#FF672E">START HERE</text><text x="72" y="168" font-size="12" fill="#777">Park for now</text><text x="337" y="168" font-size="12" fill="#777">Easy, smaller gain</text><rect x="337" y="48" width="225" height="30" rx="15" fill="#FFAA05"/><text x="449.5" y="68" font-size="13" text-anchor="middle">Customers likely to leave</text><rect x="337" y="88" width="170" height="30" rx="15" fill="#FFAA05"/><text x="422" y="108" font-size="13" text-anchor="middle">Audience to build</text><rect x="72" y="60" width="190" height="30" rx="15" fill="#FFAA05"/><text x="167" y="80" font-size="13" text-anchor="middle">Question to answer</text><rect x="337" y="184" width="200" height="30" rx="15" fill="#FFAA05"/><text x="437" y="204" font-size="13" text-anchor="middle">Next likely category</text><text class="b" transform="rotate(-90 30 143)" x="30" y="143" font-size="13" text-anchor="middle">Value</text><text class="b" x="320" y="292" font-size="13" text-anchor="middle">Feasibility</text><rect x="20" y="302" width="560" height="32" rx="16" fill="#FF672E"/><text class="b w" x="300" y="323" font-size="14" text-anchor="middle">SCORED ON VALUE, DATA READINESS AND RISK</text></svg>
+  </div>
+</div></section>
+
+<section class="band peach" aria-labelledby="s3"><div class="row">
+  <div class="sc"><h2 id="s3">AI Controls and Approvals: Limits Agreed Before Anything Is Built</h2>
+    <p>AI Controls and Approvals are written before a use case is built. Each one records what the assistant may read, what it may propose and who approves it. An assistant sees only the fields its task needs, every step is logged, and questions with known answers test it before launch.</p></div>
+  <div class="gfx"><div class="pill">AI Controls</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Each AI use case has written limits: what it may read, what it may propose, who approves it, and a log of every step, tested before launch"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="20" width="150" height="46" rx="8" fill="#FF672E"/><text class="b w" x="89.0" y="48.25" font-size="15" text-anchor="middle">MAY READ</text><rect x="172" y="20" width="414" height="46" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="379.0" y="48.6" font-size="16" text-anchor="middle">Only the fields the task needs</text><rect x="14" y="80" width="150" height="46" rx="8" fill="#FF672E"/><text class="b w" x="89.0" y="108.25" font-size="15" text-anchor="middle">MAY PROPOSE</text><rect x="172" y="80" width="414" height="46" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="379.0" y="108.6" font-size="16" text-anchor="middle">Suggestions and drafts for review</text><rect x="14" y="140" width="150" height="46" rx="8" fill="#FF672E"/><text class="b w" x="89.0" y="168.25" font-size="15" text-anchor="middle">APPROVED BY</text><rect x="172" y="140" width="414" height="46" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="379.0" y="168.6" font-size="16" text-anchor="middle">A named person</text><rect x="14" y="200" width="150" height="46" rx="8" fill="#FF672E"/><text class="b w" x="89.0" y="228.25" font-size="15" text-anchor="middle">LOGGED</text><rect x="172" y="200" width="414" height="46" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="379.0" y="228.6" font-size="16" text-anchor="middle">Every step, recorded so it can be checked</text><rect x="14" y="270" width="572" height="48" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300.0" y="299.25" font-size="15" text-anchor="middle">Tested against questions with known answers before launch</text></svg>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="s4"><div class="row flip">
+  <div class="sc"><h2 id="s4">Prove One Use Case: Built and Tested on Your Data</h2>
+    <p>Prove One Use Case takes the first use case on the shortlist from idea to a working result on your own data. We build it, test it with questions that have known answers, and show what it does and where it stops, so the decision to scale rests on evidence. It starts with one use case and extends to the full shortlist as the controls prove themselves. The questions come from the <a href="benchmark-question-set.html">Benchmark Question Set</a>.</p></div>
+  <div class="gfx"><div class="pill">Prove One Use Case</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="One shortlisted use case is built on your data, tested with questions that have known answers, then shown to an approver before scaling"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="94" y="72" font-size="15" text-anchor="middle">Use case</text><text x="94" y="94" font-size="13" text-anchor="middle">from the shortlist</text><path d="M174 76 L212 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="214" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="294" y="72" font-size="15" text-anchor="middle">Built on</text><text x="294" y="94" font-size="13" text-anchor="middle">your data</text><path d="M374 76 L412 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="36" width="170" height="80" rx="10" fill="#FF672E"/><text class="b w" x="499" y="72" font-size="15" text-anchor="middle">Tested with</text><text class="w" x="499" y="94" font-size="13" text-anchor="middle">known answers</text><path d="M499 116 L499 148" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="150" width="170" height="70" rx="10" fill="#FFAA05"/><text class="b" x="499" y="180" font-size="15" text-anchor="middle">Approver decides</text><text x="499" y="202" font-size="13" text-anchor="middle">before scaling</text><rect x="40" y="244" width="520" height="38" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="268" font-size="14" text-anchor="middle">What it does and where it stops, shown before it grows</text><rect x="20" y="298" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="321" font-size="14" text-anchor="middle">ONE USE CASE FIRST, THEN THE SHORTLIST</text></svg>
+  </div>
+</div></section>
+
+<section class="scope" aria-labelledby="scoph"><div class="in">
+  <div><h2 id="scoph">Not sure which part you need?</h2>
+    <p>Tell us where your customer measures and AI ideas stand today. We will sort it into what to define now, what can wait and what to leave out.</p></div>
+  <a class="btn white big" href="https://xponent.ai/contact-us/">Sort what to do first</a>
+</div></section>
+
+<section class="lower fit" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">Is this the right moment?</h2>
+  <p class="intro">AI Customer Intelligence pays off when AI ideas outrun agreed definitions and limits. It can wait when the customer data itself is not yet trusted.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>Two teams quote different numbers for the same customer measure</li>
+        <li>AI ideas are stacking up and no one can rank them</li>
+        <li>You want AI to work with customer data, but the limits are not agreed</li>
+        <li>A pilot stalled because no one could say whether it was working</li>
+      </ul></article>
+    <article class="asset no"><h3>This can wait when</h3>
+      <ul>
+        <li>Customer records still disagree across systems</li>
+        <li>No one owns the customer measures</li>
+        <li>There is no customer question you want AI to answer yet</li>
+      </ul>
+      <p class="more">Records not yet trusted? Start with <a href="customer-foundation.html">Customer Foundation</a>. Not sure which applies? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="approach" aria-labelledby="runh"><div class="in">
+  <h2 id="runh">How it runs</h2>
+  <p class="big">Every engagement follows four steps. The first two end in a written register and shortlist, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find which measures disagree and what each use case needs</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the customer measures in use, where they disagree, and the data each candidate AI use case would need.</p>
+      <p><b>What you hold</b> A map of your measures and the data gaps for each idea.</p>
+      <p><b>What we need</b> The people who report on customers, and access to the reports they use.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Define</b><small>Agree each measure once and rank the use cases</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree each measure&rsquo;s formula and owner, and score every use case for value, data readiness and risk.</p>
+      <p><b>What you hold</b> A written metric register and a scored shortlist.</p>
+      <p><b>What we need</b> Decisions from the owners of each measure.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Prove the first use case on your data</small></span></summary>
+      <div class="body"><p><b>What we do</b> We build the first use case, set its limits and test it with questions that have known answers.</p>
+      <p><b>What you hold</b> A tested use case with written controls.</p>
+      <p><b>What we need</b> A named approver and a few people to check the answers.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Your team runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the register, the shortlist and the controls pack, and show your team how to extend them.</p>
+      <p><b>What you hold</b> Records your team can run and explain.</p>
+      <p><b>What we need</b> Named owners, ready to take it on.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent for your customer intelligence</h2>
+  <div class="quad">
+    <article class="asset"><h3>One number per measure</h3><p>Each customer measure has one definition and one owner, so two teams never get two numbers.</p></article>
+    <article class="asset"><h3>A limit before any build</h3><p>What an AI use case may read, what it may propose and who approves it are written down before it is built.</p></article>
+    <article class="asset"><h3>Tested with known answers</h3><p>Every use case is checked with questions whose answers we already know, before it works on your data and after every change.</p></article>
+    <article class="asset"><h3>Built on the platform you run</h3><p>We build on the CDP or data platform you already have, so the intelligence is not tied to one tool.</p></article>
+  </div>
+</div></section>
+
+<section class="deliver" id="get" aria-labelledby="dh"><div class="in">
+  <h2 id="dh">What you get</h2>
+  <div class="depth"><p class="h">Built and running</p></div>
+  <div class="dgrid">
+    <article class="asset"><h3>A tested first use case</h3><p>One AI use case working on your data, with its limits in force.</p></article>
+    <article class="asset"><h3>Measures in one register</h3><p>Every customer measure defined once, and read by reports, audiences and AI use cases.</p></article>
+    <article class="asset"><h3>AI controls in force</h3><p>What each assistant may read and propose, who approves, and every step logged.</p></article>
+  </div>
+  <div class="depth"><p class="h">Written down</p></div>
+  <div class="dgrid">
+    <article class="asset"><h3>Metric register</h3><p>Every customer measure with its formula, owner and approval date.</p></article>
+    <article class="asset"><h3>AI use case shortlist</h3><p>Candidates scored for value, data readiness and risk, each with its data, owner and success measure.</p></article>
+    <article class="asset"><h3>AI controls pack</h3><p>What each assistant may read and propose, who approves, how every step is logged, and the test questions.</p></article>
+  </div>
+</div></section>
+
+<section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Questions we are often asked</h2>
+  <div class="faq" style="margin-top:22px">
+    <details><summary>Do we need AI use cases in mind already?</summary><p>No. Discovery lists the customer questions worth answering with AI and ranks them by value, data readiness and risk.</p></details>
+    <details><summary>Will an AI assistant see all our customer data?</summary><p>No. An assistant sees only the fields its task needs, and every step is logged.</p></details>
+    <details><summary>How do you test an AI use case?</summary><p>With questions whose answers we already know, before it works on your data and after every change. See the <a href="benchmark-question-set.html">Benchmark Question Set</a>.</p></details>
+    <details><summary>How is this different from Customer Foundation?</summary><p>The foundation builds the customer record. AI Customer Intelligence uses it: it defines the measures, chooses the use cases and sets the controls. If your records are not trusted yet, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
+    <details><summary>How is this different from Audience Activation?</summary><p>AI Customer Intelligence decides which customer questions AI should answer, and under what limits. <a href="audience-activation.html">Audience Activation</a> turns audiences into reach across your channels.</p></details>
+  </div>
+</div></section>
+
+<section class="cta" aria-labelledby="ctah">
+  <h2 id="ctah">Ready to find your first AI use case?</h2>
+  <p>Tell us what you want AI to do with your customer data and which platform it would run on. We will come back with a scope.</p>
+  <a class="btn solid big" href="https://xponent.ai/contact-us/">Find your first AI use case</a>
+</section>
+</main>
+
+<footer class="ftr">
+  <nav aria-label="Footer">
+    <a href="https://xponent.ai/product/">Services</a><a href="https://xponent.ai/engagement-models/">Engagement Models</a><a href="https://xponent.ai/about/">About Us</a><a href="https://xponent.ai/career/">Career</a><a href="https://xponent.ai/resources-library/">Resources</a>
+  </nav>
+  <span class="push"></span>
+  <div class="soc">
+    <a href="https://www.facebook.com/profile.php?id=61556573188140" aria-label="Facebook"><img src="assets/img/ic-facebook.png" alt=""></a>
+    <a href="https://www.linkedin.com/company/xponent-ai/" aria-label="LinkedIn"><img src="assets/img/ic-linkedin.png" alt=""></a>
+    <a href="https://twitter.com/xponent_ai" aria-label="X"><img src="assets/img/ic-twitter.png" alt=""></a>
+    <a href="https://youtube.com" aria-label="YouTube"><img src="assets/img/ic-youtube.png" alt=""></a>
+  </div>
+  <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
+</footer>
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
+<script>
+(function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
+function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
+window.addEventListener('beforeprint',openAll);window.addEventListener('afterprint',restore);
+if(window.matchMedia){var mq=window.matchMedia('print');var h=function(e){if(e.matches)openAll();else restore()};if(mq.addEventListener)mq.addEventListener('change',h);else if(mq.addListener)mq.addListener(h)}})();
+</script>
+</body>
+</html>
