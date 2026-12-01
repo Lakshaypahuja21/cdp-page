@@ -456,13 +456,102 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .faq details p a:hover{text-decoration:underline}
 .pn .cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+/* assessment page: tangible visuals, who does what, what we need, readout */
+.vz{width:100%;font-family:"Gilroy-Medium",Arial,sans-serif;color:var(--ink)}
+.vz-t{display:flex;justify-content:space-between;align-items:center;margin:0 0 12px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:17px;line-height:24px;color:var(--navy)}
+.vz-t em{font-style:normal;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.vz-h{margin:16px 0 8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.vz-n{margin:14px 0 0;font-size:15.5px;line-height:23px}
+.vz-arrow{margin:12px 0;padding:8px 14px;background:var(--navy);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;text-align:center}
+.smap{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.smap li{background:#fff;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.smap .sn{display:flex;flex-direction:column;gap:1px}
+.smap .sn b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:22px;color:var(--navy)}
+.smap .sn span{font-size:13.5px;line-height:19px}
+.jp{flex:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:1;padding:7px 12px;border-radius:50px;white-space:nowrap}
+.jp.ok{background:var(--teal);color:var(--navy)}
+.jp.mid{background:var(--amber);color:#111}
+.jp.no{background:var(--orange);color:#fff}
+.sres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.sres div{background:#fff;padding:10px 12px;display:flex;flex-direction:column;gap:2px;border-top:4px solid var(--orange)}
+.sres b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14.5px;line-height:20px;color:var(--navy)}
+.sres span{font-size:12.5px;line-height:18px}
+.scard{display:grid;gap:8px}
+.srw{font:inherit;display:grid;grid-template-columns:96px 1fr 92px;align-items:center;gap:12px;text-align:left;background:#fff;border:2px solid transparent;padding:10px 14px;cursor:pointer;color:var(--ink)}
+.srw:hover{border-color:var(--peach)}
+.srw:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.srw[aria-pressed="true"]{border-color:var(--orange)}
+.srw .an{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--navy)}
+.srw .bar{height:14px;border-radius:7px;background:#E3E3E3;overflow:hidden;display:block}
+.srw .bar i{display:block;height:100%;background:var(--orange);border-radius:7px}
+.srw .lv{font-size:13.5px;text-align:right}
+.chain{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0 22px}
+.chain[hidden]{display:none}
+.chain li{position:relative;background:#fff;padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;font-size:13.5px;line-height:19px}
+.chain li b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.chain li em{align-self:flex-start;font-style:normal;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:11.5px;line-height:1;background:var(--amber);color:#111;border-radius:50px;padding:5px 10px;margin-top:2px}
+.chain li:not(:last-child)::after{content:"";position:absolute;right:-17px;top:16px;width:8px;height:8px;border-right:3px solid var(--orange);border-top:3px solid var(--orange);transform:rotate(45deg)}
+.mx2{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 0 22px 26px}
+.mx2 .cell{background:#fff;padding:12px 14px 14px;min-height:112px;border-top:5px solid #cfcfcf}
+.mx2 .cell h4{margin:0 0 8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;line-height:20px;color:var(--navy)}
+.mx2 .cell p{margin:0 0 7px;font-size:14px;line-height:20px;display:flex;gap:8px;align-items:flex-start}
+.mx2 .cell p.em{color:#555}
+.mx2 .cell i{flex:none;width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-style:normal;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:22px;text-align:center}
+.mx2 .do{border-top-color:var(--teal)}
+.mx2 .nx{border-top-color:var(--amber)}
+.mx2 .fi{border-top-color:var(--orange)}
+.mx2 .ya,.mx2 .yb{position:absolute;left:0;writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.mx2 .ya{top:0}
+.mx2 .yb{bottom:22px}
+.mx2 .xa,.mx2 .xb{position:absolute;bottom:0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.mx2 .xa{left:26px}
+.mx2 .xb{right:0}
+.wd,.need{display:grid;gap:24px;margin-top:26px}
+.wd{grid-template-columns:repeat(3,1fr)}
+.need{grid-template-columns:repeat(3,1fr)}
+.wd .asset,.need .asset{grid-column:auto}
+.wd ul,.need ul{margin:10px 0 0;padding-left:20px}
+.wd li,.need li{margin:0 0 8px;font-size:17px;line-height:26px}
+.who{display:inline-block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:1;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:50px;margin-bottom:12px}
+.who.ai{background:var(--amber);color:#111}
+.who.co{background:var(--navy);color:#fff}
+.who.yo{background:var(--peach);color:var(--navy)}
+.qc .rows .bar{width:120px;height:12px;border-radius:6px;background:#E3E3E3;overflow:hidden;display:block;flex:none}
+.qc .rows .bar i{display:block;height:100%;border-radius:6px}
+.qc .rows .bar i.ok{background:var(--teal)}.qc .rows .bar i.mid{background:var(--amber)}.qc .rows .bar i.no{background:var(--orange)}
+.qc .rows li{display:grid;grid-template-columns:110px 180px 130px 1fr;align-items:center}
+.qc .rows .rt{min-width:0}
+.qc .tally{margin:0 0 14px;font-size:17px;line-height:26px}
+.qc .first{margin:0 0 16px;padding:12px 16px;background:var(--peach);font-size:17px;line-height:26px}
+@media (max-width:1100px){
+  .wd,.need{grid-template-columns:1fr}
+  .chain{grid-template-columns:1fr 1fr;gap:10px 22px}
+  .chain li:nth-child(2)::after{display:none}
+}
+@media (max-width:560px){
+  .srw{grid-template-columns:78px 1fr;gap:6px 10px}
+  .srw .lv{grid-column:1 / -1;text-align:left}
+  .chain{grid-template-columns:1fr}
+  .chain li::after{display:none}
+  .mx2{grid-template-columns:1fr}
+  .mx2 .ya,.mx2 .yb,.mx2 .xa,.mx2 .xb{display:none}
+  .mx2{padding-left:0}
+  .sres{grid-template-columns:1fr}
+  .smap li{flex-direction:column;align-items:flex-start}
+  .qc .rows .bar{width:100%}
+  .gfx{padding-top:96px}
+}
+@media (max-width:1100px){
+  .qc .rows li{display:flex}
+  .qc .rows .rt{flex:1 1 320px}
+}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
   *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
   .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
   .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
-  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx,.vz{break-inside:avoid;page-break-inside:avoid}
   h1,h2,h3{break-after:avoid;page-break-after:avoid}
   .gfx svg{max-width:100%;height:auto}
   .hero .art{display:none !important}
@@ -551,10 +640,12 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </form>
   <div class="res" id="qcRes" hidden tabindex="-1" aria-live="polite">
     <h3 id="qcResH">Your indicative readout</h3>
+    <p class="tally" id="qcTally"></p>
     <ul class="rows" id="qcRows"></ul>
     <p class="all" id="qcAll"></p>
+    <p class="first" id="qcFirst" hidden></p>
     <div class="rbtns"><a class="btn solid big" href="https://xponent.ai/contact-us/">Scope Your CDP Assessment</a><button type="button" class="btn line big" id="qcAgain">Start again</button></div>
-    <p class="fine">An indicative readout from five answers, not a review of your data.</p>
+    <p class="fine">An indicative readout from five answers, not a review of your data. The bars show how you answered, not a score.</p>
   </div>
 </div></section>
 
@@ -562,7 +653,12 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s1">Source and Identity Review: What Is Collected and How It Joins</h2>
     <p>We list every customer data source, how it identifies a customer and what consent it holds. The share of customers matched across systems and the number of duplicate records are measured on live data, so you see which sources join cleanly, which join poorly and which customers cannot be reached for lack of consent.</p></div>
   <div class="gfx"><div class="pill">Source and Identity Review</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Sources, identity and consent reviewed on live data, each with a measured result and linked evidence"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="16" y="22" width="180" height="230" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="16" y="22" width="180" height="38" rx="12" fill="#FF672E"/><text class="b w" x="106.0" y="46.25" font-size="15" text-anchor="middle">SOURCES</text><text x="106" y="96" font-size="14" text-anchor="middle">Join quality</text><rect x="36" y="112" width="140" height="18" rx="9" fill="#E3E3E3"/><rect x="36" y="112" width="105" height="18" rx="9" fill="#FFAA05"/><rect x="36" y="152" width="110" height="8" fill="#E3E3E3"/><rect x="36" y="172" width="84" height="8" fill="#E3E3E3"/><rect x="46" y="204" width="120" height="30" rx="15" fill="#FFAA05"/><text x="106.0" y="223.55" font-size="13" text-anchor="middle">evidence</text><rect x="212" y="22" width="180" height="230" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="212" y="22" width="180" height="38" rx="12" fill="#FF672E"/><text class="b w" x="302.0" y="46.25" font-size="15" text-anchor="middle">IDENTITY</text><text x="302" y="96" font-size="14" text-anchor="middle">Duplicate rate</text><rect x="232" y="112" width="140" height="18" rx="9" fill="#E3E3E3"/><rect x="232" y="112" width="56" height="18" rx="9" fill="#FFAA05"/><rect x="232" y="152" width="110" height="8" fill="#E3E3E3"/><rect x="232" y="172" width="84" height="8" fill="#E3E3E3"/><rect x="242" y="204" width="120" height="30" rx="15" fill="#FFAA05"/><text x="302.0" y="223.55" font-size="13" text-anchor="middle">evidence</text><rect x="408" y="22" width="180" height="230" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="408" y="22" width="180" height="38" rx="12" fill="#FF672E"/><text class="b w" x="498.0" y="46.25" font-size="15" text-anchor="middle">CONSENT</text><text x="498" y="96" font-size="14" text-anchor="middle">Reachable customers</text><rect x="428" y="112" width="140" height="18" rx="9" fill="#E3E3E3"/><rect x="428" y="112" width="84" height="18" rx="9" fill="#FFAA05"/><rect x="428" y="152" width="110" height="8" fill="#E3E3E3"/><rect x="428" y="172" width="84" height="8" fill="#E3E3E3"/><rect x="438" y="204" width="120" height="30" rx="15" fill="#FFAA05"/><text x="498.0" y="223.55" font-size="13" text-anchor="middle">evidence</text><rect x="40" y="278" width="520" height="44" rx="22" fill="#FF672E"/><text class="b w" x="300.0" y="305.6" font-size="16" text-anchor="middle">MEASURED ON LIVE DATA</text></svg>
+    <div class="vz" role="group" aria-label="Illustrative source and identity map: each source, how it identifies a customer, whether it joins to the customer record and what consent it holds">
+      <p class="vz-t"><span>Source and identity map</span><em>Illustrative</em></p>
+      <ul class="smap"><li><div class="sn"><b>Store sales</b><span>Identifies a customer by customer number or phone</span><span>Consent held: not held</span></div><span class="jp mid">Joins partly</span></li><li><div class="sn"><b>Web shop</b><span>Identifies a customer by email or customer number</span><span>Consent held: email, SMS</span></div><span class="jp ok">Joins cleanly</span></li><li><div class="sn"><b>Email platform</b><span>Identifies a customer by email address</span><span>Consent held: email</span></div><span class="jp ok">Joins cleanly</span></li><li><div class="sn"><b>Mobile app</b><span>Identifies a customer by device ID or email</span><span>Consent held: push</span></div><span class="jp mid">Joins partly</span></li><li><div class="sn"><b>Service desk</b><span>Identifies a customer by email or phone</span><span>Consent held: not held</span></div><span class="jp no">Does not join</span></li></ul>
+      <p class="vz-arrow" aria-hidden="true">One customer record, with the measured results below</p>
+      <div class="sres"><div><b>Matched across systems</b><span>Measured on live data</span></div><div><b>Duplicate records</b><span>Measured on live data</span></div><div><b>Customers reachable</b><span>Where consent is held</span></div></div>
+    </div>
   </div>
 </div></section>
 
@@ -570,7 +666,13 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s2">Quality and Maturity Scoring: Every Score Linked to Evidence</h2>
     <p>Quality and Maturity Scoring rates data quality, identity, definitions, activation and governance on one scale, so you can compare areas and see where to start. AI agents run the repetitive checks, such as missing values, duplicate records and out-of-date feeds. Each score links to the query or record that supports it, so any finding can be checked.</p></div>
   <div class="gfx"><div class="pill">Quality and Maturity Scoring</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Five areas scored on one scale, each score linked to its evidence, with AI agents running checks and consultants reviewing"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><text x="20" y="45" font-size="15" text-anchor="start">Data quality</text><rect x="150" y="28" width="270" height="20" rx="10" fill="#E3E3E3"/><rect x="150" y="28" width="189" height="20" rx="10" fill="#FF672E"/><rect x="446" y="26" width="126" height="26" rx="13" fill="#FFAA05"/><text x="509.0" y="43.2" font-size="12" text-anchor="middle">linked evidence</text><text x="20" y="97" font-size="15" text-anchor="start">Identity</text><rect x="150" y="80" width="270" height="20" rx="10" fill="#E3E3E3"/><rect x="150" y="80" width="135" height="20" rx="10" fill="#FF672E"/><rect x="446" y="78" width="126" height="26" rx="13" fill="#FFAA05"/><text x="509.0" y="95.2" font-size="12" text-anchor="middle">linked evidence</text><text x="20" y="149" font-size="15" text-anchor="start">Definitions</text><rect x="150" y="132" width="270" height="20" rx="10" fill="#E3E3E3"/><rect x="150" y="132" width="162" height="20" rx="10" fill="#FF672E"/><rect x="446" y="130" width="126" height="26" rx="13" fill="#FFAA05"/><text x="509.0" y="147.2" font-size="12" text-anchor="middle">linked evidence</text><text x="20" y="201" font-size="15" text-anchor="start">Activation</text><rect x="150" y="184" width="270" height="20" rx="10" fill="#E3E3E3"/><rect x="150" y="184" width="108" height="20" rx="10" fill="#FF672E"/><rect x="446" y="182" width="126" height="26" rx="13" fill="#FFAA05"/><text x="509.0" y="199.2" font-size="12" text-anchor="middle">linked evidence</text><text x="20" y="253" font-size="15" text-anchor="start">Governance</text><rect x="150" y="236" width="270" height="20" rx="10" fill="#E3E3E3"/><rect x="150" y="236" width="148" height="20" rx="10" fill="#FF672E"/><rect x="446" y="234" width="126" height="26" rx="13" fill="#FFAA05"/><text x="509.0" y="251.2" font-size="12" text-anchor="middle">linked evidence</text><rect x="20" y="284" width="270" height="40" rx="20" fill="#FF672E"/><text class="b w" x="155.0" y="308.9" font-size="14" text-anchor="middle">AI AGENTS RUN THE CHECKS</text><rect x="310" y="284" width="270" height="40" rx="20" fill="#FF672E"/><text class="b w" x="445.0" y="308.9" font-size="14" text-anchor="middle">CONSULTANTS REVIEW</text></svg>
+    <div class="vz" role="group" aria-label="Illustrative maturity scorecard. Choose an area to see how its score is linked to a finding and its evidence">
+      <p class="vz-t"><span>Maturity scorecard</span><em>Illustrative</em></p>
+      <div class="scard" id="scard"><button type="button" class="srw" data-a="collect" aria-pressed="false" aria-controls="ch-collect"><span class="an">Collect</span><span class="bar"><i style="width:60%"></i></span><span class="lv">Level 3 of 5</span></button><button type="button" class="srw" data-a="unify" aria-pressed="true" aria-controls="ch-unify"><span class="an">Unify</span><span class="bar"><i style="width:40%"></i></span><span class="lv">Level 2 of 5</span></button><button type="button" class="srw" data-a="activate" aria-pressed="false" aria-controls="ch-activate"><span class="an">Activate</span><span class="bar"><i style="width:40%"></i></span><span class="lv">Level 2 of 5</span></button><button type="button" class="srw" data-a="measure" aria-pressed="false" aria-controls="ch-measure"><span class="an">Measure</span><span class="bar"><i style="width:40%"></i></span><span class="lv">Level 2 of 5</span></button><button type="button" class="srw" data-a="govern" aria-pressed="false" aria-controls="ch-govern"><span class="an">Govern</span><span class="bar"><i style="width:60%"></i></span><span class="lv">Level 3 of 5</span></button></div>
+      <p class="vz-h">How the selected score is linked to evidence</p>
+      <div id="chains"><ol class="chain" id="ch-collect" hidden><li><b>Finding</b><span>Two sources have no named owner</span></li><li><b>Evidence</b><span>Source inventory, with an owner column</span><em>Linked</em></li><li><b>Consultant</b><span>Reviewed against the evidence and signed off</span></li><li><b>Report</b><span>The finding is listed with its evidence and why it matters</span></li></ol><ol class="chain" id="ch-unify"><li><b>Finding</b><span>The same customer appears under more than one record</span></li><li><b>Evidence</b><span>Duplicate rate by source, measured on live data</span><em>Linked</em></li><li><b>Consultant</b><span>Reviewed against the evidence and signed off</span></li><li><b>Report</b><span>The finding is listed with its evidence and why it matters</span></li></ol><ol class="chain" id="ch-activate" hidden><li><b>Finding</b><span>An audience still reads a feed that stopped arriving</span></li><li><b>Evidence</b><span>Last event date for the feed behind each audience</span><em>Linked</em></li><li><b>Consultant</b><span>Reviewed against the evidence and signed off</span></li><li><b>Report</b><span>The finding is listed with its evidence and why it matters</span></li></ol><ol class="chain" id="ch-measure" hidden><li><b>Finding</b><span>&ldquo;Active customer&rdquo; is defined three different ways</span></li><li><b>Evidence</b><span>The three report definitions, side by side</span><em>Linked</em></li><li><b>Consultant</b><span>Reviewed against the evidence and signed off</span></li><li><b>Report</b><span>The finding is listed with its evidence and why it matters</span></li></ol><ol class="chain" id="ch-govern" hidden><li><b>Finding</b><span>Two systems hold different consent for the same customer</span></li><li><b>Evidence</b><span>Consent settings compared across the two systems</span><em>Linked</em></li><li><b>Consultant</b><span>Reviewed against the evidence and signed off</span></li><li><b>Report</b><span>The finding is listed with its evidence and why it matters</span></li></ol></div>
+      <p class="vz-n">AI agents run the checks. A consultant reviews every finding before it is listed.</p>
+    </div>
   </div>
 </div></section>
 
@@ -578,7 +680,26 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s3">Findings and Roadmap: Signed Off by a Consultant</h2>
     <p>Every finding is reviewed and signed off by a consultant before it reaches the report. Each one is tested against how your data actually flows, so the plan separates problems that cost you money from ones that only look untidy. The roadmap ranks fixes by effect and effort.</p></div>
   <div class="gfx"><div class="pill">Findings and Roadmap</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Findings are signed off by a consultant and ranked into a roadmap, after which the work is done in-house or by Xponent"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="30" width="150" height="150" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="89" y="58" font-size="15" text-anchor="middle">Findings</text><rect x="32" y="74" width="114" height="10" fill="#E3E3E3"/><rect x="32" y="104" width="114" height="10" fill="#E3E3E3"/><rect x="32" y="134" width="114" height="10" fill="#E3E3E3"/><path d="M164 105 L206 105" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="250" cy="105" r="46" fill="#FF672E"/><text class="b w" x="250" y="102" font-size="14" text-anchor="middle">Consultant</text><text class="b w" x="250" y="120" font-size="14" text-anchor="middle">sign-off</text><path d="M296 105 L338 105" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="340" y="30" width="246" height="150" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="463" y="58" font-size="15" text-anchor="middle">Roadmap ranked</text><text x="358" y="92" font-size="13" text-anchor="start">1  High effect, low effort</text><text x="358" y="122" font-size="13" text-anchor="start">2  High effect, high effort</text><text x="358" y="152" font-size="13" text-anchor="start">3  Lower effect</text><path d="M463 180 L463 214" stroke="#FF672E" stroke-width="2.5" fill="none"/><path d="M463 214 H150 V240 M463 214 H450 V240" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="30" y="242" width="240" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="150.0" y="274.25" font-size="15" text-anchor="middle">Act on the plan in-house</text><rect x="330" y="242" width="240" height="54" rx="8" fill="#FFAA05"/><text class="b" x="450.0" y="274.25" font-size="15" text-anchor="middle">Xponent carries out the work</text></svg>
+    <div class="vz" role="group" aria-label="Illustrative roadmap: four fixes placed by impact and effort and numbered in the order to do them">
+      <p class="vz-t"><span>Roadmap by impact and effort</span><em>Illustrative</em></p>
+      <div class="mx2"><span class="ya">Higher impact</span><span class="yb">Lower impact</span>
+        <div class="cell do"><h4>Do first</h4><p><i>1</i>Apply consent to ad audiences</p><p><i>2</i>Standardise how customer details are entered</p></div>
+        <div class="cell nx"><h4>Plan next</h4><p><i>3</i>Rebuild the rules for matching customers</p></div>
+        <div class="cell fi"><h4>Fit in when you can</h4><p><i>4</i>Retire unused audiences</p></div>
+        <div class="cell lv"><h4>Leave for now</h4><p class="em">Nothing placed here in this example</p></div>
+        <span class="xa">Lower effort</span><span class="xb">Higher effort</span></div>
+      <p class="vz-n">Each fix has a named owner. You choose whether your team or Xponent carries it out.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="lower" id="process" aria-labelledby="wdh"><div class="in">
+  <h2 id="wdh">Who does what</h2>
+  <p class="intro">AI agents do the repetitive checking. A consultant reviews and signs off every finding. You decide what happens next.</p>
+  <div class="wd">
+    <article class="asset"><span class="who ai">AI agents</span><h3>Run the checks</h3><ul><li>Check for missing values, duplicate records and out-of-date feeds</li><li>Draft each finding with its evidence attached</li><li>Never sign off a finding and never change anything in your systems</li></ul></article>
+    <article class="asset"><span class="who co">Consultants</span><h3>Review and sign off</h3><ul><li>Check every score and finding against its evidence</li><li>Remove anything the evidence does not support</li><li>Put anything that cannot be seen on hold and ask, never guess</li></ul></article>
+    <article class="asset"><span class="who yo">Your team</span><h3>Provide, answer and decide</h3><ul><li>Give read-only access and a few short sessions</li><li>Answer what the data cannot show</li><li>Decide what happens next</li></ul></article>
   </div>
 </div></section>
 
@@ -603,6 +724,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <div class="body"><p><b>What we do</b> We take you through the findings and the ranked plan, and answer questions.</p>
       <p><b>What you hold</b> Everything in one place, ready to take to your team.</p>
       <p><b>What we need</b> The people who will decide what happens next.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower grey" id="needs" aria-labelledby="nh"><div class="in">
+  <h2 id="nh">What we need from you</h2>
+  <p class="intro">Two to three weeks, with little asked of your team.</p>
+  <div class="need">
+    <article class="asset"><h3>Access</h3><ul><li>Read-only access to your CDP and its workspace, created by your administrator</li><li>A handful of screenshots for settings that cannot be read automatically</li></ul></article>
+    <article class="asset"><h3>Information and time</h3><ul><li>One person who knows how the CDP was set up</li><li>A few short sessions with the people who run each source</li><li>The people who will decide what happens next, at the readout</li></ul></article>
+    <article class="asset keep"><h3>What we do not need</h3><ul><li>Customer profiles. We read how your systems are set up, and personal details are masked</li><li>Any change to your systems. The assessment only reads, and access is switched off when we finish</li></ul></article>
   </div>
 </div></section>
 
@@ -674,34 +805,51 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 (function(){
 var f=document.getElementById('qcForm');if(!f)return;
 var areas=['Collect','Unify','Activate','Measure','Govern'];
-var res=document.getElementById('qcRes'),rows=document.getElementById('qcRows'),all=document.getElementById('qcAll'),msg=document.getElementById('qcMsg');
-function chip(v){return v===2?['ok','Looks reasonable','The assessment would confirm it with evidence.']:v===1?['mid','Worth a closer look','']:['no','Needs attention',''];}
+var say={
+Collect:['Sources and owners look known. The assessment would confirm it with the full list.','Some sources or owners may be unclear. The assessment lists every source and who owns it.','Without a list of sources and owners, nothing downstream can be checked. The assessment starts by building it.'],
+Unify:['Customer counts look consistent. The assessment would confirm it on live data.','Counts may differ between teams. The assessment measures duplicates and matching on live data.','Two teams may be counting different customers. The assessment measures duplicates and matching on live data.'],
+Activate:['Marketing looks able to build audiences. The assessment would check what each destination receives.','Some audiences may still need engineering. The assessment reviews how they are built and what each destination receives.','Audiences may depend on engineering for every change. The assessment reviews how they are built and what each destination receives.'],
+Measure:['Measures look consistent. The assessment would confirm it across reports.','Some reports may define it differently. The assessment finds where definitions differ.','Reports may define it differently. The assessment finds where the definitions differ.'],
+Govern:['Opt-outs look to be reaching every tool. The assessment would confirm it end to end.','Some tools may not receive opt-outs. The assessment follows consent from where it is captured to every tool that uses it.','An opt-out may not reach every tool. The assessment follows consent from where it is captured to every tool that uses it.']
+};
+var res=document.getElementById('qcRes'),rows=document.getElementById('qcRows'),all=document.getElementById('qcAll'),msg=document.getElementById('qcMsg'),tally=document.getElementById('qcTally'),first=document.getElementById('qcFirst');
+function chip(v){return v===2?['ok','Looks reasonable',100]:v===1?['mid','Worth a closer look',55]:['no','Needs attention',20];}
 function overall(no,partly){
   if(no===0){return partly>=3?'Your answers suggest sound basics, with several areas worth a closer look. The assessment can show which matter most.':'Your answers suggest solid basics. The assessment can still find what a quick check cannot.';}
   if(no<=2){return 'A few areas need attention.';}
   return 'Several areas need attention. The assessment will show where to start.';
 }
+function list(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];}
 f.addEventListener('submit',function(e){
   e.preventDefault();
   var vals=[],i,r;
-  for(i=1;i<=5;i++){r=f.querySelector('input[name=q'+i+']:checked');if(!r){msg.textContent='Please answer all five questions to see your readout.';var first=f.querySelector('input[name=q'+i+']');if(first)first.focus();return;}vals.push(parseInt(r.value,10));}
+  for(i=1;i<=5;i++){r=f.querySelector('input[name=q'+i+']:checked');if(!r){msg.textContent='Please answer all five questions to see your readout.';var fi=f.querySelector('input[name=q'+i+']');if(fi)fi.focus();return;}vals.push(parseInt(r.value,10));}
   msg.textContent='';
   rows.innerHTML='';
-  var no=0,partly=0;
+  var no=0,partly=0,yes=0,nos=[],parts=[];
   vals.forEach(function(v,k){
-    if(v===0)no++;if(v===1)partly++;
+    if(v===0){no++;nos.push(areas[k]);}if(v===1){partly++;parts.push(areas[k]);}if(v===2)yes++;
     var c=chip(v),li=document.createElement('li');
-    li.innerHTML='<span class="an">'+areas[k]+'</span><span class="chip '+c[0]+'">'+c[1]+'</span>'+(c[2]?'<span class="rt">'+c[2]+'</span>':'');
+    li.innerHTML='<span class="an">'+areas[k]+'</span><span class="chip '+c[0]+'">'+c[1]+'</span><span class="bar" aria-hidden="true"><i class="'+c[0]+'" style="width:'+c[2]+'%"></i></span><span class="rt">'+say[areas[k]][2-v]+'</span>';
     rows.appendChild(li);
   });
   all.textContent=overall(no,partly);
+  tally.textContent=yes+' of 5 look reasonable, '+partly+' worth a closer look, '+no+' need attention.';
+  var look=nos.length?nos:parts;
+  first.hidden=!(look.length&&look.length<5);
+  first.textContent=(look.length&&look.length<5)?'Where the assessment would look first: '+list(look)+'.':'';
   f.hidden=true;res.hidden=false;res.focus();
 });
 document.getElementById('qcAgain').addEventListener('click',function(){
   f.reset();res.hidden=true;f.hidden=false;msg.textContent='';
-  var first=f.querySelector('input[name=q1]');if(first)first.focus();
+  var fi=f.querySelector('input[name=q1]');if(fi)fi.focus();
 });
 })();
+</script>
+<script>
+(function(){var g=document.getElementById("scard");if(!g)return;
+g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+Array.prototype.forEach.call(g.querySelectorAll("button"),function(x){var on=x===b;x.setAttribute("aria-pressed",on?"true":"false");var c=document.getElementById("ch-"+x.getAttribute("data-a"));if(c)c.hidden=!on});});})();
 </script>
 <script>
 (function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
