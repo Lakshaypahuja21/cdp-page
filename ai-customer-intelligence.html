@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Customer Intelligence | CDP Transformation – xponent.ai</title>
-<meta name="description" content="Customer measures defined once, AI use cases chosen on value and feasibility, and controls agreed before anything is built.">
+<meta name="description" content="Know which AI use cases are worth building on your customer data, and keep each one inside limits you have agreed.">
 <style>
 /* Theme tokens measured from xponent.ai. Fonts are the site's own Gilroy files. */
 @font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
@@ -365,6 +365,49 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .dgrid{grid-template-columns:1fr}
   .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
 }
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:0 8px 22px rgba(0,0,0,.22);margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:15px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:26px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:34px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:21px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
+.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a:hover{text-decoration:underline}
+/* foundation page: scoping strip, fit cards */
+.pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
+.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope p{margin:8px 0 0;max-width:780px;font-size:19px;line-height:29px}
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:15px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:17px;line-height:26px}
+.deliver .depth{margin-top:26px}
+.deliver .depth+.dgrid{margin-top:12px}
+@media (max-width:1100px){
+  .scope{padding:28px 20px}
+  .scope h2{font-size:26px;line-height:34px}
+}
+
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
 </style>
 </head>
 <body id="top">
@@ -405,14 +448,17 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
     <div>
       <p class="kicker">CDP Transformation</p>
       <h1 id="h1">AI Customer Intelligence</h1>
-      <p class="lede">Customer measures defined once, AI use cases chosen on value and feasibility, and controls agreed before anything is built.</p>
-      <a class="btn white big" href="https://xponent.ai/contact-us/">Write to us for a quick CDP assessment</a>
+      <p class="lede">Know which AI use cases are worth building on your customer data, and keep each one inside limits you have agreed.</p>
+      <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Find your first AI use case</a><a class="btn ghost big" href="#get">See what you get</a></div>
     </div>
     <svg class="art" viewBox="0 0 640 440" role="img" aria-label="AI Customer Intelligence: Definitions, Use cases, Controls"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Definitions</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Use cases</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Controls</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">AI Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Intelligence</text></svg>
   </div>
 </section>
 
-<nav class="pn" aria-label="Previous and next service"><a href="customer-foundation.html">&larr; Previous: Customer Foundation</a><a href="audience-activation.html">Next: Audience Activation &rarr;</a></nav>
+<nav class="pn" aria-label="Other CDP services"><span class="mid">Also available</span><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a href="customer-foundation.html">Customer Foundation</a><a href="audience-activation.html">Audience Activation</a></nav>
+<div class="whathead"><h2>What AI Customer Intelligence covers</h2>
+  <p>Four parts that work together or on their own. Take all four, or only the part you need.</p></div>
+
 <section class="band peach" aria-labelledby="s1"><div class="row">
   <div class="sc"><h2 id="s1">Shared Metric Definitions: Each Measure Defined Once</h2>
     <p>Shared Metric Definitions record every customer measure in one register: active customer, lapsing customer, lifetime value and the rest. Each entry states its formula, its source data, its owner and the date it was approved. Reports, audiences and every AI use case read from the register, so two teams asking the same question receive the same number.</p></div>
@@ -425,7 +471,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s2">AI Use Case Discovery: High Value, Highly Feasible First</h2>
     <p>AI Use Case Discovery lists the customer questions worth answering with AI, such as which customers are likely to stop buying or which category a customer is likely to buy next. Each candidate is scored for value, data readiness and risk. The shortlist names the data needed, an owner and the measure of success for every use case.</p></div>
   <div class="gfx"><div class="pill">AI Use Case Discovery</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Four candidate AI use cases are scored on value, data readiness and risk, and the shortlist names the data, owner and success measure"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="26" width="186" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="107.0" y="50.55" font-size="13" text-anchor="middle">Customers likely to leave</text><path d="M200 46 L238 150" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="14" y="84" width="186" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="107.0" y="108.55" font-size="13" text-anchor="middle">Next likely category</text><path d="M200 104 L238 150" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="14" y="142" width="186" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="107.0" y="166.55" font-size="13" text-anchor="middle">Audience to build</text><path d="M200 162 L238 150" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="14" y="200" width="186" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="107.0" y="224.55" font-size="13" text-anchor="middle">Question to answer</text><path d="M200 220 L238 150" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="240" y="40" width="150" height="206" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="240" y="40" width="150" height="36" rx="12" fill="#FF672E"/><text class="b w" x="315.0" y="62.9" font-size="14" text-anchor="middle">SCORED ON</text><rect x="260" y="96" width="110" height="32" rx="16" fill="#FFAA05"/><text x="315.0" y="116.55" font-size="13" text-anchor="middle">Value</text><rect x="260" y="144" width="110" height="32" rx="16" fill="#FFAA05"/><text x="315.0" y="164.55" font-size="13" text-anchor="middle">Data readiness</text><rect x="260" y="192" width="110" height="32" rx="16" fill="#FFAA05"/><text x="315.0" y="212.55" font-size="13" text-anchor="middle">Risk</text><path d="M390 143 L432 143" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="434" y="40" width="152" height="206" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="434" y="40" width="152" height="36" rx="12" fill="#FF672E"/><text class="b w" x="510.0" y="62.9" font-size="14" text-anchor="middle">SHORTLIST</text><text x="450" y="106" font-size="13" text-anchor="start">Data needed</text><rect x="450" y="114" width="116" height="8" fill="#E3E3E3"/><text x="450" y="156" font-size="13" text-anchor="start">Owner</text><rect x="450" y="164" width="116" height="8" fill="#E3E3E3"/><text x="450" y="206" font-size="13" text-anchor="start">Success measure</text><rect x="450" y="214" width="116" height="8" fill="#E3E3E3"/><rect x="14" y="276" width="572" height="46" rx="23" fill="#FF672E"/><text class="b w" x="300.0" y="304.6" font-size="16" text-anchor="middle">HIGH VALUE · HIGHLY FEASIBLE FIRST</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Candidate AI use cases placed on a grid of value against feasibility, with the high value, high feasibility corner marked as the place to start"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="60" y="16" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="16" width="255" height="122" fill="#FBDACE" stroke="#FF672E" stroke-width="2"/><rect x="60" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><text x="72" y="36" font-size="12" fill="#777">Valuable, harder</text><text class="b" x="337" y="36" font-size="13" style="fill:#FF672E">START HERE</text><text x="72" y="168" font-size="12" fill="#777">Park for now</text><text x="337" y="168" font-size="12" fill="#777">Easy, smaller gain</text><rect x="337" y="48" width="225" height="30" rx="15" fill="#FFAA05"/><text x="449.5" y="68" font-size="13" text-anchor="middle">Customers likely to leave</text><rect x="337" y="88" width="170" height="30" rx="15" fill="#FFAA05"/><text x="422" y="108" font-size="13" text-anchor="middle">Audience to build</text><rect x="72" y="60" width="190" height="30" rx="15" fill="#FFAA05"/><text x="167" y="80" font-size="13" text-anchor="middle">Question to answer</text><rect x="337" y="184" width="200" height="30" rx="15" fill="#FFAA05"/><text x="437" y="204" font-size="13" text-anchor="middle">Next likely category</text><text class="b" transform="rotate(-90 30 143)" x="30" y="143" font-size="13" text-anchor="middle">Value</text><text class="b" x="320" y="292" font-size="13" text-anchor="middle">Feasibility</text><rect x="20" y="302" width="560" height="32" rx="16" fill="#FF672E"/><text class="b w" x="300" y="323" font-size="14" text-anchor="middle">SCORED ON VALUE, DATA READINESS AND RISK</text></svg>
   </div>
 </div></section>
 
@@ -437,8 +483,85 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
-<section class="deliver" aria-labelledby="dh"><div class="in">
+<section class="band" aria-labelledby="s4"><div class="row flip">
+  <div class="sc"><h2 id="s4">Prove One Use Case: Built and Tested on Your Data</h2>
+    <p>Prove One Use Case takes the first use case on the shortlist from idea to a working result on your own data. We build it, test it with questions that have known answers, and show what it does and where it stops, so the decision to scale rests on evidence. It starts with one use case and extends to the full shortlist as the controls prove themselves. The questions come from the <a href="benchmark-question-set.html">Benchmark Question Set</a>.</p></div>
+  <div class="gfx"><div class="pill">Prove One Use Case</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="One shortlisted use case is built on your data, tested with questions that have known answers, then shown to an approver before scaling"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="94" y="72" font-size="15" text-anchor="middle">Use case</text><text x="94" y="94" font-size="13" text-anchor="middle">from the shortlist</text><path d="M174 76 L212 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="214" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="294" y="72" font-size="15" text-anchor="middle">Built on</text><text x="294" y="94" font-size="13" text-anchor="middle">your data</text><path d="M374 76 L412 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="36" width="170" height="80" rx="10" fill="#FF672E"/><text class="b w" x="499" y="72" font-size="15" text-anchor="middle">Tested with</text><text class="w" x="499" y="94" font-size="13" text-anchor="middle">known answers</text><path d="M499 116 L499 148" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="150" width="170" height="70" rx="10" fill="#FFAA05"/><text class="b" x="499" y="180" font-size="15" text-anchor="middle">Approver decides</text><text x="499" y="202" font-size="13" text-anchor="middle">before scaling</text><rect x="40" y="244" width="520" height="38" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="268" font-size="14" text-anchor="middle">What it does and where it stops, shown before it grows</text><rect x="20" y="298" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="321" font-size="14" text-anchor="middle">ONE USE CASE FIRST, THEN THE SHORTLIST</text></svg>
+  </div>
+</div></section>
+
+<section class="scope" aria-labelledby="scoph"><div class="in">
+  <div><h2 id="scoph">Not sure which part you need?</h2>
+    <p>Tell us where your customer measures and AI ideas stand today. We will sort it into what to define now, what can wait and what to leave out.</p></div>
+  <a class="btn white big" href="https://xponent.ai/contact-us/">Sort what to do first</a>
+</div></section>
+
+<section class="lower fit" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">Is this the right moment?</h2>
+  <p class="intro">AI Customer Intelligence pays off when AI ideas outrun agreed definitions and limits. It can wait when the customer data itself is not yet trusted.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>Two teams quote different numbers for the same customer measure</li>
+        <li>AI ideas are stacking up and no one can rank them</li>
+        <li>You want AI to work with customer data, but the limits are not agreed</li>
+        <li>A pilot stalled because no one could say whether it was working</li>
+      </ul></article>
+    <article class="asset no"><h3>This can wait when</h3>
+      <ul>
+        <li>Customer records still disagree across systems</li>
+        <li>No one owns the customer measures</li>
+        <li>There is no customer question you want AI to answer yet</li>
+      </ul>
+      <p class="more">Records not yet trusted? Start with <a href="customer-foundation.html">Customer Foundation</a>. Not sure which applies? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="approach" aria-labelledby="runh"><div class="in">
+  <h2 id="runh">How it runs</h2>
+  <p class="big">Every engagement follows four steps. The first two end in a written register and shortlist, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find which measures disagree and what each use case needs</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the customer measures in use, where they disagree, and the data each candidate AI use case would need.</p>
+      <p><b>What you hold</b> A map of your measures and the data gaps for each idea.</p>
+      <p><b>What we need</b> The people who report on customers, and access to the reports they use.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Define</b><small>Agree each measure once and rank the use cases</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree each measure&rsquo;s formula and owner, and score every use case for value, data readiness and risk.</p>
+      <p><b>What you hold</b> A written metric register and a scored shortlist.</p>
+      <p><b>What we need</b> Decisions from the owners of each measure.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Prove the first use case on your data</small></span></summary>
+      <div class="body"><p><b>What we do</b> We build the first use case, set its limits and test it with questions that have known answers.</p>
+      <p><b>What you hold</b> A tested use case with written controls.</p>
+      <p><b>What we need</b> A named approver and a few people to check the answers.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Your team runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the register, the shortlist and the controls pack, and show your team how to extend them.</p>
+      <p><b>What you hold</b> Records your team can run and explain.</p>
+      <p><b>What we need</b> Named owners, ready to take it on.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent for your customer intelligence</h2>
+  <div class="quad">
+    <article class="asset"><h3>One number per measure</h3><p>Each customer measure has one definition and one owner, so two teams never get two numbers.</p></article>
+    <article class="asset"><h3>A limit before any build</h3><p>What an AI use case may read, what it may propose and who approves it are written down before it is built.</p></article>
+    <article class="asset"><h3>Tested with known answers</h3><p>Every use case is checked with questions whose answers we already know, before it works on your data and after every change.</p></article>
+    <article class="asset"><h3>Built on the platform you run</h3><p>We build on the CDP or data platform you already have, so the intelligence is not tied to one tool.</p></article>
+  </div>
+</div></section>
+
+<section class="deliver" id="get" aria-labelledby="dh"><div class="in">
   <h2 id="dh">What you get</h2>
+  <div class="depth"><p class="h">Built and running</p></div>
+  <div class="dgrid">
+    <article class="asset"><h3>A tested first use case</h3><p>One AI use case working on your data, with its limits in force.</p></article>
+    <article class="asset"><h3>Measures in one register</h3><p>Every customer measure defined once, and read by reports, audiences and AI use cases.</p></article>
+    <article class="asset"><h3>AI controls in force</h3><p>What each assistant may read and propose, who approves, and every step logged.</p></article>
+  </div>
+  <div class="depth"><p class="h">Written down</p></div>
   <div class="dgrid">
     <article class="asset"><h3>Metric register</h3><p>Every customer measure with its formula, owner and approval date.</p></article>
     <article class="asset"><h3>AI use case shortlist</h3><p>Candidates scored for value, data readiness and risk, each with its data, owner and success measure.</p></article>
@@ -446,10 +569,21 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
+<section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Questions we are often asked</h2>
+  <div class="faq" style="margin-top:22px">
+    <details><summary>Do we need AI use cases in mind already?</summary><p>No. Discovery lists the customer questions worth answering with AI and ranks them by value, data readiness and risk.</p></details>
+    <details><summary>Will an AI assistant see all our customer data?</summary><p>No. An assistant sees only the fields its task needs, and every step is logged.</p></details>
+    <details><summary>How do you test an AI use case?</summary><p>With questions whose answers we already know, before it works on your data and after every change. See the <a href="benchmark-question-set.html">Benchmark Question Set</a>.</p></details>
+    <details><summary>How is this different from Customer Foundation?</summary><p>The foundation builds the customer record. AI Customer Intelligence uses it: it defines the measures, chooses the use cases and sets the controls. If your records are not trusted yet, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
+    <details><summary>How is this different from Audience Activation?</summary><p>AI Customer Intelligence decides which customer questions AI should answer, and under what limits. <a href="audience-activation.html">Audience Activation</a> turns audiences into reach across your channels.</p></details>
+  </div>
+</div></section>
+
 <section class="cta" aria-labelledby="ctah">
-  <h2 id="ctah">Write to us for a quick CDP assessment</h2>
-  <p>Tell us where your customer data is today. We will tell you what to fix first.</p>
-  <a class="btn solid big" href="https://xponent.ai/contact-us/">Write to us</a>
+  <h2 id="ctah">Ready to find your first AI use case?</h2>
+  <p>Tell us what you want AI to do with your customer data and which platform it would run on. We will come back with a scope.</p>
+  <a class="btn solid big" href="https://xponent.ai/contact-us/">Find your first AI use case</a>
 </section>
 </main>
 
@@ -466,5 +600,9 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
 </body>
 </html>
