@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Audience Activation | CDP Transformation – xponent.ai</title>
-<meta name="description" content="We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales teams, with permissions checked before anything is sent.">
+<meta name="description" content="We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales and service teams, with permissions checked before anything is sent.">
 <style>
 /* Theme tokens measured from xponent.ai. Fonts are the site's own Gilroy files. */
 @font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
@@ -409,6 +409,51 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 .faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
 .pn .cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+/* activation page rebuild: journey, audience definition, channel table, who does what, previews */
+.jr{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:26px}
+.jc{position:relative;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.18);padding:18px 16px 20px}
+.jc:not(:last-child)::after{content:"";position:absolute;right:-17px;top:36px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
+.jc .n{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;line-height:28px;text-align:center}
+.jc h3{font-size:20px;line-height:26px;margin:10px 0 6px}
+.jc p{margin:0;font-size:15px;line-height:22px}
+.loop{margin:18px 0 0;border:2px dashed var(--orange);border-radius:14px;padding:12px 18px;text-align:center;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:17px;color:var(--navy)}
+.loop span{color:var(--orange);font-size:22px;margin-right:6px}
+.arow{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;margin-top:22px}
+.adef{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.22);padding:20px 22px}
+.adef .eyebrow{display:flex;justify-content:space-between;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin:0 0 8px}
+.adef .fr{display:grid;grid-template-columns:118px 1fr;gap:4px 14px;padding:9px 0;border-top:1px solid #e6e6e6}
+.adef .fr span{color:#666;font-size:15px;line-height:24px}
+.adef .fr b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;font-size:17px;line-height:25px}
+.alife h3{font-size:26px;line-height:33px;margin:0 0 12px}
+.alife ol{list-style:none;counter-reset:s;margin:0;padding:0}
+.alife li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-top:1px solid #d8d8d8;font-size:17px;line-height:26px}
+.alife li::before{content:counter(s);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:15px;line-height:30px;text-align:center}
+.alife li b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy)}
+.mnote,.mnote2{margin:18px 0 0;padding:16px 22px;font-size:17px;line-height:26px}
+.mnote{background:var(--navy);color:#fff}
+.mnote b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--amber)}
+.mnote2{background:#fff;border-left:6px solid var(--orange)}
+.mnote2 b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.ch{margin-top:22px}
+.ch .chh,.ch .cr{display:grid;grid-template-columns:.9fr 1.2fr 1.3fr 1.4fr;gap:12px 20px;align-items:start}
+.ch .chh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);padding:0 22px 10px}
+.ch .cr{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:16px 22px;margin:0 0 12px;font-size:16px;line-height:24px}
+.ch .cr b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy);font-size:18px}
+.fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--orange)}
+.fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
+.fprev .r3{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:8px;background:#fff;padding:7px 10px;font-size:13.5px}
+.fprev .tg{display:inline-block;flex:none;font-size:12px;line-height:1;padding:6px 10px;border-radius:50px;background:var(--amber);color:#111}
+.fprev .tg.ok{background:var(--teal);color:#fff}
+@media (max-width:1100px){
+  .jr{grid-template-columns:1fr;gap:26px}
+  .jc:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%) rotate(135deg)}
+  .arow{grid-template-columns:1fr}
+  .ch .chh{display:none}
+  .ch .cr{grid-template-columns:1fr}
+  .ch .cr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--orange);margin-bottom:2px}
+}
+@media print{.jc,.adef,.ch .cr,.fprev,.alife li{break-inside:avoid;page-break-inside:avoid}}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
@@ -461,7 +506,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
     <div>
       <p class="kicker">CDP Transformation</p>
       <h1 id="h1">Audience Activation</h1>
-      <p class="lede">We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales teams, with permissions checked before anything is sent.</p>
+      <p class="lede">We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales and service teams, with permissions checked before anything is sent.</p>
       <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Plan Your First Audience</a><a class="btn ghost big" href="#get">See what you get</a></div>
     </div>
     <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Audience Activation: Audience, Consent check, Channels"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Audience</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Consent check</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Channels</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Audience</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Activation</text></svg>
@@ -471,6 +516,20 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 <nav class="pn" aria-label="CDP services"><a href="index.html">&larr; CDP Transformation</a><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a href="customer-foundation.html">Customer Foundation</a><a href="ai-customer-intelligence.html">AI Customer Intelligence</a><a class="cur" aria-current="page" href="audience-activation.html">Audience Activation</a></nav>
 <div class="whathead"><h2>What Audience Activation covers</h2>
   <p>Four parts that work together or on their own. Take all four, or only the part you need.</p></div>
+
+<section class="lower" id="journey" aria-labelledby="jh"><div class="in">
+  <h2 id="jh">The journey, from segment to feedback</h2>
+  <p class="intro">Every audience follows the same path. Marketing writes the rule, consent is checked before anything leaves, and the results come back so the next send starts from the latest record.</p>
+  <div class="jr">
+    <div class="jc"><span class="n">1</span><h3>Segment</h3><p>Decide who to reach and why.</p></div>
+    <div class="jc"><span class="n">2</span><h3>Audience rule</h3><p>Write it once in business terms, with an owner.</p></div>
+    <div class="jc"><span class="n">3</span><h3>Consent check</h3><p>Opt-outs and exclusions are applied.</p></div>
+    <div class="jc"><span class="n">4</span><h3>Channels</h3><p>Email, advertising, sales and service teams receive it.</p></div>
+    <div class="jc"><span class="n">5</span><h3>Campaign</h3><p>Every send is recorded.</p></div>
+    <div class="jc"><span class="n">6</span><h3>Results</h3><p>Responses and purchases come back.</p></div>
+  </div>
+  <p class="loop"><span aria-hidden="true">&larr;</span> Results return to the audience, so it stays current</p>
+</div></section>
 
 <section class="band peach" aria-labelledby="s0"><div class="row">
   <div class="sc"><h2 id="s0">Audience Strategy: Segments and Journeys Planned Around Your Customers</h2>
@@ -488,9 +547,26 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
+<section class="lower grey" id="audience" aria-labelledby="auh"><div class="in">
+  <h2 id="auh">One audience, defined once and kept current</h2>
+  <p class="intro">An illustrative audience definition, and what happens to it after it is saved.</p>
+  <div class="arow">
+    <div class="adef"><p class="eyebrow">Saved audience <span>Illustrative</span></p><div class="fr"><span>Name</span><b>Customers who have stopped buying</b></div><div class="fr"><span>Written as</span><b>Bought before, and nothing in the last 12 months</b></div><div class="fr"><span>Includes only</span><b>Customers who agreed to be contacted on that channel</b></div><div class="fr"><span>Leaves out</span><b>Recent purchasers, open complaints and anyone who has opted out</b></div><div class="fr"><span>Owner</span><b>Retention lead</b></div><div class="fr"><span>Version</span><b>Version 3, edited this week</b></div><div class="fr"><span>Size</span><b>Checked before every send</b></div><div class="fr"><span>Sent to</span><b>Email, advertising, sales and service teams</b></div></div>
+    <div class="alife"><h3>How it is created and kept current</h3>
+      <ol>
+        <li><b>Marketing writes the rule</b> in business terms. No engineering ticket.</li>
+        <li><b>The size and the exclusions are checked</b> before the audience is saved.</li>
+        <li><b>It updates</b> as customers buy, change their preferences or opt out.</li>
+        <li><b>Every edit makes a new version</b>, so any send can be reproduced later.</li>
+      </ol>
+      <p class="mnote2"><b>Example.</b> A customer buys after the win-back email. Their purchase returns to the customer record, the rule no longer matches them, and they leave the audience before the next send.</p>
+    </div>
+  </div>
+</div></section>
+
 <section class="band peach" aria-labelledby="s2"><div class="row">
   <div class="sc"><h2 id="s2">Consent and Opt-outs: Every Opt-out Reaches Every Tool</h2>
-    <p>Consent and Opt-outs store each customer’s permissions on the customer record, by channel. An opt-out in one tool is applied to every audience and every tool that receives it on the next update. Exclusion lists, such as recent purchasers or complaints, are applied in the same step, so no audience leaves the platform unchecked.</p></div>
+    <p>Consent and Opt-outs store each customer’s permissions on the customer record, by channel. An opt-out in one tool is applied to every audience and every tool that receives it on the next update. Exclusion lists, such as recent purchasers or complaints, are applied in the same step, so no audience leaves the platform unchecked. Opt-outs are applied each time audiences update, which is not instant, so we agree with you how often each channel updates.</p></div>
   <div class="gfx"><div class="pill">Consent and Opt-outs</div>
     <svg viewBox="0 0 600 340" role="img" aria-label="Consent stored by channel on the customer record is applied on every sync, so an opted-out channel receives nothing"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="30" width="190" height="200" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="30" width="190" height="36" rx="12" fill="#FF672E"/><text class="b w" x="115.0" y="52.9" font-size="14" text-anchor="middle">CONSENT ON RECORD</text><text x="36" y="106" font-size="14" text-anchor="start">Email</text><rect x="150" y="88" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="106.55" font-size="13" text-anchor="middle">Yes</text><text x="36" y="154" font-size="14" text-anchor="start">Ads</text><rect x="150" y="136" width="46" height="28" rx="14" fill="#E3E3E3"/><text x="173.0" y="154.55" font-size="13" text-anchor="middle">No</text><text x="36" y="202" font-size="14" text-anchor="start">Sales teams</text><rect x="150" y="184" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="202.55" font-size="13" text-anchor="middle">Yes</text><path d="M210 130 L262 130" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="316" cy="130" r="54" fill="#FF672E"/><text class="b w" x="316" y="124" font-size="15" text-anchor="middle">Applied</text><text class="b w" x="316" y="144" font-size="15" text-anchor="middle">every update</text><path d="M370 112 L438 74" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M370 130 L438 130" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><path d="M370 148 L438 190" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="440" y="54" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="79.25" font-size="15" text-anchor="middle">Email</text><rect x="440" y="110" width="140" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="510.0" y="134.9" font-size="14" text-anchor="middle">Ads: opted out</text><rect x="440" y="170" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="195.25" font-size="15" text-anchor="middle">Sales teams</text><rect x="20" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="155.0" y="291.9" font-size="14" text-anchor="middle">Exclusion lists applied</text><rect x="310" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="445.0" y="291.9" font-size="14" text-anchor="middle">Opt-out reaches every tool</text></svg>
   </div>
@@ -498,9 +574,30 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 <section class="band" aria-labelledby="s3"><div class="row flip">
   <div class="sc"><h2 id="s3">Channel Delivery and Feedback: Every Channel Kept Current</h2>
-    <p>Channel Delivery sends each audience to email, advertising platforms and sales teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later. Each connection is tested on a small send before the full audience goes out.</p></div>
+    <p>Channel Delivery sends each audience to email, advertising platforms and sales and service teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later. Each connection is tested on a small send before the full audience goes out.</p></div>
   <div class="gfx"><div class="pill">Channel Delivery</div>
     <svg viewBox="0 0 600 340" role="img" aria-label="An audience is delivered to email, ad platforms and sales teams and kept current, and campaign results are returned to the audience"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="100" width="140" height="70" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="84.0" y="140.6" font-size="16" text-anchor="middle">Audience</text><path d="M154 135 L204 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="258" cy="135" r="54" fill="#FF672E"/><text class="b w" x="258" y="132" font-size="16" text-anchor="middle">Delivery</text><text class="w" x="258" y="152" font-size="12" text-anchor="middle" style="fill:#fff">kept current</text><path d="M310 118 L418 66" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M312 135 L418 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M310 152 L418 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="420" y="44" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="71.25" font-size="15" text-anchor="middle">Email</text><rect x="420" y="112" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="138.9" font-size="14" text-anchor="middle">Sales teams</text><rect x="420" y="182" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="208.9" font-size="14" text-anchor="middle">Advertising platforms</text><path d="M503 226 C503 270 258 270 258 192" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="300" y="292" font-size="13" text-anchor="middle">Campaign results go back to each audience</text><rect x="150" y="304" width="300" height="30" rx="15" fill="#FFAA05"/><text x="300.0" y="323.55" font-size="13" text-anchor="middle">Audience members recorded for every send</text></svg>
+  </div>
+</div></section>
+
+<section class="lower" id="channels" aria-labelledby="chh"><div class="in">
+  <h2 id="chh">What each channel receives, and what to know</h2>
+  <p class="intro">Audiences reach each channel in the form it accepts. This shows what each receives, how consent is applied and what to know before you rely on it.</p>
+  <div class="ch">
+    <div class="chh"><span>Channel</span><span>What it receives</span><span>How consent is applied</span><span>What to know</span></div>
+    <div class="cr"><div data-l="Channel"><b>Email</b></div><div data-l="What it receives">The audience list, with each customer&rsquo;s email permission.</div><div data-l="How consent is applied">Customers who opted out of email are left out before the send.</div><div data-l="What to know">Your email platform must accept audience lists, and a send uses the permissions as of the last update.</div></div>
+    <div class="cr"><div data-l="Channel"><b>Advertising</b></div><div data-l="What it receives">A matched audience for each advertising platform you choose.</div><div data-l="How consent is applied">Customers who opted out of advertising are left out, and recent purchasers can be excluded.</div><div data-l="What to know">Each platform has its own matching rules and delays, so an audience refreshes on that platform&rsquo;s schedule.</div></div>
+    <div class="cr"><div data-l="Channel"><b>Sales and service teams</b></div><div data-l="What it receives">A list of customers to contact, with the reason each is on it.</div><div data-l="How consent is applied">Only customers who agreed to be contacted that way.</div><div data-l="What to know">The team needs a place to receive the list, such as a tool they already use.</div></div>
+  </div>
+  <p class="mnote"><b>Not every tool can receive audiences directly, and updates are not instant.</b> For each channel we confirm what it accepts and how often it can update before we build, and we say plainly when a channel cannot be connected.</p>
+</div></section>
+
+<section class="lower grey" id="who" aria-labelledby="whoh"><div class="in">
+  <h2 id="whoh">Who does what</h2>
+  <p class="intro">Marketing manages the audiences. Engineering effort goes into the setup, not into each audience.</p>
+  <div class="pair">
+    <article class="asset"><h3>Marketing, every day</h3><ul><li>Writes or changes an audience rule in business terms</li><li>Checks the size and the exclusions before it is saved</li><li>Sees each version and who owns each audience</li><li>Reads the results that come back</li></ul></article>
+    <article class="asset"><h3>Set up once, with your team</h3><ul><li>The connection to each channel, tested on a small send</li><li>The consent rules and exclusion lists</li><li>The customer record that feeds every audience</li></ul></article>
   </div>
 </div></section>
 
@@ -570,15 +667,15 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <h2 id="dh">What you get</h2>
   <div class="depth"><p class="h">Built and running</p></div>
   <div class="dgrid">
-    <article class="asset"><h3>Audiences ready to use</h3><p>Saved audiences with owners, ready for marketing to use.</p></article>
-    <article class="asset"><h3>Consent rules in force</h3><p>Permissions applied by channel before every send.</p></article>
-    <article class="asset"><h3>Channels connected</h3><p>Each channel connected, tested on a small send and kept current.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Audiences</span><span>Illustrative</span></div><div class="r"><span>Customers who have stopped buying</span><span class="tg ok">Live</span></div><div class="r"><span>New product launch</span><span class="tg">Draft</span></div><div class="r"><span>Opted-in, high value</span><span class="tg ok">Live</span></div></div><h3>Audiences ready to use</h3><p>Saved audiences with owners, ready for marketing to use.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Consent by channel</span><span>Illustrative</span></div><div class="r"><span>Email</span><span class="tg ok">Opt-outs applied</span></div><div class="r"><span>Advertising</span><span class="tg ok">Opt-outs applied</span></div><div class="r"><span>Sales and service teams</span><span class="tg ok">Opt-outs applied</span></div></div><h3>Consent rules in force</h3><p>Permissions applied by channel before every send.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Channels</span><span>Illustrative</span></div><div class="r"><span>Email</span><span class="tg ok">Connected</span></div><div class="r"><span>Advertising</span><span class="tg ok">Connected</span></div><div class="r"><span>Sales and service teams</span><span class="tg ok">Connected</span></div><div class="r"><span>Each connection</span><span class="tg">Small send tested</span></div></div><h3>Channels connected</h3><p>Each channel connected, tested on a small send and kept current.</p></article>
   </div>
   <div class="depth"><p class="h">Written down</p></div>
   <div class="dgrid">
-    <article class="asset"><h3>Audience catalogue</h3><p>Each audience with its rule, owner, version history and size.</p></article>
-    <article class="asset"><h3>Consent and opt-out rules</h3><p>Permissions by channel and the lists applied before every send.</p></article>
-    <article class="asset"><h3>Channel delivery map</h3><p>Which audience goes to which channel, and which results come back.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Audience catalogue</span><span>Illustrative</span></div><div class="r3"><b>Audience</b><b>Owner</b><b>Version</b></div><div class="r3"><span>Stopped buying</span><span>Retention</span><span>3</span></div><div class="r3"><span>Product launch</span><span>Brand</span><span>1</span></div><div class="r3"><span>Opted-in, high value</span><span>CRM</span><span>2</span></div></div><h3>Audience catalogue</h3><p>Each audience with its rule, owner, version history and size.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Consent and opt-out rules</span><span>Illustrative</span></div><div class="r"><span>Email opt-out</span><span class="tg ok">Every audience</span></div><div class="r"><span>Exclusion: recent purchasers</span><span class="tg ok">Applied</span></div><div class="r"><span>Exclusion: open complaints</span><span class="tg ok">Applied</span></div></div><h3>Consent and opt-out rules</h3><p>Permissions by channel and the lists applied before every send.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Delivery map</span><span>Illustrative</span></div><div class="r3"><b>Audience</b><b>Goes to</b><b>Returns</b></div><div class="r3"><span>Stopped buying</span><span>Email, ads</span><span>Results</span></div><div class="r3"><span>Product launch</span><span>Email</span><span>Results</span></div></div><h3>Channel delivery map</h3><p>Which audience goes to which channel, and which results come back.</p></article>
   </div>
 </div></section>
 
@@ -587,6 +684,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="faq" style="margin-top:22px">
     <details><summary>We already send campaigns. Where does this fit?</summary><p>We start by checking what is in place and improve it, rather than replacing what already works.</p></details>
     <details><summary>Do we have to choose every channel up front?</summary><p>No. Start with one or two channels and extend as the programme grows.</p></details>
+    <details><summary>Which channels can you connect?</summary><p>The channels you already use, such as email, advertising platforms and sales and service teams. Not every tool can receive audiences directly and updates are not instant, so we confirm what each one accepts and how often it can update before we build, and say plainly when a channel cannot be connected.</p></details>
     <details><summary>Can we take only part of this?</summary><p>Yes. Audience strategy, building, consent and delivery are offered together or separately. The audit shows which parts you need.</p></details>
     <details><summary>How is this different from Customer Foundation?</summary><p>The foundation builds the trusted customer record. Audience Activation uses it to reach customers. If your records are not trusted yet, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
     <details><summary>How is this different from the assessment?</summary><p>The assessment reviews what you have and gives you a written plan. Audience Activation does the building: it plans the audiences, sets the consent rules and connects the channels. See the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></details>
