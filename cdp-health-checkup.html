@@ -228,6 +228,39 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
 .btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+
+/* quick check: five questions, indicative readout, runs in the browser and stores nothing */
+.qc .in{max-width:1100px}
+.qc .q{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:20px 24px;margin:0 0 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px}
+.qc .qt{margin:0;flex:1 1 420px;font-size:19px;line-height:28px}
+.qc .qt .ar{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:4px}
+.qc .opts{display:flex;gap:8px;position:relative}
+.qc .opts input{position:absolute;opacity:0;width:1px;height:1px}
+.qc .opts label{border:2px solid var(--orange);color:var(--orange);border-radius:50px;padding:10px 20px;min-width:92px;text-align:center;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:1.2;cursor:pointer;background:#fff}
+.qc .opts label:hover{background:var(--peach)}
+.qc .opts input:checked+label{background:var(--orange);color:#fff}
+.qc .opts input:focus-visible+label{outline:3px solid var(--navy);outline-offset:2px}
+.qc .qact{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.qc .msg{margin:0;font-size:17px;color:var(--navy)}
+.qc .res{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.18);padding:26px 24px 24px;margin-top:22px}
+.qc .res:focus{outline:none}
+.qc .res h3{font-size:28px;line-height:35px;margin:0 0 12px}
+.qc .rows{list-style:none;margin:0;padding:0}
+.qc .rows li{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;padding:12px 0;border-top:1px solid #e3e3e3}
+.qc .rows .an{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:26px;color:var(--navy);min-width:110px}
+.qc .chip{display:inline-block;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
+.qc .chip.ok{background:var(--teal);color:#fff}
+.qc .chip.mid{background:var(--amber);color:#111}
+.qc .chip.no{background:var(--orange);color:#fff}
+.qc .rows .rt{font-size:17px;line-height:25px}
+.qc .all{margin:16px 0 18px;font-size:20px;line-height:30px;font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--navy)}
+.qc .rbtns{display:flex;flex-wrap:wrap;gap:14px}
+.qc .fine{margin:16px 0 0;font-size:15px;line-height:22px;color:#555}
+@media (max-width:1100px){
+  .qc .q{padding:18px 16px}
+  .qc .opts{width:100%}
+  .qc .opts label{flex:1;min-width:0;padding:10px 8px}
+}
 /* signs and may-not-be-needed card */
 .fit ul{list-style:none;padding:0;margin:16px 0 0}
 .fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
@@ -443,6 +476,26 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
+<section class="lower grey qc" id="quick-check" aria-labelledby="qch"><div class="in">
+  <h2 id="qch">Quick check</h2>
+  <p class="intro">Five questions, two minutes. An indicative readout across five areas. Nothing is stored.</p>
+  <form id="qcForm" novalidate style="margin-top:22px">
+    <div class="q" role="radiogroup" aria-labelledby="ql1"><p class="qt" id="ql1"><span class="ar">Collect</span>Do you know every system that holds customer details, and who owns each?</p><div class="opts"><input type="radio" name="q1" id="q1a" value="2"><label for="q1a">Yes</label><input type="radio" name="q1" id="q1b" value="1"><label for="q1b">Partly</label><input type="radio" name="q1" id="q1c" value="0"><label for="q1c">No</label></div></div>
+    <div class="q" role="radiogroup" aria-labelledby="ql2"><p class="qt" id="ql2"><span class="ar">Unify</span>Can you say how many unique customers you have, and would two teams give the same number?</p><div class="opts"><input type="radio" name="q2" id="q2a" value="2"><label for="q2a">Yes</label><input type="radio" name="q2" id="q2b" value="1"><label for="q2b">Partly</label><input type="radio" name="q2" id="q2c" value="0"><label for="q2c">No</label></div></div>
+    <div class="q" role="radiogroup" aria-labelledby="ql3"><p class="qt" id="ql3"><span class="ar">Activate</span>Can marketing build an audience without waiting on an engineering ticket?</p><div class="opts"><input type="radio" name="q3" id="q3a" value="2"><label for="q3a">Yes</label><input type="radio" name="q3" id="q3b" value="1"><label for="q3b">Partly</label><input type="radio" name="q3" id="q3c" value="0"><label for="q3c">No</label></div></div>
+    <div class="q" role="radiogroup" aria-labelledby="ql4"><p class="qt" id="ql4"><span class="ar">Measure</span>Does &ldquo;active customer&rdquo; mean the same thing in every report?</p><div class="opts"><input type="radio" name="q4" id="q4a" value="2"><label for="q4a">Yes</label><input type="radio" name="q4" id="q4b" value="1"><label for="q4b">Partly</label><input type="radio" name="q4" id="q4c" value="0"><label for="q4c">No</label></div></div>
+    <div class="q" role="radiogroup" aria-labelledby="ql5"><p class="qt" id="ql5"><span class="ar">Govern</span>Does an opt-out in one tool reach every other tool?</p><div class="opts"><input type="radio" name="q5" id="q5a" value="2"><label for="q5a">Yes</label><input type="radio" name="q5" id="q5b" value="1"><label for="q5b">Partly</label><input type="radio" name="q5" id="q5c" value="0"><label for="q5c">No</label></div></div>
+    <div class="qact"><button type="submit" class="btn solid big">See my readout</button><p class="msg" id="qcMsg" role="status" aria-live="polite"></p></div>
+  </form>
+  <div class="res" id="qcRes" hidden tabindex="-1" aria-live="polite">
+    <h3 id="qcResH">Your indicative readout</h3>
+    <ul class="rows" id="qcRows"></ul>
+    <p class="all" id="qcAll"></p>
+    <div class="rbtns"><a class="btn solid big" href="https://xponent.ai/contact-us/">Scope your CDP assessment</a><button type="button" class="btn line big" id="qcAgain">Start again</button></div>
+    <p class="fine">An indicative readout from five answers, not a review of your data.</p>
+  </div>
+</div></section>
+
 <section class="band peach" aria-labelledby="s1"><div class="row">
   <div class="sc"><h2 id="s1">Source and Identity Review: What Is Collected and How It Joins</h2>
     <p>The review begins with a list of every customer data source, how it identifies a customer and what consent it holds. The share of customers matched across systems and the number of duplicate records are measured on live data, without changing anything. The output shows which sources join cleanly, which join poorly and which customers cannot be reached for lack of consent.</p></div>
@@ -497,5 +550,38 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
   <div class="legal"><span>2026 <a href="https://xponent.ai/">xponent.ai</a> All rights reserved.</span><a href="https://xponent.ai/privacy/">Privacy Policy</a><a href="https://xponent.ai/terms-of-use/">Terms Of Use</a></div>
 </footer>
+<script>
+(function(){
+var f=document.getElementById('qcForm');if(!f)return;
+var areas=['Collect','Unify','Activate','Measure','Govern'];
+var res=document.getElementById('qcRes'),rows=document.getElementById('qcRows'),all=document.getElementById('qcAll'),msg=document.getElementById('qcMsg');
+function chip(v){return v===2?['ok','Looks reasonable','The assessment would confirm it with evidence.']:v===1?['mid','Worth a closer look','']:['no','Needs attention',''];}
+function overall(no,partly){
+  if(no===0){return partly>=3?'Your answers suggest sound basics, with several areas worth a closer look. The assessment can show which matter most.':'Your answers suggest solid basics. The assessment can still find what a quick check cannot.';}
+  if(no<=2){return 'A few areas need attention.';}
+  return 'Several areas need attention. The assessment will show where to start.';
+}
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var vals=[],i,r;
+  for(i=1;i<=5;i++){r=f.querySelector('input[name=q'+i+']:checked');if(!r){msg.textContent='Please answer all five questions to see your readout.';var first=f.querySelector('input[name=q'+i+']');if(first)first.focus();return;}vals.push(parseInt(r.value,10));}
+  msg.textContent='';
+  rows.innerHTML='';
+  var no=0,partly=0;
+  vals.forEach(function(v,k){
+    if(v===0)no++;if(v===1)partly++;
+    var c=chip(v),li=document.createElement('li');
+    li.innerHTML='<span class="an">'+areas[k]+'</span><span class="chip '+c[0]+'">'+c[1]+'</span>'+(c[2]?'<span class="rt">'+c[2]+'</span>':'');
+    rows.appendChild(li);
+  });
+  all.textContent=overall(no,partly);
+  f.hidden=true;res.hidden=false;res.focus();
+});
+document.getElementById('qcAgain').addEventListener('click',function(){
+  f.reset();res.hidden=true;f.hidden=false;msg.textContent='';
+  var first=f.querySelector('input[name=q1]');if(first)first.focus();
+});
+})();
+</script>
 </body>
 </html>
