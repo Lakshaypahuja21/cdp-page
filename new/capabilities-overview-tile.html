@@ -437,6 +437,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 /* tools band: slim cards, tool name is the link (class is not "tools" because print hides that) */
 .tlsec .asset h3 a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:5px}
 .tlsec .asset h3 a:hover{color:var(--orange)}
+/* faq: one centred column so an open card never leaves a short card beside it */
+.fqs .fq{grid-template-columns:1fr;max-width:900px;margin-left:auto;margin-right:auto}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
