@@ -425,6 +425,15 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
           .cards.c3,.cards.c2,.steps,.value{grid-template-columns:1fr}
   section.blk h2,.approach h2{font-size:28px;line-height:36px}
 }
+/* fit block: centred diagram strip with its own call to action (try; revert with the previous commit) */
+.relc{padding:56px 37px 60px;text-align:center}
+.relc-in{max-width:900px;margin:0 auto}
+.relc h2{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:38px;line-height:46px;color:var(--navy);margin:0 0 12px}
+.relc-in>p{max-width:760px;margin:0 auto;font-size:18px;line-height:28px}
+.relc .relc-gfx{background:transparent;padding:0;min-height:0;display:block;max-width:760px;margin:26px auto 0}
+.relc .relc-ask{margin:28px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:30px;color:var(--navy);max-width:none}
+.relc .act{margin-top:14px}
+@media (max-width:1100px){.relc{padding:36px 20px 40px}.relc h2{font-size:30px;line-height:38px}}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
@@ -603,13 +612,12 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 </div></section>
 
 <!-- tpl:deliver -->
-<section class="band grey rel" id="fit" aria-labelledby="relh"><div class="row">
-  <div class="sc"><h2 id="relh">How the four services fit together</h2>
-    <p>The assessment shows what is wrong before anything is chosen. Customer Foundation supplies the trusted records and consent information that AI Customer Intelligence and Audience Activation build on.</p>
-    <div class="act"><a class="btn solid" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div></div>
-  <div class="gfx"><div class="pill">Start where your data is</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="The four services can each start on their own: Customer Foundation provides the trusted records and consent that AI Customer Intelligence and Audience Activation work best on, and the assessment shows what to fix first"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker><marker id="aw" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#fff"/></marker></defs><rect x="20" y="24" width="190" height="56" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="115" y="58" font-size="14" text-anchor="middle">Agentic CDP Assessment</text><path d="M115 80 L115 138" stroke="#FF672E" stroke-width="2.5" stroke-dasharray="5 5" fill="none" marker-end="url(#ah)"/><text x="127" y="114" font-size="12" fill="#555">shows what to fix first</text><rect x="20" y="140" width="190" height="70" rx="10" fill="#FF672E"/><text class="b w" x="115" y="168" font-size="15" text-anchor="middle">Customer Foundation</text><text class="w" x="115" y="190" font-size="12.5" text-anchor="middle">trusted records and consent</text><path d="M210 166 L396 92" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M210 186 L396 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="398" y="52" width="184" height="66" rx="10" fill="#FFAA05"/><text class="b" x="490" y="82" font-size="14" text-anchor="middle">AI Customer Intelligence</text><text x="490" y="102" font-size="12.5" text-anchor="middle">works best on trusted records</text><rect x="398" y="170" width="184" height="66" rx="10" fill="#FFAA05"/><text class="b" x="490" y="200" font-size="14" text-anchor="middle">Audience Activation</text><text x="490" y="220" font-size="12.5" text-anchor="middle">needs records and consent</text><rect x="20" y="268" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="292" font-size="14" text-anchor="middle">EACH ONE CAN START ON ITS OWN</text></svg>
-  </div>
+<section class="band grey rel relc" id="fit" aria-labelledby="relh"><div class="relc-in">
+  <h2 id="relh">How the four services fit together</h2>
+  <p>The assessment shows what is wrong before anything is chosen. Customer Foundation supplies the trusted records and consent information that AI Customer Intelligence and Audience Activation build on.</p>
+  <div class="gfx relc-gfx"><svg viewBox="0 0 600 340" role="img" aria-label="The four services can each start on their own: Customer Foundation provides the trusted records and consent that AI Customer Intelligence and Audience Activation work best on, and the assessment shows what to fix first"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker><marker id="aw" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#fff"/></marker></defs><rect x="20" y="24" width="190" height="56" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="115" y="58" font-size="14" text-anchor="middle">Agentic CDP Assessment</text><path d="M115 80 L115 138" stroke="#FF672E" stroke-width="2.5" stroke-dasharray="5 5" fill="none" marker-end="url(#ah)"/><text x="127" y="114" font-size="12" fill="#555">shows what to fix first</text><rect x="20" y="140" width="190" height="70" rx="10" fill="#FF672E"/><text class="b w" x="115" y="168" font-size="15" text-anchor="middle">Customer Foundation</text><text class="w" x="115" y="190" font-size="12.5" text-anchor="middle">trusted records and consent</text><path d="M210 166 L396 92" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M210 186 L396 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="398" y="52" width="184" height="66" rx="10" fill="#FFAA05"/><text class="b" x="490" y="82" font-size="14" text-anchor="middle">AI Customer Intelligence</text><text x="490" y="102" font-size="12.5" text-anchor="middle">works best on trusted records</text><rect x="398" y="170" width="184" height="66" rx="10" fill="#FFAA05"/><text class="b" x="490" y="200" font-size="14" text-anchor="middle">Audience Activation</text><text x="490" y="220" font-size="12.5" text-anchor="middle">needs records and consent</text><rect x="20" y="268" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="292" font-size="14" text-anchor="middle">EACH ONE CAN START ON ITS OWN</text></svg></div>
+  <p class="relc-ask">Not sure where to start?</p>
+  <div class="act"><a class="btn solid" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div>
 </div></section>
 
 <section class="run" id="run" aria-labelledby="runh"><div class="in">
