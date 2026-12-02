@@ -434,6 +434,9 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .relc .relc-ask{margin:28px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:30px;color:var(--navy);max-width:none}
 .relc .act{margin-top:14px}
 @media (max-width:1100px){.relc{padding:36px 20px 40px}.relc h2{font-size:30px;line-height:38px}}
+/* tools band: slim cards, tool name is the link (class is not "tools" because print hides that) */
+.tlsec .asset h3 a{color:inherit;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:2px;text-underline-offset:5px}
+.tlsec .asset h3 a:hover{color:var(--orange)}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
@@ -620,13 +623,13 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="act"><a class="btn solid" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div>
 </div></section>
 
-<section class="lower tools" id="deliver" aria-labelledby="dlvh"><div class="in">
+<section class="lower tlsec" id="deliver" aria-labelledby="dlvh"><div class="in">
   <h2 id="dlvh">Tools and accelerators</h2>
-  <p class="intro">Each one supports the services above and produces something you can see and use.</p>
+  <p class="intro">Supporting tools used across the services.</p>
   <div class="trio">
-    <article class="asset"><div class="tprev"><div class="hd"><span>Match quality</span><span>Illustrative</span></div><div class="r"><span>Duplicate records</span><span class="tg big">Flagged</span></div><div class="r"><span>Shared identifiers</span><span class="tg">For review</span></div><div class="r"><span>Match quality by source</span><span class="tg ok">Mixed</span></div></div><h3>Identity Health Audit</h3><p>A repeatable check of how well your customer records match, where duplicates sit and which records could be wrongly combined.</p><p class="usedin">Used in: <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>, <a href="customer-foundation.html">Customer Foundation</a></p></article>
-    <article class="asset"><div class="tprev"><div class="hd"><span>Customer Metric Register</span><span>Illustrative</span></div><div class="row3"><b>Measure</b><b>Owner</b><b>Status</b></div><div class="row3"><span>Active customer</span><span>Marketing</span><span class="tg ok">Approved</span></div><div class="row3"><span>Lapsing customer</span><span>CRM</span><span class="tg ok">Approved</span></div><div class="row3"><span>Lifetime value</span><span>Finance</span><span class="tg">Draft</span></div></div><h3>Customer Metric Register</h3><p>Every customer measure defined once, in plain language, with a formula, a source, an owner and an approval date, and kept in one place.</p><p class="usedin">Used in: <a href="ai-customer-intelligence.html">AI Customer Intelligence</a>, <a href="customer-foundation.html">Customer Foundation</a></p></article>
-    <article class="asset"><div class="tprev"><div class="hd"><span>Test question</span><span>Illustrative</span></div><div class="q"><b>Q</b> We already have a CDP. Why would we need an assessment?</div><div class="q"><b>Passes if</b> it names the evidence and says what it cannot know.</div></div><h3>Benchmark Question Set</h3><p>Questions with known answers, used to check an AI assistant before it works on your data and after every change.</p><p class="usedin">Used in: <a href="ai-customer-intelligence.html">AI Customer Intelligence</a> &middot; <a href="benchmark-question-set.html">Explore the questions &rarr;</a></p></article>
+    <article class="asset"><h3><a href="cdp-health-checkup.html">Identity Health Audit</a></h3><p>A repeatable check of how well customer records match, and where duplicates sit.</p></article>
+    <article class="asset"><h3><a href="ai-customer-intelligence.html">Customer Metric Register</a></h3><p>Every customer measure defined once, in plain language, with an owner and an approval date.</p></article>
+    <article class="asset"><h3><a href="benchmark-question-set.html">Benchmark Question Set</a></h3><p>Questions with known answers that test an AI assistant before it works on customer data, and after every change.</p></article>
   </div>
 </div></section>
 <!-- /tpl:deliver -->
