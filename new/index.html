@@ -439,25 +439,25 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .tlsec .asset h3 a:hover{color:var(--orange)}
 /* faq: cards in the same row share one height, so an open card never leaves a short card beside it */
 .fqs .fq{align-items:stretch}
-/* proof section: published Oroton case study */
+/* proof section: one tile with the published Oroton case study */
+.ptile{display:grid;grid-template-columns:5fr 7fr;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14)}
+.pmedia{margin:0;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px;border-right:1px solid #eee}
+.pmedia img{width:100%;height:auto;display:block}
+.pmedia figcaption{font-size:14.5px;line-height:21px;color:#555}
+.pbody{padding:32px 34px 34px}
 .proof .eyebrow{margin:0 0 10px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
-.pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
-.pstat{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:24px 22px 26px}
-.pstat .num{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:44px;line-height:48px;color:var(--orange)}
-.pstat .lab{margin-top:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:19px;line-height:26px;color:var(--navy)}
-.pstat .nt{margin-top:2px;font-size:16px;line-height:24px;color:#555}
-.pstory{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:24px}
-.pstory .asset{grid-column:auto}
-.pstory h3{margin:0 0 10px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
-.pstory ul{margin:0;padding-left:20px}
-.pstory li{margin:0 0 8px;font-size:17px;line-height:26px}
-.pfoot{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between}
-.pfoot small{max-width:640px;color:#555;font-size:15px;line-height:23px}
-.pfoot .btns{display:flex;flex-wrap:wrap;gap:12px}
+.pbody h2{margin:0 0 12px;font-size:32px;line-height:40px}
+.plede{margin:0;font-size:18px;line-height:28px}
+.pfig{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 32px}
+.pfig b{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:28px;line-height:32px;color:var(--orange)}
+.pfig span{display:block;font-size:15px;line-height:21px;color:#555}
+.psum{margin:20px 0 0;font-size:18px;line-height:28px}
+.psrc{margin:14px 0 0;font-size:14.5px;line-height:21px;color:#555}
+.pbody .act{margin-top:18px}
 .sc .proof-link{margin:12px 0 0;font-size:16px;line-height:24px}
 .proof-link a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .proof-link a:hover{text-decoration:underline}
-@media (max-width:860px){.pstats,.pstory{grid-template-columns:1fr}.pstat .num{font-size:36px;line-height:40px}.pfoot .btns .btn{width:100%;text-align:center}}
+@media (max-width:860px){.ptile{grid-template-columns:1fr}.pmedia{border-right:0;border-bottom:1px solid #eee}.pbody{padding:24px 20px 26px}.pbody h2{font-size:28px;line-height:36px}}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
@@ -677,23 +677,18 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 </div></section>
 
 <section class="lower grey proof" id="proof" aria-labelledby="proofh"><div class="in">
-  <p class="eyebrow">Proof &middot; Published case study</p>
-  <h2 id="proofh">Oroton: 34 million fragmented records became 1.34 million real customers</h2>
-  <p class="intro">Australia&rsquo;s oldest luxury fashion house could recognise only 8% of its shoppers. After rebuilding its customer foundation with Xponent, 42% are known customers.</p>
-  <div class="pstats">
-    <div class="pstat"><div class="num">8% &rarr; 42%</div><div class="lab">Known-customer rate</div><div class="nt">Shoppers marketing can now recognise</div></div>
-    <div class="pstat"><div class="num">~34M &rarr; ~1.34M</div><div class="lab">Unified customer profiles</div><div class="nt">Fragmented records resolved into de-duplicated customers</div></div>
-    <div class="pstat"><div class="num">~90M+</div><div class="lab">Records backfilled</div><div class="nt">Historical data rebuilt onto the new foundation</div></div>
-  </div>
-  <div class="pstory">
-    <article class="asset"><h3>The problem</h3><p>The same person appeared as several profiles under different identifiers. Anonymous browsing never connected to real customers, so audiences could not be trusted enough to activate.</p></article>
-    <article class="asset"><h3>What was done</h3><ul><li>One Universal Customer ID across every channel</li><li>Identity resolution with explicit survivorship rules</li><li>Guardrails that stop bad merges</li><li>A tracking plan now enforced, and consent standardised on the profile</li></ul></article>
-    <article class="asset"><h3>The result</h3><p>One governed record per customer that the marketing team can build audiences on with confidence. Built on the client&rsquo;s existing platforms, Twilio Segment CDP and Azure Databricks.</p></article>
-  </div>
-  <div class="pfoot">
-    <small>Source: published Twilio customer story on Oroton. Xponent was the data and AI delivery partner.</small>
-    <div class="btns"><a class="btn solid" href="https://customers.twilio.com/en-us/oroton" target="_blank" rel="noopener">Read the full story</a><a class="btn line" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div>
-  </div>
+  <article class="ptile">
+    <figure class="pmedia"><img src="assets/img/oroton-fragmented-identities.webp" width="900" height="600" loading="lazy" alt="Illustration: the same shopper appears under a different identity in web, point-of-sale, mobile, email and warehouse systems"><figcaption>Before: the same shopper, a different identity in every system.</figcaption></figure>
+    <div class="pbody">
+      <p class="eyebrow">Proof &middot; Published case study</p>
+      <h2 id="proofh">Oroton: 34 million fragmented records became 1.34 million real customers</h2>
+      <p class="plede">Australia&rsquo;s oldest luxury fashion house could recognise only 8% of its shoppers. After rebuilding its customer foundation with Xponent, 42% are known customers.</p>
+      <ul class="pfig"><li><b>8% &rarr; 42%</b><span>known-customer rate</span></li><li><b>~34M &rarr; ~1.34M</b><span>unified customer profiles</span></li><li><b>~90M+</b><span>records backfilled</span></li></ul>
+      <p class="psum">One governed record per customer, built on a single Universal Customer ID, explicit survivorship rules and guardrails against bad merges.</p>
+      <p class="psrc">Source: published Twilio customer story. Xponent was the data and AI delivery partner.</p>
+      <div class="act"><a class="btn solid" href="https://customers.twilio.com/en-us/oroton" target="_blank" rel="noopener">Read the full story</a></div>
+    </div>
+  </article>
 </div></section>
 
 <section class="lower cs" id="experience" aria-labelledby="exph"><div class="in">
