@@ -254,7 +254,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .cta .ticks .tk{flex:none;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;font-size:15px;line-height:26px;text-align:center}
 @media (max-width:640px){.cta .ticks{flex-direction:column;align-items:flex-start;width:fit-content;max-width:100%}}
 
-/* quick check: five questions, indicative readout, runs in the browser and stores nothing */
+/* CDP Health Check: five questions, indicative readout, runs in the browser and stores nothing */
 .qc .in{max-width:1100px}
 .qc .q{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:20px 24px;margin:0 0 16px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 28px}
 .qc .qt{margin:0;flex:1 1 420px;font-size:19px;line-height:28px}
@@ -545,6 +545,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .qc .rows li{display:flex}
   .qc .rows .rt{flex:1 1 320px}
 }
+/* health check or assessment strip */
+.cmp .k{margin:0 0 8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:13px;line-height:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}
+.cmp .asset{display:flex;flex-direction:column}
+.cmp .asset h3{margin:0 0 12px}
+.cmp .asset ul{margin:0 0 18px;padding-left:20px}
+.cmp .asset li{margin:0 0 8px;font-size:17px;line-height:26px}
+.cmp .act{margin-top:auto}
+.cmp .cmpnote{margin:22px 0 0;font-size:18px;line-height:28px;max-width:860px}
 /* print and PDF: keep every colour, open every answer, drop the controls */
 @page{size:A4;margin:10mm 8mm}
 @media print{
@@ -627,8 +635,21 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
+<section class="lower cmp" id="compare" aria-labelledby="cmph"><div class="in">
+  <h2 id="cmph">Health Check or Assessment?</h2>
+  <div class="pair">
+    <article class="asset"><p class="k">CDP Health Check</p><h3>A quick first look</h3>
+      <ul><li>Five questions, about two minutes</li><li>An indicative view across five areas</li><li>Based on the answers given</li></ul>
+      <div class="act"><a class="btn line" href="cdp-health-checkup.html#quick-check">Take the 2-Minute CDP Health Check</a></div></article>
+    <article class="asset"><p class="k">Agentic CDP Assessment</p><h3>The full review</h3>
+      <ul><li>Two to three weeks</li><li>Measures the real data, with evidence linked to every finding</li><li>Every finding is signed off</li><li>A prioritised plan that can be acted on</li></ul>
+      <div class="act"><a class="btn solid" href="https://xponent.ai/contact-us/">Scope Your CDP Assessment</a></div></article>
+  </div>
+  <p class="cmpnote">Not sure? Start with the Health Check. Where it points to gaps, the assessment shows exactly what to fix.</p>
+</div></section>
+
 <section class="lower grey qc" id="quick-check" aria-labelledby="qch"><div class="in">
-  <h2 id="qch">Quick check</h2>
+  <h2 id="qch">CDP Health Check</h2>
   <p class="intro">Five questions, two minutes. An indicative readout across five areas. Nothing is stored.</p>
   <form id="qcForm" novalidate style="margin-top:22px">
     <div class="q" role="radiogroup" aria-labelledby="ql1"><p class="qt" id="ql1"><span class="ar">Collect</span>Do you know every system that holds customer details, and who owns each?</p><div class="opts"><input type="radio" name="q1" id="q1a" value="2"><label for="q1a">Yes</label><input type="radio" name="q1" id="q1b" value="1"><label for="q1b">Partly</label><input type="radio" name="q1" id="q1c" value="0"><label for="q1c">No</label></div></div>
@@ -768,7 +789,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <h2 id="faqh">Questions we are often asked</h2>
   <div class="faq" style="margin-top:22px">
     <details><summary>How is this different from a vendor&rsquo;s own health check?</summary><p>A review run by a platform vendor usually looks at its own product. This one follows your customer data wherever it sits, across your CDP, your other tools and the paths between them, whichever platform you run.</p></details>
-    <details><summary>How is this different from the Quick check?</summary><p>The Quick check is five questions and gives an indicative view across five areas. The assessment measures your real data and links every finding to its evidence.</p></details>
+    <details><summary>How is this different from the CDP Health Check?</summary><p>The CDP Health Check is five questions and gives an indicative view across five areas. The assessment measures the real data and links every finding to its evidence.</p></details>
     <details><summary>What if the review finds nothing wrong?</summary><p>Then you will know, with evidence. The report says what is working, what to leave alone and whether to go further.</p></details>
     <details><summary>We do not have a CDP yet. Is this for us?</summary><p>Not yet. The assessment reviews an existing CDP and its workspace. If you are still building the customer record, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
     <details><summary>How is this different from Customer Foundation?</summary><p>The assessment tells you what to fix and in what order. <a href="customer-foundation.html">Customer Foundation</a> does the building: it connects the sources, builds the matching and delivers the customer record.</p></details>
@@ -815,7 +836,7 @@ Govern:['Opt-outs look to be reaching every tool. The assessment would confirm i
 var res=document.getElementById('qcRes'),rows=document.getElementById('qcRows'),all=document.getElementById('qcAll'),msg=document.getElementById('qcMsg'),tally=document.getElementById('qcTally'),first=document.getElementById('qcFirst');
 function chip(v){return v===2?['ok','Looks reasonable',100]:v===1?['mid','Worth a closer look',55]:['no','Needs attention',20];}
 function overall(no,partly){
-  if(no===0){return partly>=3?'Your answers suggest sound basics, with several areas worth a closer look. The assessment can show which matter most.':'Your answers suggest solid basics. The assessment can still find what a quick check cannot.';}
+  if(no===0){return partly>=3?'Your answers suggest sound basics, with several areas worth a closer look. The assessment can show which matter most.':'Your answers suggest solid basics. The assessment can still find what the CDP Health Check cannot.';}
   if(no<=2){return 'A few areas need attention.';}
   return 'Several areas need attention. The assessment will show where to start.';
 }
