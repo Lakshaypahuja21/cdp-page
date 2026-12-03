@@ -11,7 +11,7 @@
 @font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
 @font-face{font-family:"Gilroy-Medium";src:url("assets/fonts/Gilroy-Medium.ttf") format("truetype");font-weight:500}
 @font-face{font-family:"Gilroy-Regular";src:url("assets/fonts/Gilroy-Regular.ttf") format("truetype");font-weight:400}
-:root{--orange:#FF672E;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
+:root{--orange:#FF672E;--orange-ink:#AE3808;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;font-family:"Gilroy-Medium",Poppins,Arial,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
@@ -26,13 +26,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .hdr .logo img{display:block;width:119px;height:auto}
 .nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
 .nav a{text-decoration:none;white-space:nowrap}
-.nav a.on{color:var(--orange)}
+.nav a.on{color:var(--orange-ink)}
 .nav .caret{font-size:9px;margin-left:8px}
 .hdr .push{flex:1}
 .btn{display:inline-block;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:1;padding:17px 22px;border-radius:50px;border:2px solid var(--orange);cursor:pointer}
-.btn.solid{background:var(--orange);color:#fff}
-.btn.line{background:#fff;color:var(--orange)}
-.btn.white{background:#fff;color:var(--orange);border-color:#fff;padding:18px 34px}
+.btn.solid{background:var(--orange);color:var(--ink)}
+.btn.line{background:#fff;color:var(--orange-ink)}
+.btn.white{background:#fff;color:var(--orange-ink);border-color:#fff;padding:18px 34px}
 .btn.big{font-size:18px}
 .search{font-size:18px;margin-left:6px}
 
@@ -42,17 +42,17 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:0 12px 28px rgba(0,0,0,.22);border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
 .nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
 .nav .menu a{display:block;padding:10px 22px;font-size:16px;line-height:22px;white-space:normal}
-.nav .menu a:hover{background:var(--grey);color:var(--orange)}
-.nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
+.nav .menu a:hover{background:var(--grey);color:var(--orange-ink)}
+.nav .menu a.cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif}
 
 /* hero */
-.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.hero{background:var(--teal);color:var(--ink);border-bottom:2px solid #111;padding:38px 47px 38px}
 .crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
 .crumb a{text-decoration:none}
 .crumb span{margin:0 14px}
 .hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
 .hero .kicker{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;margin:0 0 10px}
-.hero h1{font-size:56px;line-height:62px;color:#fff}
+.hero h1{font-size:56px;line-height:62px;color:var(--ink)}
 .hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
 .hero .sub{font-size:16px;line-height:22px;margin:14px 0 0}
 .hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
@@ -64,12 +64,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 /* previous / next */
 .pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px}
 .pn a{text-decoration:none}
-.pn a:hover{color:var(--orange)}
+.pn a:hover{color:var(--orange-ink)}
 
 /* quick table of contents */
 .toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
-.toc a{border:2px solid var(--orange);color:var(--orange);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
-.toc a:hover{background:var(--orange);color:#fff}
+.toc a{border:2px solid var(--orange);color:var(--orange-ink);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
+.toc a:hover{background:var(--orange);color:var(--ink)}
 
 section.blk{padding:38px 0 8px}
 section.blk h2{font-size:32px;line-height:42px;color:var(--navy)}
@@ -89,7 +89,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .svc li strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--navy)}
 .svc .tag{align-self:flex-start;margin-top:auto}
 .depth{margin-top:20px}
-.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 8px}
+.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips span{background:var(--grey);border-radius:50px;padding:7px 14px;font-size:14px;line-height:20px}
 
@@ -99,7 +99,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .big{margin:12px 0 22px;max-width:900px;font-size:20px;line-height:29px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .step{background:#fff;padding:18px 18px 20px;box-shadow:var(--shadow)}
-.step .n{display:inline-block;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.step .n{display:inline-block;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .step h3{font-size:22px;line-height:27px;margin:10px 0 6px}
 .step p{margin:0;font-size:16px;line-height:23px}
 .approach .note{margin:18px 0 0;font-size:16px}
@@ -115,7 +115,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .faq details:last-of-type{border-bottom:1px solid #d8d8d8}
 .faq summary{cursor:pointer;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange);font-size:30px;line-height:36px}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange-ink);font-size:30px;line-height:36px}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin:0 0 16px;max-width:860px}
 
@@ -128,18 +128,18 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .band.peach{background:var(--peach)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
 .sc{background:#fff;box-shadow:var(--shadow);padding:24px 22px 28px}
-.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 8px}
+.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 8px}
 .sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
 .sc p{margin:0}
 .sc p.inc{margin-top:14px;font-size:16px;line-height:23px;color:#444}
-.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:50px}
 .gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
 .gfx svg{width:100%;height:auto;display:block}
 .gfx text{font-family:"Gilroy-Medium",Arial,sans-serif;fill:var(--ink)}
 .gfx .b{font-family:"Gilroy-Bold",Arial,sans-serif}
 .gfx .w{fill:#fff}
-.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:var(--ink);font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
 .row.flip .sc{order:2}
 .row.flip .gfx{order:1}
 .wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
@@ -156,10 +156,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 
 
 /* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
-.approach{background:var(--orange);color:#fff;padding:60px 37px 56px;margin:40px 0 0}
+.approach{background:var(--orange);color:var(--ink);padding:60px 37px 56px;margin:40px 0 0}
 .approach .in{max-width:1100px;margin:0 auto}
-.approach h2{color:#fff}
-.approach .big{color:#fff;max-width:860px}
+.approach h2{color:var(--ink)}
+.approach .big{color:var(--ink);max-width:860px}
 /* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
 .sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:var(--shadow);padding:24px 22px 28px;border:0;border-radius:0}
 .sc h2,.step h3,.asset h3,.value article h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
@@ -169,7 +169,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
 .own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;line-height:26px}
 .own li{display:flex;align-items:center;gap:10px}
-.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange);font-size:16px;line-height:1}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange-ink);font-size:16px;line-height:1}
 .value{gap:24px}
 @media (max-width:1100px){
   .approach{padding:40px 20px}
@@ -205,7 +205,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
 .dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
 .dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
-.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0}
+.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0}
 .dlv h2{font-size:38px;line-height:1.2;color:var(--navy);margin:0}
 .dlv .lead{margin:0;font-size:18px;line-height:1.6;color:#555}
 .agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
@@ -226,8 +226,8 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .gov b{font-weight:400}
 .why .sub{margin-top:56px}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
-.btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
-.btn.ghost:hover{background:#fff;color:var(--orange)}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--ink);padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange-ink)}
 @media (max-width:1100px){
   .dlv{padding:56px 20px}
   .dlv h2{font-size:28px}
@@ -253,7 +253,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:0 6px 16px rgba(0,0,0,.18)}
 a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange)}
+.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange-ink)}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
 
 /* lead review: accelerators row and what you get */
@@ -264,7 +264,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 /* page completion: outcome line, proof sections, other services, orange hero */
 .dlv .outcome{margin:0;font-size:18px;line-height:26px;color:var(--ink)}
-.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
 .contrast p{margin:0;font-size:20px;line-height:30px}
 .contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
@@ -274,7 +274,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
 .asset ul li{margin:0 0 6px}
 .asset .more{margin-top:14px;font-size:16px}
-.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .asset .more a:hover{text-decoration:underline}
 .cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .btn.line.big{background:transparent}
@@ -324,14 +324,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .band .head{max-width:1366px;margin:0 auto 26px}
 .band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
 .band .head p{margin:10px 0 0;max-width:860px}
-.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 14px}
+.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 14px}
 .pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
-.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
 .pcard .who b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
 .pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:18px;line-height:25px}
 .pcard .pf span{color:#555}
 .pcard .pf b{font-family:"Gilroy-Bold",Arial,sans-serif;text-align:right}
-.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
 .pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
 .pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
 .pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
@@ -344,14 +344,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .prev .trk{flex:1;height:14px;border-radius:50px;background:#e3e3e3;overflow:hidden}
 .prev .trk i{display:block;height:100%;background:var(--orange)}
 .prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:14px;line-height:1;padding:6px 0;border-radius:50px;background:var(--amber);color:#111}
-.prev .tg.big{background:var(--orange);color:#fff}
+.prev .tg.big{background:var(--orange);color:var(--ink)}
 .prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .prev .fl .col{display:flex;flex-direction:column;gap:8px}
 .prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:14px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
 .prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
 .prev .fl .nd.no{border-style:dashed}
-.prev .fl .hub{background:var(--orange);color:#fff;border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
-.prev .fl .ar{color:var(--orange);font-size:20px}
+.prev .fl .hub{background:var(--orange);color:var(--ink);border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
+.prev .fl .ar{color:var(--orange-ink);font-size:20px}
 .prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .prev .doc .bar{display:block;height:8px;background:#e3e3e3}
 .prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
@@ -370,16 +370,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .acc details{background:#fff;color:var(--ink);box-shadow:var(--shadow);margin:0 0 16px}
 .acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.acc summary .n{flex:none;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .acc summary .tt{display:flex;flex-direction:column;min-width:0}
 .acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:28px;line-height:32px;font-weight:400}
 .acc summary .tt small{font-size:16px;line-height:24px;color:#555}
-.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:32px;line-height:34px}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange-ink);font-size:32px;line-height:34px}
 .acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
 .acc details[open] summary{padding-bottom:10px}
 .acc .body{padding:0 24px 22px 24px}
 .acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
-.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange-ink)}
 .acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
 .approach .allbtn{margin-top:18px}
 @media (max-width:1100px){
@@ -387,17 +387,17 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .acc summary .tt b{font-size:22px;line-height:27px}
   .acc .body{padding:0 16px 18px}
 }
-.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .faq details p a:hover{text-decoration:underline}
 /* foundation page: scoping strip, fit cards */
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
-.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope{background:var(--orange);color:var(--ink);padding:36px 37px}
 .scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
-.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope h2{font-size:32px;line-height:40px;color:var(--ink)}
 .scope p{margin:8px 0 0;max-width:780px;font-size:20px;line-height:29px}
 .fit ul{list-style:none;padding:0;margin:16px 0 0}
 .fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
-.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:16px;line-height:26px;text-align:center}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--ink);font-size:16px;line-height:26px;text-align:center}
 .fit .no li::before{content:"\2715";background:var(--orange)}
 .fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:18px;line-height:26px}
 .deliver .depth{margin-top:26px}
@@ -408,50 +408,50 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 }
 
 .faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
-.pn .cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+.pn .cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
 /* activation page rebuild: journey, audience definition, channel table, who does what, previews */
 .jr{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:26px}
 .jc{position:relative;background:#fff;box-shadow:var(--shadow);padding:18px 16px 20px}
 .jc:not(:last-child)::after{content:"";position:absolute;right:-17px;top:36px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
-.jc .n{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:28px;text-align:center}
+.jc .n{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:28px;text-align:center}
 .jc h3{font-size:20px;line-height:26px;margin:10px 0 6px}
 .jc p{margin:0;font-size:16px;line-height:22px}
 .loop{margin:18px 0 0;border:2px dashed var(--orange);border-radius:14px;padding:12px 18px;text-align:center;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;color:var(--navy)}
-.loop span{color:var(--orange);font-size:22px;margin-right:6px}
+.loop span{color:var(--orange-ink);font-size:22px;margin-right:6px}
 .arow{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;margin-top:22px}
 .adef{background:#fff;box-shadow:var(--shadow);padding:20px 22px}
-.adef .eyebrow{display:flex;justify-content:space-between;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 8px}
+.adef .eyebrow{display:flex;justify-content:space-between;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
 .adef .fr{display:grid;grid-template-columns:118px 1fr;gap:4px 14px;padding:9px 0;border-top:1px solid #e6e6e6}
 .adef .fr span{color:#666;font-size:16px;line-height:24px}
 .adef .fr b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;font-size:18px;line-height:25px}
 .alife h3{font-size:28px;line-height:33px;margin:0 0 12px}
 .alife ol{list-style:none;counter-reset:s;margin:0;padding:0}
 .alife li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-top:1px solid #d8d8d8;font-size:18px;line-height:26px}
-.alife li::before{content:counter(s);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:30px;text-align:center}
+.alife li::before{content:counter(s);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:30px;text-align:center}
 .alife li b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy)}
 .mnote,.mnote2{margin:18px 0 0;padding:16px 22px;font-size:18px;line-height:26px}
 .mnote{background:var(--navy);color:#fff}
 .mnote b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--amber)}
 .mnote2{background:#fff;border-left:6px solid var(--orange)}
-.mnote2 b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.mnote2 b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange-ink)}
 .ch{margin-top:22px}
 .ch .chh,.ch .cr{display:grid;grid-template-columns:.9fr 1.2fr 1.3fr 1.4fr;gap:12px 20px;align-items:start}
-.ch .chh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);padding:0 22px 10px}
+.ch .chh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);padding:0 22px 10px}
 .ch .cr{background:#fff;box-shadow:var(--shadow);padding:16px 22px;margin:0 0 12px;font-size:16px;line-height:24px}
 .ch .cr b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy);font-size:18px}
 .fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
-.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange)}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink)}
 .fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
 .fprev .r3{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:8px;background:#fff;padding:7px 10px;font-size:14px}
 .fprev .tg{display:inline-block;flex:none;font-size:14px;line-height:1;padding:6px 10px;border-radius:50px;background:var(--amber);color:#111}
-.fprev .tg.ok{background:var(--teal);color:#fff}
+.fprev .tg.ok{background:var(--teal);color:var(--ink)}
 @media (max-width:1100px){
   .jr{grid-template-columns:1fr;gap:26px}
   .jc:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%) rotate(135deg)}
   .arow{grid-template-columns:1fr}
   .ch .chh{display:none}
   .ch .cr{grid-template-columns:1fr}
-  .ch .cr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin-bottom:2px}
+  .ch .cr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin-bottom:2px}
 }
 @media print{.jc,.adef,.ch .cr,.fprev,.alife li{break-inside:avoid;page-break-inside:avoid}}
 /* print and PDF: keep every colour, open every answer, drop the controls */
@@ -468,6 +468,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 /*peachbtn*/.band.peach .btn.solid,.cta .btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+/* contrast pass: outline buttons on coloured planes */
+.scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
 </style>
 </head>
 <body id="top">
@@ -511,7 +513,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <p class="lede">We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales and service teams, with permissions checked before anything is sent.</p>
       <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Plan Your First Audience</a><a class="btn ghost big" href="#get">See what you get</a></div>
     </div>
-    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Audience Activation: Audience, Consent check, Channels"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Audience</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Consent check</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Channels</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Audience</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Activation</text></svg>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Audience Activation: Audience, Consent check, Channels"><rect width="640" height="440" fill="#087A74"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#AE3808">Audience</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#AE3808">Consent check</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#AE3808">Channels</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">Audience</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">Activation</text></svg>
   </div>
 </section>
 
@@ -537,7 +539,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s0">Audience Strategy: Segments and Journeys Planned Around Your Customers</h2>
     <p>Audience Strategy sets out who you want to reach, why, and through which journeys, before any audience is built. We work with marketing, service and data teams to define person-based segments, map the journeys each one should follow across channels, and agree how every programme will be measured. It starts with the segments that matter most and extends, as your channels, products and priorities grow, into a full programme of audiences and journeys.</p></div>
   <div class="gfx"><div class="pill">Audience Strategy</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Segments feed a journey map that reaches email, ads and sales teams, and every programme is measured against agreed goals"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="26" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="53.5" font-size="14" text-anchor="middle">New customers</text><rect x="14" y="94" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="121.5" font-size="14" text-anchor="middle">Active customers</text><rect x="14" y="162" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="189.5" font-size="14" text-anchor="middle">Lapsing customers</text><path d="M174 48 L236 110" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 116 L236 116" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 184 L236 122" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="300" cy="116" r="60" fill="#FF672E"/><text class="b w" x="300" y="112" font-size="16" text-anchor="middle">Journey map</text><text class="w" x="300" y="132" font-size="12" text-anchor="middle">across channels</text><path d="M360 100 L426 52" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 116 L426 116" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 132 L426 180" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="428" y="30" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="57.5" font-size="15" text-anchor="middle">Email</text><rect x="428" y="94" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="121.5" font-size="15" text-anchor="middle">Ads</text><rect x="428" y="158" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="185.5" font-size="15" text-anchor="middle">Sales teams</text><rect x="90" y="236" width="420" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="261.5" font-size="14" text-anchor="middle">Every programme measured against agreed goals</text><rect x="20" y="292" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="316" font-size="15" text-anchor="middle">PLANNED BEFORE ANYTHING IS BUILT</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Segments feed a journey map that reaches email, ads and sales teams, and every programme is measured against agreed goals"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="26" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="53.5" font-size="14" text-anchor="middle">New customers</text><rect x="14" y="94" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="121.5" font-size="14" text-anchor="middle">Active customers</text><rect x="14" y="162" width="160" height="44" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="94" y="189.5" font-size="14" text-anchor="middle">Lapsing customers</text><path d="M174 48 L236 110" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 116 L236 116" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 184 L236 122" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="300" cy="116" r="60" fill="#FF672E"/><text class="b w" x="300" y="112" font-size="16" text-anchor="middle" style="fill:#1C1C1C">Journey map</text><text class="w" x="300" y="132" font-size="12" text-anchor="middle" style="fill:#1C1C1C">across channels</text><path d="M360 100 L426 52" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 116 L426 116" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 132 L426 180" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="428" y="30" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="57.5" font-size="15" text-anchor="middle">Email</text><rect x="428" y="94" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="121.5" font-size="15" text-anchor="middle">Ads</text><rect x="428" y="158" width="158" height="44" rx="8" fill="#FFAA05"/><text x="507" y="185.5" font-size="15" text-anchor="middle">Sales teams</text><rect x="90" y="236" width="420" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="261.5" font-size="14" text-anchor="middle">Every programme measured against agreed goals</text><rect x="20" y="292" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="316" font-size="15" text-anchor="middle" style="fill:#1C1C1C">PLANNED BEFORE ANYTHING IS BUILT</text></svg>
   </div>
 </div></section>
 
@@ -545,7 +547,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s1">Audience Building: Defined Once in Business Terms</h2>
     <p>Audience Building turns a business request, such as customers who have stopped buying, into a saved rule on the customer record. Marketers create and change audiences without an engineering ticket. Each audience has a named owner, a version history and a size that is checked before it is sent.</p></div>
   <div class="gfx"><div class="pill">Audience Building</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="A business request becomes a saved audience rule with an owner, version history and a size check"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="40" width="170" height="80" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="99.0" y="85.25" font-size="15" text-anchor="middle">Business request</text><text x="300" y="168" font-size="13" text-anchor="middle">for example: customers who have stopped buying</text><path d="M184 80 L232 80" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="234" y="30" width="170" height="100" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="319" y="62" font-size="15" text-anchor="middle">Who to reach</text><rect x="256" y="78" width="126" height="8" fill="#E3E3E3"/><rect x="256" y="96" width="96" height="8" fill="#E3E3E3"/><path d="M404 80 L440 80" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="442" y="30" width="144" height="100" rx="10" fill="#FF672E"/><text class="b w" x="514" y="62" font-size="14" text-anchor="middle">Saved audience</text><text class="w" x="514" y="90" font-size="13" text-anchor="middle">owner</text><text class="w" x="514" y="110" font-size="13" text-anchor="middle">version history</text><rect x="20" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="108.0" y="241.9" font-size="14" text-anchor="middle">Owner named</text><rect x="212" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="300.0" y="241.9" font-size="14" text-anchor="middle">Versions kept</text><rect x="404" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="492.0" y="241.9" font-size="14" text-anchor="middle">Size checked</text><rect x="20" y="284" width="560" height="40" rx="20" fill="#FF672E"/><text class="b w" x="300.0" y="309.25" font-size="15" text-anchor="middle">BUILT WITHOUT AN ENGINEERING TICKET</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="A business request becomes a saved audience rule with an owner, version history and a size check"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="40" width="170" height="80" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="99.0" y="85.25" font-size="15" text-anchor="middle">Business request</text><text x="300" y="168" font-size="13" text-anchor="middle">for example: customers who have stopped buying</text><path d="M184 80 L232 80" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="234" y="30" width="170" height="100" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="319" y="62" font-size="15" text-anchor="middle">Who to reach</text><rect x="256" y="78" width="126" height="8" fill="#E3E3E3"/><rect x="256" y="96" width="96" height="8" fill="#E3E3E3"/><path d="M404 80 L440 80" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="442" y="30" width="144" height="100" rx="10" fill="#FF672E"/><text class="b w" x="514" y="62" font-size="14" text-anchor="middle" style="fill:#1C1C1C">Saved audience</text><text class="w" x="514" y="90" font-size="13" text-anchor="middle" style="fill:#1C1C1C">owner</text><text class="w" x="514" y="110" font-size="13" text-anchor="middle" style="fill:#1C1C1C">version history</text><rect x="20" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="108.0" y="241.9" font-size="14" text-anchor="middle">Owner named</text><rect x="212" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="300.0" y="241.9" font-size="14" text-anchor="middle">Versions kept</text><rect x="404" y="220" width="176" height="34" rx="17" fill="#FFAA05"/><text x="492.0" y="241.9" font-size="14" text-anchor="middle">Size checked</text><rect x="20" y="284" width="560" height="40" rx="20" fill="#FF672E"/><text class="b w" x="300.0" y="309.25" font-size="15" text-anchor="middle" style="fill:#1C1C1C">BUILT WITHOUT AN ENGINEERING TICKET</text></svg>
   </div>
 </div></section>
 
@@ -570,7 +572,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s2">Consent and Opt-outs: Every Opt-out Reaches Every Tool</h2>
     <p>Consent and Opt-outs store each customer’s permissions on the customer record, by channel. An opt-out in one tool is applied to every audience and every tool that receives it on the next update. Exclusion lists, such as recent purchasers or complaints, are applied in the same step, so no audience leaves the platform unchecked. Opt-outs are applied each time audiences update, which is not instant, so we agree with you how often each channel updates.</p></div>
   <div class="gfx"><div class="pill">Consent and Opt-outs</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Consent stored by channel on the customer record is applied on every sync, so an opted-out channel receives nothing"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="30" width="190" height="200" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="30" width="190" height="36" rx="12" fill="#FF672E"/><text class="b w" x="115.0" y="52.9" font-size="14" text-anchor="middle">CONSENT ON RECORD</text><text x="36" y="106" font-size="14" text-anchor="start">Email</text><rect x="150" y="88" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="106.55" font-size="13" text-anchor="middle">Yes</text><text x="36" y="154" font-size="14" text-anchor="start">Ads</text><rect x="150" y="136" width="46" height="28" rx="14" fill="#E3E3E3"/><text x="173.0" y="154.55" font-size="13" text-anchor="middle">No</text><text x="36" y="202" font-size="14" text-anchor="start">Sales teams</text><rect x="150" y="184" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="202.55" font-size="13" text-anchor="middle">Yes</text><path d="M210 130 L262 130" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="316" cy="130" r="54" fill="#FF672E"/><text class="b w" x="316" y="124" font-size="15" text-anchor="middle">Applied</text><text class="b w" x="316" y="144" font-size="15" text-anchor="middle">every update</text><path d="M370 112 L438 74" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M370 130 L438 130" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><path d="M370 148 L438 190" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="440" y="54" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="79.25" font-size="15" text-anchor="middle">Email</text><rect x="440" y="110" width="140" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="510.0" y="134.9" font-size="14" text-anchor="middle">Ads: opted out</text><rect x="440" y="170" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="195.25" font-size="15" text-anchor="middle">Sales teams</text><rect x="20" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="155.0" y="291.9" font-size="14" text-anchor="middle">Exclusion lists applied</text><rect x="310" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="445.0" y="291.9" font-size="14" text-anchor="middle">Opt-out reaches every tool</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Consent stored by channel on the customer record is applied on every sync, so an opted-out channel receives nothing"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="30" width="190" height="200" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="30" width="190" height="36" rx="12" fill="#FF672E"/><text class="b w" x="115.0" y="52.9" font-size="14" text-anchor="middle" style="fill:#1C1C1C">CONSENT ON RECORD</text><text x="36" y="106" font-size="14" text-anchor="start">Email</text><rect x="150" y="88" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="106.55" font-size="13" text-anchor="middle">Yes</text><text x="36" y="154" font-size="14" text-anchor="start">Ads</text><rect x="150" y="136" width="46" height="28" rx="14" fill="#E3E3E3"/><text x="173.0" y="154.55" font-size="13" text-anchor="middle">No</text><text x="36" y="202" font-size="14" text-anchor="start">Sales teams</text><rect x="150" y="184" width="46" height="28" rx="14" fill="#FFAA05"/><text x="173.0" y="202.55" font-size="13" text-anchor="middle">Yes</text><path d="M210 130 L262 130" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="316" cy="130" r="54" fill="#FF672E"/><text class="b w" x="316" y="124" font-size="15" text-anchor="middle" style="fill:#1C1C1C">Applied</text><text class="b w" x="316" y="144" font-size="15" text-anchor="middle" style="fill:#1C1C1C">every update</text><path d="M370 112 L438 74" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M370 130 L438 130" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><path d="M370 148 L438 190" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="440" y="54" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="79.25" font-size="15" text-anchor="middle">Email</text><rect x="440" y="110" width="140" height="40" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="510.0" y="134.9" font-size="14" text-anchor="middle">Ads: opted out</text><rect x="440" y="170" width="140" height="40" rx="8" fill="#FFAA05"/><text x="510.0" y="195.25" font-size="15" text-anchor="middle">Sales teams</text><rect x="20" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="155.0" y="291.9" font-size="14" text-anchor="middle">Exclusion lists applied</text><rect x="310" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="445.0" y="291.9" font-size="14" text-anchor="middle">Opt-out reaches every tool</text></svg>
   </div>
 </div></section>
 
@@ -578,7 +580,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s3">Channel Delivery and Feedback: Every Channel Kept Current</h2>
     <p>Channel Delivery sends each audience to email, advertising platforms and sales and service teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later. Each connection is tested on a small send before the full audience goes out.</p></div>
   <div class="gfx"><div class="pill">Channel Delivery</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="An audience is delivered to email, ad platforms and sales teams and kept current, and campaign results are returned to the audience"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="100" width="140" height="70" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="84.0" y="140.6" font-size="16" text-anchor="middle">Audience</text><path d="M154 135 L204 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="258" cy="135" r="54" fill="#FF672E"/><text class="b w" x="258" y="132" font-size="16" text-anchor="middle">Delivery</text><text class="w" x="258" y="152" font-size="12" text-anchor="middle" style="fill:#fff">kept current</text><path d="M310 118 L418 66" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M312 135 L418 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M310 152 L418 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="420" y="44" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="71.25" font-size="15" text-anchor="middle">Email</text><rect x="420" y="112" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="138.9" font-size="14" text-anchor="middle">Sales teams</text><rect x="420" y="182" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="208.9" font-size="14" text-anchor="middle">Advertising platforms</text><path d="M503 226 C503 270 258 270 258 192" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="300" y="292" font-size="13" text-anchor="middle">Campaign results go back to each audience</text><rect x="150" y="304" width="300" height="30" rx="15" fill="#FFAA05"/><text x="300.0" y="323.55" font-size="13" text-anchor="middle">Audience members recorded for every send</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="An audience is delivered to email, ad platforms and sales teams and kept current, and campaign results are returned to the audience"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="100" width="140" height="70" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="84.0" y="140.6" font-size="16" text-anchor="middle">Audience</text><path d="M154 135 L204 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="258" cy="135" r="54" fill="#FF672E"/><text class="b w" x="258" y="132" font-size="16" text-anchor="middle" style="fill:#1C1C1C">Delivery</text><text class="w" x="258" y="152" font-size="12" text-anchor="middle" style="fill:#fff;fill:#1C1C1C">kept current</text><path d="M310 118 L418 66" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M312 135 L418 135" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M310 152 L418 204" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="420" y="44" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="71.25" font-size="15" text-anchor="middle">Email</text><rect x="420" y="112" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="138.9" font-size="14" text-anchor="middle">Sales teams</text><rect x="420" y="182" width="166" height="44" rx="8" fill="#FFAA05"/><text x="503.0" y="208.9" font-size="14" text-anchor="middle">Advertising platforms</text><path d="M503 226 C503 270 258 270 258 192" stroke="#FF672E" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="300" y="292" font-size="13" text-anchor="middle">Campaign results go back to each audience</text><rect x="150" y="304" width="300" height="30" rx="15" fill="#FFAA05"/><text x="300.0" y="323.55" font-size="13" text-anchor="middle">Audience members recorded for every send</text></svg>
   </div>
 </div></section>
 

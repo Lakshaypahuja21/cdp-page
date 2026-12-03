@@ -11,7 +11,7 @@
 @font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
 @font-face{font-family:"Gilroy-Medium";src:url("assets/fonts/Gilroy-Medium.ttf") format("truetype");font-weight:500}
 @font-face{font-family:"Gilroy-Regular";src:url("assets/fonts/Gilroy-Regular.ttf") format("truetype");font-weight:400}
-:root{--orange:#FF672E;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
+:root{--orange:#FF672E;--orange-ink:#AE3808;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;font-family:"Gilroy-Medium",Poppins,Arial,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
@@ -26,13 +26,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .hdr .logo img{display:block;width:119px;height:auto}
 .nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
 .nav a{text-decoration:none;white-space:nowrap}
-.nav a.on{color:var(--orange)}
+.nav a.on{color:var(--orange-ink)}
 .nav .caret{font-size:9px;margin-left:8px}
 .hdr .push{flex:1}
 .btn{display:inline-block;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:1;padding:17px 22px;border-radius:50px;border:2px solid var(--orange);cursor:pointer}
-.btn.solid{background:var(--orange);color:#fff}
-.btn.line{background:#fff;color:var(--orange)}
-.btn.white{background:#fff;color:var(--orange);border-color:#fff;padding:18px 34px}
+.btn.solid{background:var(--orange);color:var(--ink)}
+.btn.line{background:#fff;color:var(--orange-ink)}
+.btn.white{background:#fff;color:var(--orange-ink);border-color:#fff;padding:18px 34px}
 .btn.big{font-size:18px}
 .search{font-size:18px;margin-left:6px}
 
@@ -42,17 +42,17 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:0 12px 28px rgba(0,0,0,.22);border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
 .nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
 .nav .menu a{display:block;padding:10px 22px;font-size:16px;line-height:22px;white-space:normal}
-.nav .menu a:hover{background:var(--grey);color:var(--orange)}
-.nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
+.nav .menu a:hover{background:var(--grey);color:var(--orange-ink)}
+.nav .menu a.cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif}
 
 /* hero */
-.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.hero{background:var(--teal);color:var(--ink);border-bottom:2px solid #111;padding:38px 47px 38px}
 .crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
 .crumb a{text-decoration:none}
 .crumb span{margin:0 14px}
 .hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
 .hero .kicker{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;margin:0 0 10px}
-.hero h1{font-size:56px;line-height:62px;color:#fff}
+.hero h1{font-size:56px;line-height:62px;color:var(--ink)}
 .hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
 .hero .sub{font-size:16px;line-height:22px;margin:14px 0 0}
 .hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
@@ -64,12 +64,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 /* previous / next */
 .pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px}
 .pn a{text-decoration:none}
-.pn a:hover{color:var(--orange)}
+.pn a:hover{color:var(--orange-ink)}
 
 /* quick table of contents */
 .toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
-.toc a{border:2px solid var(--orange);color:var(--orange);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
-.toc a:hover{background:var(--orange);color:#fff}
+.toc a{border:2px solid var(--orange);color:var(--orange-ink);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
+.toc a:hover{background:var(--orange);color:var(--ink)}
 
 section.blk{padding:38px 0 8px}
 section.blk h2{font-size:32px;line-height:42px;color:var(--navy)}
@@ -89,7 +89,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .svc li strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--navy)}
 .svc .tag{align-self:flex-start;margin-top:auto}
 .depth{margin-top:20px}
-.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 8px}
+.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips span{background:var(--grey);border-radius:50px;padding:7px 14px;font-size:14px;line-height:20px}
 
@@ -99,7 +99,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .big{margin:12px 0 22px;max-width:900px;font-size:20px;line-height:29px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .step{background:#fff;padding:18px 18px 20px;box-shadow:var(--shadow)}
-.step .n{display:inline-block;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.step .n{display:inline-block;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .step h3{font-size:22px;line-height:27px;margin:10px 0 6px}
 .step p{margin:0;font-size:16px;line-height:23px}
 .approach .note{margin:18px 0 0;font-size:16px}
@@ -115,7 +115,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .faq details:last-of-type{border-bottom:1px solid #d8d8d8}
 .faq summary{cursor:pointer;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange);font-size:30px;line-height:36px}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange-ink);font-size:30px;line-height:36px}
 .faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
 .faq details p{margin:0 0 16px;max-width:860px}
 
@@ -128,18 +128,18 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .band.peach{background:var(--peach)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
 .sc{background:#fff;box-shadow:var(--shadow);padding:24px 22px 28px}
-.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 8px}
+.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 8px}
 .sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
 .sc p{margin:0}
 .sc p.inc{margin-top:14px;font-size:16px;line-height:23px;color:#444}
-.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:50px}
 .gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
 .gfx svg{width:100%;height:auto;display:block}
 .gfx text{font-family:"Gilroy-Medium",Arial,sans-serif;fill:var(--ink)}
 .gfx .b{font-family:"Gilroy-Bold",Arial,sans-serif}
 .gfx .w{fill:#fff}
-.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:var(--ink);font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
 .row.flip .sc{order:2}
 .row.flip .gfx{order:1}
 .wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
@@ -156,10 +156,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 
 
 /* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
-.approach{background:var(--orange);color:#fff;padding:60px 37px 56px;margin:40px 0 0}
+.approach{background:var(--orange);color:var(--ink);padding:60px 37px 56px;margin:40px 0 0}
 .approach .in{max-width:1100px;margin:0 auto}
-.approach h2{color:#fff}
-.approach .big{color:#fff;max-width:860px}
+.approach h2{color:var(--ink)}
+.approach .big{color:var(--ink);max-width:860px}
 /* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
 .sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:var(--shadow);padding:24px 22px 28px;border:0;border-radius:0}
 .sc h2,.step h3,.asset h3,.value article h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
@@ -169,7 +169,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
 .own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;line-height:26px}
 .own li{display:flex;align-items:center;gap:10px}
-.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange);font-size:16px;line-height:1}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange-ink);font-size:16px;line-height:1}
 .value{gap:24px}
 @media (max-width:1100px){
   .approach{padding:40px 20px}
@@ -205,7 +205,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
 .dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
 .dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
-.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0}
+.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0}
 .dlv h2{font-size:38px;line-height:1.2;color:var(--navy);margin:0}
 .dlv .lead{margin:0;font-size:18px;line-height:1.6;color:#555}
 .agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
@@ -226,8 +226,8 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .gov b{font-weight:400}
 .why .sub{margin-top:56px}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
-.btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
-.btn.ghost:hover{background:#fff;color:var(--orange)}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--ink);padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange-ink)}
 @media (max-width:1100px){
   .dlv{padding:56px 20px}
   .dlv h2{font-size:28px}
@@ -253,7 +253,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:0 6px 16px rgba(0,0,0,.18)}
 a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange)}
+.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange-ink)}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
 
 /* lead review: accelerators row and what you get */
@@ -264,7 +264,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 /* page completion: outcome line, proof sections, other services, orange hero */
 .dlv .outcome{margin:0;font-size:18px;line-height:26px;color:var(--ink)}
-.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
 .contrast p{margin:0;font-size:20px;line-height:30px}
 .contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
@@ -274,7 +274,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
 .asset ul li{margin:0 0 6px}
 .asset .more{margin-top:14px;font-size:16px}
-.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .asset .more a:hover{text-decoration:underline}
 .cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .btn.line.big{background:transparent}
@@ -324,14 +324,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .band .head{max-width:1366px;margin:0 auto 26px}
 .band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
 .band .head p{margin:10px 0 0;max-width:860px}
-.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 14px}
+.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 14px}
 .pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
-.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
 .pcard .who b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
 .pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:18px;line-height:25px}
 .pcard .pf span{color:#555}
 .pcard .pf b{font-family:"Gilroy-Bold",Arial,sans-serif;text-align:right}
-.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
 .pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
 .pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
 .pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
@@ -344,14 +344,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .prev .trk{flex:1;height:14px;border-radius:50px;background:#e3e3e3;overflow:hidden}
 .prev .trk i{display:block;height:100%;background:var(--orange)}
 .prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:14px;line-height:1;padding:6px 0;border-radius:50px;background:var(--amber);color:#111}
-.prev .tg.big{background:var(--orange);color:#fff}
+.prev .tg.big{background:var(--orange);color:var(--ink)}
 .prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .prev .fl .col{display:flex;flex-direction:column;gap:8px}
 .prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:14px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
 .prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
 .prev .fl .nd.no{border-style:dashed}
-.prev .fl .hub{background:var(--orange);color:#fff;border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
-.prev .fl .ar{color:var(--orange);font-size:20px}
+.prev .fl .hub{background:var(--orange);color:var(--ink);border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
+.prev .fl .ar{color:var(--orange-ink);font-size:20px}
 .prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .prev .doc .bar{display:block;height:8px;background:#e3e3e3}
 .prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
@@ -372,16 +372,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .acc details{background:#fff;color:var(--ink);box-shadow:var(--shadow);margin:0 0 16px}
 .acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.acc summary .n{flex:none;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .acc summary .tt{display:flex;flex-direction:column;min-width:0}
 .acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:28px;line-height:32px;font-weight:400}
 .acc summary .tt small{font-size:16px;line-height:24px;color:#555}
-.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:32px;line-height:34px}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange-ink);font-size:32px;line-height:34px}
 .acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
 .acc details[open] summary{padding-bottom:10px}
 .acc .body{padding:0 24px 22px 24px}
 .acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
-.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange-ink)}
 .acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
 .approach .allbtn{margin-top:18px}
 @media (max-width:1100px){
@@ -389,17 +389,17 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .acc summary .tt b{font-size:22px;line-height:27px}
   .acc .body{padding:0 16px 18px}
 }
-.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .faq details p a:hover{text-decoration:underline}
 /* foundation page: scoping strip, fit cards */
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
-.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope{background:var(--orange);color:var(--ink);padding:36px 37px}
 .scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
-.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope h2{font-size:32px;line-height:40px;color:var(--ink)}
 .scope p{margin:8px 0 0;max-width:780px;font-size:20px;line-height:29px}
 .fit ul{list-style:none;padding:0;margin:16px 0 0}
 .fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
-.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:16px;line-height:26px;text-align:center}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--ink);font-size:16px;line-height:26px;text-align:center}
 .fit .no li::before{content:"\2715";background:var(--orange)}
 .fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:18px;line-height:26px}
 .deliver .depth{margin-top:26px}
@@ -408,31 +408,31 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .scope{padding:28px 20px}
   .scope h2{font-size:28px;line-height:34px}
 }
-.pn .cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+.pn .cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
 /* foundation page rebuild: matching examples, comparison, record with provenance, document previews */
 .mx{margin-top:22px}
 .mx .mh,.mx .mr{display:grid;grid-template-columns:1.1fr 1.1fr 1fr 1.15fr;gap:12px 20px;align-items:center}
-.mx .mh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);padding:0 22px 10px}
+.mx .mh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);padding:0 22px 10px}
 .mx .mr{background:#fff;box-shadow:var(--shadow);padding:16px 22px;margin:0 0 14px;font-size:16px;line-height:23px}
 .mx .mr b{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy)}
 .mx .mr small{display:block;color:#666;font-size:14px;line-height:20px}
 .mx .oc{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
 .chipx{display:inline-block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1;padding:7px 13px;border-radius:50px}
-.chipx.ok{background:var(--teal);color:#fff}
-.chipx.no{background:var(--orange);color:#fff}
+.chipx.ok{background:var(--teal);color:var(--ink)}
+.chipx.no{background:var(--orange);color:var(--ink)}
 .chipx.rv{background:var(--amber);color:#111}
 .chipx.un{background:#d9d9d9;color:#111}
 .mnote,.mnote2{margin:18px 0 0;padding:16px 22px;font-size:18px;line-height:26px}
 .mnote{background:var(--navy);color:#fff}
 .mnote b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--amber)}
 .mnote2{background:#fff;border-left:6px solid var(--orange)}
-.asset .k{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 4px}
+.asset .k{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 4px}
 .mergev{max-width:1366px;margin:0 auto;display:grid;grid-template-columns:1fr 130px 1.4fr;gap:18px;align-items:center}
-.mergev .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 10px}
+.mergev .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 10px}
 .mergev .src{background:#fff;box-shadow:var(--shadow);padding:14px 16px;margin:0 0 12px}
 .mergev .src b{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;font-size:18px;line-height:24px}
 .mergev .src small{display:block;font-size:16px;line-height:22px;color:#555}
-.mergev .arw{text-align:center;color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px}
+.mergev .arw{text-align:center;color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px}
 .mergev .arw i{display:block;font-size:38px;line-height:44px;font-style:normal}
 .mergev .rec{background:#fff;box-shadow:var(--shadow);padding:20px 22px}
 .mergev .fr{display:grid;grid-template-columns:90px 1fr;gap:2px 14px;padding:10px 0;border-top:1px solid #e6e6e6}
@@ -441,16 +441,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .mergev .fr small{display:block;font-size:14px;line-height:20px;color:#666}
 .mergev .foot{margin:10px 0 0;padding-top:10px;border-top:1px solid #e6e6e6;font-size:16px;line-height:22px;color:#555}
 .fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
-.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange)}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink)}
 .fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
 .fprev .r3{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;background:#fff;padding:7px 10px;font-size:14px}
 .fprev .tg{display:inline-block;flex:none;font-size:14px;line-height:1;padding:6px 10px;border-radius:50px;background:var(--amber);color:#111}
-.fprev .tg.ok{background:var(--teal);color:#fff}
-.fprev .tg.big{background:var(--orange);color:#fff}
+.fprev .tg.ok{background:var(--teal);color:var(--ink)}
+.fprev .tg.big{background:var(--orange);color:var(--ink)}
 @media (max-width:1100px){
   .mx .mh{display:none}
   .mx .mr{grid-template-columns:1fr}
-  .mx .mr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin-bottom:2px}
+  .mx .mr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin-bottom:2px}
   .mergev{grid-template-columns:1fr;padding:0}
   .mergev .arw i{transform:rotate(90deg);height:44px}
 }
@@ -469,6 +469,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 /*peachbtn*/.band.peach .btn.solid,.cta .btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+/* contrast pass: outline buttons on coloured planes */
+.scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
 </style>
 </head>
 <body id="top">
@@ -512,7 +514,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <p class="lede">One trusted record per customer, built from every system that holds their details. We connect the sources, match the records and keep the record owned and measured.</p>
       <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Build Your Customer Foundation</a><a class="btn ghost big" href="#record">See what the record looks like</a></div>
     </div>
-    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Matching rules, Trusted record"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Matching rules</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Trusted record</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Foundation</text></svg>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Matching rules, Trusted record"><rect width="640" height="440" fill="#087A74"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#AE3808">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#AE3808">Matching rules</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#AE3808">Trusted record</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">Foundation</text></svg>
   </div>
 </section>
 
@@ -525,7 +527,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s1">Data Ingestion and Modeling: Every Customer System Connected and Shaped</h2>
     <p>We connect each system that holds customer data, such as point-of-sale systems, web orders, the email platform, the mobile app and consent records, then clean and standardise the details and shape them into one agreed customer model. Each source is documented with its owner, its refresh schedule and the details it uses to identify a customer, such as email address, phone number or customer number. The connections are built to carry sales, web and app activity and in-person data, so the record stays current.</p></div>
   <div class="gfx"><div class="pill">Ingestion and Modeling</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Five source systems are connected, cleaned and standardised, and shaped into one customer model, each documented with its owner and refresh schedule"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="30" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="52" font-size="13" text-anchor="middle">Point of sale</text><path d="M142 47 L184 122" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="76" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="98" font-size="13" text-anchor="middle">Web orders</text><path d="M142 93 L184 136" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="122" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="144" font-size="13" text-anchor="middle">Email platform</text><path d="M142 139 L184 150" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="168" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="190" font-size="13" text-anchor="middle">Mobile app</text><path d="M142 185 L184 164" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="214" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="236" font-size="13" text-anchor="middle">Consent records</text><path d="M142 231 L184 178" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="188" y="24" width="228" height="246" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="188" y="24" width="228" height="36" rx="12" fill="#FF672E"/><text class="b w" x="302" y="48" font-size="13" text-anchor="middle">FROM SOURCES TO MODEL</text><rect x="204" y="72" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="94" font-size="14" text-anchor="middle">1  Connect</text><text x="302" y="111" font-size="11.5" text-anchor="middle">each source, on its schedule</text><rect x="204" y="132" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="154" font-size="14" text-anchor="middle">2  Clean and standardise</text><text x="302" y="171" font-size="11.5" text-anchor="middle">formats and repeats inside a system</text><rect x="204" y="192" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="214" font-size="14" text-anchor="middle">3  Shape into one model</text><text x="302" y="231" font-size="11.5" text-anchor="middle">one agreed set of fields</text><path d="M416 147 L454 147" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="456" y="98" width="132" height="100" rx="10" fill="#FF672E"/><text class="b w" x="522" y="140" font-size="14" text-anchor="middle">Customer</text><text class="b w" x="522" y="158" font-size="14" text-anchor="middle">model</text><text class="w" x="522" y="182" font-size="11.5" text-anchor="middle">documented</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle">EVERY SOURCE DOCUMENTED WITH ITS OWNER AND SCHEDULE</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Five source systems are connected, cleaned and standardised, and shaped into one customer model, each documented with its owner and refresh schedule"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="30" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="52" font-size="13" text-anchor="middle">Point of sale</text><path d="M142 47 L184 122" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="76" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="98" font-size="13" text-anchor="middle">Web orders</text><path d="M142 93 L184 136" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="122" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="144" font-size="13" text-anchor="middle">Email platform</text><path d="M142 139 L184 150" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="168" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="190" font-size="13" text-anchor="middle">Mobile app</text><path d="M142 185 L184 164" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="214" width="128" height="34" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text x="78" y="236" font-size="13" text-anchor="middle">Consent records</text><path d="M142 231 L184 178" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="188" y="24" width="228" height="246" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="188" y="24" width="228" height="36" rx="12" fill="#FF672E"/><text class="b w" x="302" y="48" font-size="13" text-anchor="middle" style="fill:#1C1C1C">FROM SOURCES TO MODEL</text><rect x="204" y="72" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="94" font-size="14" text-anchor="middle">1  Connect</text><text x="302" y="111" font-size="11.5" text-anchor="middle">each source, on its schedule</text><rect x="204" y="132" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="154" font-size="14" text-anchor="middle">2  Clean and standardise</text><text x="302" y="171" font-size="11.5" text-anchor="middle">formats and repeats inside a system</text><rect x="204" y="192" width="196" height="50" rx="10" fill="#FFAA05"/><text class="b" x="302" y="214" font-size="14" text-anchor="middle">3  Shape into one model</text><text x="302" y="231" font-size="11.5" text-anchor="middle">one agreed set of fields</text><path d="M416 147 L454 147" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="456" y="98" width="132" height="100" rx="10" fill="#FF672E"/><text class="b w" x="522" y="140" font-size="14" text-anchor="middle" style="fill:#1C1C1C">Customer</text><text class="b w" x="522" y="158" font-size="14" text-anchor="middle" style="fill:#1C1C1C">model</text><text class="w" x="522" y="182" font-size="11.5" text-anchor="middle" style="fill:#1C1C1C">documented</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle" style="fill:#1C1C1C">EVERY SOURCE DOCUMENTED WITH ITS OWNER AND SCHEDULE</text></svg>
   </div>
 </div></section>
 
@@ -533,7 +535,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s2">Identity Resolution: Matching Rules Written Down and Approved</h2>
     <p>Identity Resolution decides which records belong to the same person, giving every system one person-based identity instead of a different ID in each tool. Clear written rules say which details to trust first, such as customer number before email, and which records must never be combined, such as two people sharing a family email address. Business owners approve the rules. Uncertain matches go to a review queue, and a person decides before any records are combined.</p></div>
   <div class="gfx"><div class="pill">Identity Resolution</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Two records are compared against rules in order; the outcome is combined, kept apart, or sent to a review queue where a person decides"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="60" width="130" height="70" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="79" y="92" font-size="14" text-anchor="middle">Record A</text><text x="79" y="112" font-size="12" text-anchor="middle">from one system</text><rect x="14" y="160" width="130" height="70" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="79" y="192" font-size="14" text-anchor="middle">Record B</text><text x="79" y="212" font-size="12" text-anchor="middle">from another system</text><path d="M144 95 L190 128" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M144 195 L190 162" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="190" y="24" width="208" height="236" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="190" y="24" width="208" height="36" rx="12" fill="#FF672E"/><text class="b w" x="294" y="48" font-size="13" text-anchor="middle">RULES, IN ORDER</text><rect x="198" y="74" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="94" font-size="13" text-anchor="middle">1  Customer number</text><rect x="198" y="112" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="132" font-size="13" text-anchor="middle">2  Email address</text><rect x="198" y="150" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="170" font-size="13" text-anchor="middle">3  Phone and name</text><rect x="198" y="192" width="188" height="56" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="292" y="215" font-size="12.5" text-anchor="middle">Never combine:</text><text x="292" y="234" font-size="12.5" text-anchor="middle">a shared family email</text><path d="M398 70 L424 70" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 142 L424 142" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 216 L424 216" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="426" y="44" width="162" height="52" rx="10" fill="#00B2A9"/><text class="b w" x="507" y="76" font-size="14" text-anchor="middle">Combined</text><rect x="426" y="116" width="162" height="52" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="507" y="148" font-size="14" text-anchor="middle">Kept apart</text><rect x="426" y="190" width="162" height="56" rx="10" fill="#FFAA05"/><text class="b" x="507" y="215" font-size="14" text-anchor="middle">Review queue</text><text x="507" y="234" font-size="12" text-anchor="middle">a person decides</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle">NOTHING IS COMBINED UNTIL THE EVIDENCE IS ENOUGH</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Two records are compared against rules in order; the outcome is combined, kept apart, or sent to a review queue where a person decides"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="60" width="130" height="70" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="79" y="92" font-size="14" text-anchor="middle">Record A</text><text x="79" y="112" font-size="12" text-anchor="middle">from one system</text><rect x="14" y="160" width="130" height="70" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="79" y="192" font-size="14" text-anchor="middle">Record B</text><text x="79" y="212" font-size="12" text-anchor="middle">from another system</text><path d="M144 95 L190 128" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M144 195 L190 162" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="190" y="24" width="208" height="236" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="190" y="24" width="208" height="36" rx="12" fill="#FF672E"/><text class="b w" x="294" y="48" font-size="13" text-anchor="middle" style="fill:#1C1C1C">RULES, IN ORDER</text><rect x="198" y="74" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="94" font-size="13" text-anchor="middle">1  Customer number</text><rect x="198" y="112" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="132" font-size="13" text-anchor="middle">2  Email address</text><rect x="198" y="150" width="188" height="30" rx="15" fill="#FFAA05"/><text x="292" y="170" font-size="13" text-anchor="middle">3  Phone and name</text><rect x="198" y="192" width="188" height="56" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="292" y="215" font-size="12.5" text-anchor="middle">Never combine:</text><text x="292" y="234" font-size="12.5" text-anchor="middle">a shared family email</text><path d="M398 70 L424 70" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 142 L424 142" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 216 L424 216" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="426" y="44" width="162" height="52" rx="10" fill="#00B2A9"/><text class="b w" x="507" y="76" font-size="14" text-anchor="middle" style="fill:#1C1C1C">Combined</text><rect x="426" y="116" width="162" height="52" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="507" y="148" font-size="14" text-anchor="middle">Kept apart</text><rect x="426" y="190" width="162" height="56" rx="10" fill="#FFAA05"/><text class="b" x="507" y="215" font-size="14" text-anchor="middle">Review queue</text><text x="507" y="234" font-size="12" text-anchor="middle">a person decides</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle" style="fill:#1C1C1C">NOTHING IS COMBINED UNTIL THE EVIDENCE IS ENOUGH</text></svg>
   </div>
 </div></section>
 
@@ -541,7 +543,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s3">Customer Record Ownership and Quality: One Record, Owned and Measured</h2>
     <p>Ownership and Quality keeps the customer record centralised and governed. Source ownership: each source system has an owner responsible for its data, and it is agreed which source wins when details conflict. Field ownership: each field on the record has one owner who approves changes, and every change is logged. The share of customers matched across systems, the number of duplicate records and the number left unmatched are tracked every week, so a drop is visible when it happens. Every combined record can be traced back to the rule that combined it.</p></div>
   <div class="gfx"><div class="pill">Ownership and Quality</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="A customer record whose fields each have an owner, with match, duplicate and unmatched rates tracked weekly"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="20" width="270" height="290" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="20" width="270" height="38" rx="12" fill="#FF672E"/><text class="b w" x="155.0" y="44.25" font-size="15" text-anchor="middle">CUSTOMER RECORD</text><text x="38" y="100" font-size="15" text-anchor="start">Name</text><rect x="180" y="80" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="99.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="146" font-size="15" text-anchor="start">Email</text><rect x="180" y="126" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="145.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="192" font-size="15" text-anchor="start">Consent</text><rect x="180" y="172" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="191.55" font-size="13" text-anchor="middle">Privacy</text><text x="38" y="238" font-size="15" text-anchor="start">Value</text><rect x="180" y="218" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="237.55" font-size="13" text-anchor="middle">Finance</text><text x="38" y="284" font-size="15" text-anchor="start">Last order</text><rect x="180" y="264" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="283.55" font-size="13" text-anchor="middle">Sales</text><text class="b" x="435" y="38" font-size="14" text-anchor="middle">MONITORED WEEKLY</text><text x="335" y="70" font-size="14" text-anchor="start">Match rate</text><rect x="335" y="96.0" width="42" height="36.0" fill="#FFAA05"/><rect x="393" y="88.80000000000001" width="42" height="43.199999999999996" fill="#FFAA05"/><rect x="451" y="84.0" width="42" height="48.0" fill="#FFAA05"/><rect x="509" y="80.4" width="42" height="51.6" fill="#FFAA05"/><text x="335" y="160" font-size="14" text-anchor="start">Duplicates</text><rect x="335" y="192.0" width="42" height="30.0" fill="#FFAA05"/><rect x="393" y="199.2" width="42" height="22.8" fill="#FFAA05"/><rect x="451" y="205.2" width="42" height="16.8" fill="#FFAA05"/><rect x="509" y="210.0" width="42" height="12.0" fill="#FFAA05"/><text x="335" y="250" font-size="14" text-anchor="start">Unmatched</text><rect x="335" y="284.4" width="42" height="27.599999999999998" fill="#FFAA05"/><rect x="393" y="288.0" width="42" height="24.0" fill="#FFAA05"/><rect x="451" y="294.0" width="42" height="18.0" fill="#FFAA05"/><rect x="509" y="297.6" width="42" height="14.399999999999999" fill="#FFAA05"/></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="A customer record whose fields each have an owner, with match, duplicate and unmatched rates tracked weekly"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="20" y="20" width="270" height="290" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="20" y="20" width="270" height="38" rx="12" fill="#FF672E"/><text class="b w" x="155.0" y="44.25" font-size="15" text-anchor="middle" style="fill:#1C1C1C">CUSTOMER RECORD</text><text x="38" y="100" font-size="15" text-anchor="start">Name</text><rect x="180" y="80" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="99.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="146" font-size="15" text-anchor="start">Email</text><rect x="180" y="126" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="145.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="192" font-size="15" text-anchor="start">Consent</text><rect x="180" y="172" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="191.55" font-size="13" text-anchor="middle">Privacy</text><text x="38" y="238" font-size="15" text-anchor="start">Value</text><rect x="180" y="218" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="237.55" font-size="13" text-anchor="middle">Finance</text><text x="38" y="284" font-size="15" text-anchor="start">Last order</text><rect x="180" y="264" width="92" height="30" rx="15" fill="#FFAA05"/><text x="226.0" y="283.55" font-size="13" text-anchor="middle">Sales</text><text class="b" x="435" y="38" font-size="14" text-anchor="middle">MONITORED WEEKLY</text><text x="335" y="70" font-size="14" text-anchor="start">Match rate</text><rect x="335" y="96.0" width="42" height="36.0" fill="#FFAA05"/><rect x="393" y="88.80000000000001" width="42" height="43.199999999999996" fill="#FFAA05"/><rect x="451" y="84.0" width="42" height="48.0" fill="#FFAA05"/><rect x="509" y="80.4" width="42" height="51.6" fill="#FFAA05"/><text x="335" y="160" font-size="14" text-anchor="start">Duplicates</text><rect x="335" y="192.0" width="42" height="30.0" fill="#FFAA05"/><rect x="393" y="199.2" width="42" height="22.8" fill="#FFAA05"/><rect x="451" y="205.2" width="42" height="16.8" fill="#FFAA05"/><rect x="509" y="210.0" width="42" height="12.0" fill="#FFAA05"/><text x="335" y="250" font-size="14" text-anchor="start">Unmatched</text><rect x="335" y="284.4" width="42" height="27.599999999999998" fill="#FFAA05"/><rect x="393" y="288.0" width="42" height="24.0" fill="#FFAA05"/><rect x="451" y="294.0" width="42" height="18.0" fill="#FFAA05"/><rect x="509" y="297.6" width="42" height="14.399999999999999" fill="#FFAA05"/></svg>
   </div>
 </div></section>
 

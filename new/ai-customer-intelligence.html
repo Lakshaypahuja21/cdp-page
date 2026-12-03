@@ -11,7 +11,7 @@
 @font-face{font-family:"Gilroy-Bold";src:url("assets/fonts/Gilroy-Bold.ttf") format("truetype");font-weight:700}
 @font-face{font-family:"Gilroy-Medium";src:url("assets/fonts/Gilroy-Medium.ttf") format("truetype");font-weight:500}
 @font-face{font-family:"Gilroy-Regular";src:url("assets/fonts/Gilroy-Regular.ttf") format("truetype");font-weight:400}
-:root{--orange:#FF672E;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
+:root{--orange:#FF672E;--orange-ink:#AE3808;--teal:#00B2A9;--amber:#FFAA05;--peach:#FBDACE;--grey:#F2F2F2;--navy:#17173A;--ink:#1C1C1C;--shadow:0 8px 22px rgba(0,0,0,.22)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:20px}
 body{margin:0;font-family:"Gilroy-Medium",Poppins,Arial,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
@@ -26,13 +26,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .hdr .logo img{display:block;width:119px;height:auto}
 .nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
 .nav a{text-decoration:none;white-space:nowrap}
-.nav a.on{color:var(--orange)}
+.nav a.on{color:var(--orange-ink)}
 .nav .caret{font-size:9px;margin-left:8px}
 .hdr .push{flex:1}
 .btn{display:inline-block;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:1;padding:17px 22px;border-radius:50px;border:2px solid var(--orange);cursor:pointer}
-.btn.solid{background:var(--orange);color:#fff}
-.btn.line{background:#fff;color:var(--orange)}
-.btn.white{background:#fff;color:var(--orange);border-color:#fff;padding:18px 34px}
+.btn.solid{background:var(--orange);color:var(--ink)}
+.btn.line{background:#fff;color:var(--orange-ink)}
+.btn.white{background:#fff;color:var(--orange-ink);border-color:#fff;padding:18px 34px}
 .btn.big{font-size:18px}
 .search{font-size:18px;margin-left:6px}
 
@@ -42,17 +42,17 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 .nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:0 12px 28px rgba(0,0,0,.22);border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
 .nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
 .nav .menu a{display:block;padding:10px 22px;font-size:16px;line-height:22px;white-space:normal}
-.nav .menu a:hover{background:var(--grey);color:var(--orange)}
-.nav .menu a.cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif}
+.nav .menu a:hover{background:var(--grey);color:var(--orange-ink)}
+.nav .menu a.cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif}
 
 /* hero */
-.hero{background:var(--teal);color:#fff;border-bottom:2px solid #111;padding:38px 47px 38px}
+.hero{background:var(--teal);color:var(--ink);border-bottom:2px solid #111;padding:38px 47px 38px}
 .crumb{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
 .crumb a{text-decoration:none}
 .crumb span{margin:0 14px}
 .hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
 .hero .kicker{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;margin:0 0 10px}
-.hero h1{font-size:56px;line-height:62px;color:#fff}
+.hero h1{font-size:56px;line-height:62px;color:var(--ink)}
 .hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
 .hero .sub{font-size:16px;line-height:22px;margin:14px 0 0}
 .hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
@@ -64,12 +64,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offs
 /* previous / next */
 .pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px}
 .pn a{text-decoration:none}
-.pn a:hover{color:var(--orange)}
+.pn a:hover{color:var(--orange-ink)}
 
 /* quick table of contents */
 .toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
-.toc a{border:2px solid var(--orange);color:var(--orange);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
-.toc a:hover{background:var(--orange);color:#fff}
+.toc a{border:2px solid var(--orange);color:var(--orange-ink);border-radius:50px;padding:8px 18px;text-decoration:none;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1}
+.toc a:hover{background:var(--orange);color:var(--ink)}
 
 section.blk{padding:38px 0 8px}
 section.blk h2{font-size:32px;line-height:42px;color:var(--navy)}
@@ -89,7 +89,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .svc li strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--navy)}
 .svc .tag{align-self:flex-start;margin-top:auto}
 .depth{margin-top:20px}
-.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 8px}
+.depth .h{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chips span{background:var(--grey);border-radius:50px;padding:7px 14px;font-size:14px;line-height:20px}
 
@@ -99,7 +99,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .big{margin:12px 0 22px;max-width:900px;font-size:20px;line-height:29px}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .step{background:#fff;padding:18px 18px 20px;box-shadow:var(--shadow)}
-.step .n{display:inline-block;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.step .n{display:inline-block;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .step h3{font-size:22px;line-height:27px;margin:10px 0 6px}
 .step p{margin:0;font-size:16px;line-height:23px}
 .approach .note{margin:18px 0 0;font-size:16px}
@@ -115,7 +115,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .faq details:last-of-type{border-bottom:1px solid #d8d8d8}
 .faq summary{cursor:pointer;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange);font-size:30px;line-height:36px}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange-ink);font-size:30px;line-height:36px}
 .faq details[open] summary::after{content:"\2212"}
 .faq details p{margin:0 0 16px;max-width:860px}
 
@@ -128,18 +128,18 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .band.peach{background:var(--peach)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
 .sc{background:#fff;box-shadow:var(--shadow);padding:24px 22px 28px}
-.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 8px}
+.sc .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 8px}
 .sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
 .sc p{margin:0}
 .sc p.inc{margin-top:14px;font-size:16px;line-height:23px;color:#444}
-.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.sc p.inc strong{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:50px}
 .gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
 .gfx svg{width:100%;height:auto;display:block}
 .gfx text{font-family:"Gilroy-Medium",Arial,sans-serif;fill:var(--ink)}
 .gfx .b{font-family:"Gilroy-Bold",Arial,sans-serif}
 .gfx .w{fill:#fff}
-.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:#fff;font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:var(--ink);font-family:"Gilroy-Medium",Arial,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:0 0 50px 50px;white-space:nowrap}
 .row.flip .sc{order:2}
 .row.flip .gfx{order:1}
 .wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
@@ -156,10 +156,10 @@ section.blk>p.intro:empty{margin:6px 0 0}
 
 
 /* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
-.approach{background:var(--orange);color:#fff;padding:60px 37px 56px;margin:40px 0 0}
+.approach{background:var(--orange);color:var(--ink);padding:60px 37px 56px;margin:40px 0 0}
 .approach .in{max-width:1100px;margin:0 auto}
-.approach h2{color:#fff}
-.approach .big{color:#fff;max-width:860px}
+.approach h2{color:var(--ink)}
+.approach .big{color:var(--ink);max-width:860px}
 /* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
 .sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:var(--shadow);padding:24px 22px 28px;border:0;border-radius:0}
 .sc h2,.step h3,.asset h3,.value article h3{font-family:"Gilroy-Bold",Poppins,Arial,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
@@ -169,7 +169,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
 .own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;line-height:26px}
 .own li{display:flex;align-items:center;gap:10px}
-.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange);font-size:16px;line-height:1}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange-ink);font-size:16px;line-height:1}
 .value{gap:24px}
 @media (max-width:1100px){
   .approach{padding:40px 20px}
@@ -205,7 +205,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
 .dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
 .dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
-.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0}
+.dlv .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0}
 .dlv h2{font-size:38px;line-height:1.2;color:var(--navy);margin:0}
 .dlv .lead{margin:0;font-size:18px;line-height:1.6;color:#555}
 .agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
@@ -226,8 +226,8 @@ section.blk>p.intro:empty{margin:6px 0 0}
 .gov b{font-weight:400}
 .why .sub{margin-top:56px}
 .hero .btns{display:flex;flex-wrap:wrap;gap:14px}
-.btn.ghost{background:transparent;color:#fff;border-color:#fff;padding:18px 34px}
-.btn.ghost:hover{background:#fff;color:var(--orange)}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--ink);padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange-ink)}
 @media (max-width:1100px){
   .dlv{padding:56px 20px}
   .dlv h2{font-size:28px}
@@ -253,7 +253,7 @@ section.blk>p.intro:empty{margin:6px 0 0}
 a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
 a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:0 6px 16px rgba(0,0,0,.18)}
 a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
-.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange)}
+.pbox .go{margin:8px 0 0;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;color:var(--orange-ink)}
 @media (max-width:1100px){.pair{grid-template-columns:1fr}}
 
 /* lead review: accelerators row and what you get */
@@ -264,7 +264,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 
 /* page completion: outcome line, proof sections, other services, orange hero */
 .dlv .outcome{margin:0;font-size:18px;line-height:26px;color:var(--ink)}
-.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange)}
+.dlv .outcome b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--orange-ink)}
 .contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
 .contrast p{margin:0;font-size:20px;line-height:30px}
 .contrast b{font-family:"Gilroy-Bold",Arial,sans-serif;color:var(--amber)}
@@ -274,7 +274,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
 .asset ul li{margin:0 0 6px}
 .asset .more{margin-top:14px;font-size:16px}
-.asset .more a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.asset .more a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .asset .more a:hover{text-decoration:underline}
 .cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .btn.line.big{background:transparent}
@@ -324,14 +324,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .band .head{max-width:1366px;margin:0 auto 26px}
 .band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
 .band .head p{margin:10px 0 0;max-width:860px}
-.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange);margin:0 0 14px}
+.pcard .eyebrow{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 14px}
 .pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
-.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
 .pcard .who b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
 .pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:18px;line-height:25px}
 .pcard .pf span{color:#555}
 .pcard .pf b{font-family:"Gilroy-Bold",Arial,sans-serif;text-align:right}
-.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .grp{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
 .pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
 .pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px}
 .pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
@@ -344,14 +344,14 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .prev .trk{flex:1;height:14px;border-radius:50px;background:#e3e3e3;overflow:hidden}
 .prev .trk i{display:block;height:100%;background:var(--orange)}
 .prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:14px;line-height:1;padding:6px 0;border-radius:50px;background:var(--amber);color:#111}
-.prev .tg.big{background:var(--orange);color:#fff}
+.prev .tg.big{background:var(--orange);color:var(--ink)}
 .prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .prev .fl .col{display:flex;flex-direction:column;gap:8px}
 .prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:14px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
 .prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
 .prev .fl .nd.no{border-style:dashed}
-.prev .fl .hub{background:var(--orange);color:#fff;border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
-.prev .fl .ar{color:var(--orange);font-size:20px}
+.prev .fl .hub{background:var(--orange);color:var(--ink);border-radius:50px;padding:12px 16px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px}
+.prev .fl .ar{color:var(--orange-ink);font-size:20px}
 .prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
 .prev .doc .bar{display:block;height:8px;background:#e3e3e3}
 .prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
@@ -370,16 +370,16 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .acc details{background:#fff;color:var(--ink);box-shadow:var(--shadow);margin:0 0 16px}
 .acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
 .acc summary::-webkit-details-marker{display:none}
-.acc summary .n{flex:none;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
+.acc summary .n{flex:none;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-radius:50px;padding:3px 14px;font-size:16px;line-height:22px}
 .acc summary .tt{display:flex;flex-direction:column;min-width:0}
 .acc summary .tt b{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:28px;line-height:32px;font-weight:400}
 .acc summary .tt small{font-size:16px;line-height:24px;color:#555}
-.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange);font-size:32px;line-height:34px}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange-ink);font-size:32px;line-height:34px}
 .acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
 .acc details[open] summary{padding-bottom:10px}
 .acc .body{padding:0 24px 22px 24px}
 .acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
-.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange)}
+.acc .body p b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--orange-ink)}
 .acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:50px;margin-top:4px}
 .approach .allbtn{margin-top:18px}
 @media (max-width:1100px){
@@ -387,17 +387,17 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   .acc summary .tt b{font-size:22px;line-height:27px}
   .acc .body{padding:0 16px 18px}
 }
-.faq details p a{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
+.faq details p a{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;text-decoration:none}
 .faq details p a:hover{text-decoration:underline}
 /* foundation page: scoping strip, fit cards */
 .pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
-.scope{background:var(--orange);color:#fff;padding:36px 37px}
+.scope{background:var(--orange);color:var(--ink);padding:36px 37px}
 .scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
-.scope h2{font-size:32px;line-height:40px;color:#fff}
+.scope h2{font-size:32px;line-height:40px;color:var(--ink)}
 .scope p{margin:8px 0 0;max-width:780px;font-size:20px;line-height:29px}
 .fit ul{list-style:none;padding:0;margin:16px 0 0}
 .fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
-.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:16px;line-height:26px;text-align:center}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--ink);font-size:16px;line-height:26px;text-align:center}
 .fit .no li::before{content:"\2715";background:var(--orange)}
 .fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:18px;line-height:26px}
 .deliver .depth{margin-top:26px}
@@ -408,40 +408,40 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 }
 
 .faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
-.pn .cur{color:var(--orange);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+.pn .cur{color:var(--orange-ink);font-family:"Gilroy-Bold",Arial,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
 /* intelligence page rebuild: ranking table, walk-through, comparison, previews */
 .rk,.wt{margin-top:22px}
 .rk .rh,.rk .rr{display:grid;grid-template-columns:1.4fr .8fr 1.3fr .8fr 1.3fr;gap:12px 18px;align-items:center}
-.rk .rh,.wt .wh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);padding:0 22px 10px}
+.rk .rh,.wt .wh{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);padding:0 22px 10px}
 .rk .rr{background:#fff;box-shadow:var(--shadow);padding:15px 22px;margin:0 0 12px;font-size:16px;line-height:23px}
 .rk .rr b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;color:var(--navy);font-size:18px}
 .chipx{display:inline-block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;line-height:1.1;padding:7px 13px;border-radius:50px}
-.chipx.ok{background:var(--teal);color:#fff}
+.chipx.ok{background:var(--teal);color:var(--ink)}
 .chipx.am{background:var(--amber);color:#111}
-.chipx.hi{background:var(--orange);color:#fff}
+.chipx.hi{background:var(--orange);color:var(--ink)}
 .chipx.gr{background:#d9d9d9;color:#111}
 .wt .wh,.wt .wr{display:grid;grid-template-columns:150px 1.2fr 1fr 1fr;gap:12px 22px}
-.wt .wh .ai{color:var(--orange)}
+.wt .wh .ai{color:var(--orange-ink)}
 .wt .wh .pp{color:var(--navy)}
 .wt .wr{background:#fff;box-shadow:var(--shadow);padding:16px 22px;margin:0 0 12px;font-size:16px;line-height:24px;align-items:start}
 .wt .sg{display:flex;align-items:center;gap:10px}
 .wt .sg b{font-family:"Gilroy-Bold",Arial,sans-serif;font-weight:400;font-size:20px;color:var(--navy)}
-.wt .n{flex:none;display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:28px;text-align:center}
+.wt .n{flex:none;display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:28px;text-align:center}
 .wt .ai{border-left:4px solid var(--orange);padding-left:14px}
 .wt .pp{border-left:4px solid var(--navy);padding-left:14px}
-.asset .k{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin:0 0 6px}
+.asset .k{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 6px}
 .asset.cur{border-top:6px solid var(--orange)}
 .fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
-.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange)}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink)}
 .fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
 .fprev .r3{display:grid;grid-template-columns:1.1fr 1.3fr .9fr;gap:8px;background:#fff;padding:7px 10px;font-size:14px;line-height:18px}
 .fprev .tg{display:inline-block;flex:none;font-size:14px;line-height:1;padding:6px 10px;border-radius:50px;background:var(--amber);color:#111}
-.fprev .tg.ok{background:var(--teal);color:#fff}
-.fprev .tg.big{background:var(--orange);color:#fff}
+.fprev .tg.ok{background:var(--teal);color:var(--ink)}
+.fprev .tg.big{background:var(--orange);color:var(--ink)}
 @media (max-width:1100px){
   .rk .rh,.wt .wh{display:none}
   .rk .rr,.wt .wr{grid-template-columns:1fr}
-  .rk .rr>div::before,.wt .wr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange);margin-bottom:2px}
+  .rk .rr>div::before,.wt .wr>div::before{content:attr(data-l);display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;color:var(--orange-ink);margin-bottom:2px}
   .wt .wr .sg::before{display:none}
 }
 @media print{.rk .rr,.wt .wr,.fprev{break-inside:avoid;page-break-inside:avoid}}
@@ -459,6 +459,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 /*peachbtn*/.band.peach .btn.solid,.cta .btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+/* contrast pass: outline buttons on coloured planes */
+.scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
 </style>
 </head>
 <body id="top">
@@ -502,7 +504,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <p class="lede">We define your customer measures once, rank the AI ideas worth building, write the limits each one must follow, and prove the first one on your own data.</p>
       <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Find Your First AI Use Case</a><a class="btn ghost big" href="#get">See what you get</a></div>
     </div>
-    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="AI Customer Intelligence: Definitions, Use cases, Controls"><rect width="640" height="440" fill="#0A8F88"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#FF672E">Definitions</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#FF672E">Use cases</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#FF672E">Controls</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">AI Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff">Intelligence</text></svg>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="AI Customer Intelligence: Definitions, Use cases, Controls"><rect width="640" height="440" fill="#087A74"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#AE3808">Definitions</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#AE3808">Use cases</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#AE3808">Controls</text></g><circle cx="320" cy="230" r="82" fill="#FFAA05"/><circle cx="320" cy="230" r="68" fill="#FF672E"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">AI Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#1C1C1C">Intelligence</text></svg>
   </div>
 </section>
 
@@ -514,7 +516,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s1">Shared Metric Definitions: Each Measure Defined Once</h2>
     <p>AI cannot be trusted if &ldquo;active customer&rdquo; means three different things. Shared Metric Definitions record every customer measure in one register: active customer, lapsing customer, lifetime value and the rest. Each entry states its formula, its source data, its owner and the date it was approved. Reports, audiences and every AI use case read from the register, so two teams asking the same question receive the same number.</p></div>
   <div class="gfx"><div class="pill">Metric Definitions</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Three teams give three answers to what an active customer is; the customer metric register holds one definition with a formula, source, owner and approval" ><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><text x="14" y="30" font-size="12.5" fill="#555">Three answers to &ldquo;active customer&rdquo;</text><rect x="14" y="44" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="66" font-size="14">Marketing</text><text x="28" y="84" font-size="11.5">bought recently</text><path d="M170 71 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="110" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="132" font-size="14">Finance</text><text x="28" y="150" font-size="11.5">bought in 12 months</text><path d="M170 137 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="176" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="198" font-size="14">Service</text><text x="28" y="216" font-size="11.5">contacted us this year</text><path d="M170 203 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="208" y="34" width="378" height="222" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="208" y="34" width="378" height="34" rx="12" fill="#FF672E"/><text class="b w" x="224" y="56" font-size="12.5">CUSTOMER METRIC REGISTER</text><text class="w" x="570" y="56" font-size="11" text-anchor="end">ILLUSTRATIVE</text><text class="b" x="224" y="100" font-size="18">Active customer</text><text x="224" y="132" font-size="12.5" fill="#666">Formula</text><text x="304" y="132" font-size="14">Bought in the last 12 months</text><text x="224" y="160" font-size="12.5" fill="#666">Source</text><text x="304" y="160" font-size="14">Order records</text><text x="224" y="188" font-size="12.5" fill="#666">Owner</text><text x="304" y="188" font-size="14">Marketing</text><text x="224" y="220" font-size="12.5" fill="#666">Status</text><rect x="304" y="203" width="86" height="24" rx="12" fill="#00B2A9"/><text class="w" x="347" y="220" font-size="12" text-anchor="middle">Approved</text><rect x="20" y="288" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="312" font-size="14" text-anchor="middle">ONE DEFINITION, ONE OWNER, ONE NUMBER</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Three teams give three answers to what an active customer is; the customer metric register holds one definition with a formula, source, owner and approval" ><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><text x="14" y="30" font-size="12.5" fill="#555">Three answers to &ldquo;active customer&rdquo;</text><rect x="14" y="44" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="66" font-size="14">Marketing</text><text x="28" y="84" font-size="11.5">bought recently</text><path d="M170 71 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="110" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="132" font-size="14">Finance</text><text x="28" y="150" font-size="11.5">bought in 12 months</text><path d="M170 137 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="176" width="156" height="54" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="28" y="198" font-size="14">Service</text><text x="28" y="216" font-size="11.5">contacted us this year</text><path d="M170 203 L206 145" stroke="#FF672E" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="208" y="34" width="378" height="222" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="208" y="34" width="378" height="34" rx="12" fill="#FF672E"/><text class="b w" x="224" y="56" font-size="12.5" style="fill:#1C1C1C">CUSTOMER METRIC REGISTER</text><text class="w" x="570" y="56" font-size="11" text-anchor="end" style="fill:#1C1C1C">ILLUSTRATIVE</text><text class="b" x="224" y="100" font-size="18">Active customer</text><text x="224" y="132" font-size="12.5" fill="#666">Formula</text><text x="304" y="132" font-size="14">Bought in the last 12 months</text><text x="224" y="160" font-size="12.5" fill="#666">Source</text><text x="304" y="160" font-size="14">Order records</text><text x="224" y="188" font-size="12.5" fill="#666">Owner</text><text x="304" y="188" font-size="14">Marketing</text><text x="224" y="220" font-size="12.5" fill="#666">Status</text><rect x="304" y="203" width="86" height="24" rx="12" fill="#00B2A9"/><text class="w" x="347" y="220" font-size="12" text-anchor="middle" style="fill:#1C1C1C">Approved</text><rect x="20" y="288" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="312" font-size="14" text-anchor="middle" style="fill:#1C1C1C">ONE DEFINITION, ONE OWNER, ONE NUMBER</text></svg>
   </div>
 </div></section>
 
@@ -522,7 +524,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s2">AI Use Case Discovery: High Value, Highly Feasible First</h2>
     <p>AI Use Case Discovery lists the customer questions worth answering with AI, such as which customers are likely to stop buying or which category a customer is likely to buy next. Each candidate is scored for value, data readiness and risk. The shortlist names the data needed, an owner and the measure of success for every use case. This covers customer data only. For company-wide AI priorities, see <a href="https://xponent.ai/product/">Data strategy and AI advisory</a>.</p></div>
   <div class="gfx"><div class="pill">AI Use Case Discovery</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="Candidate AI use cases placed on a grid of value against feasibility: the churn risk score is in the start-here corner, the win-back audience is valuable but harder, the next likely category is easy with a smaller gain, and the customer value estimate is parked for now"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="60" y="16" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="16" width="255" height="122" fill="#FBDACE" stroke="#FF672E" stroke-width="2"/><rect x="60" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><text x="72" y="36" font-size="12" fill="#777">Valuable, harder</text><text class="b" x="337" y="36" font-size="13" style="fill:#FF672E">START HERE</text><text x="72" y="168" font-size="12" fill="#777">Park for now</text><text x="337" y="168" font-size="12" fill="#777">Easy, smaller gain</text><rect x="337" y="58" width="176" height="30" rx="15" fill="#FFAA05"/><text x="425" y="78" font-size="13" text-anchor="middle">Churn risk score</text><rect x="72" y="58" width="182" height="30" rx="15" fill="#FFAA05"/><text x="163" y="78" font-size="13" text-anchor="middle">Win-back audience</text><rect x="337" y="194" width="200" height="30" rx="15" fill="#FFAA05"/><text x="437" y="214" font-size="13" text-anchor="middle">Next likely category</text><rect x="72" y="194" width="216" height="30" rx="15" fill="#FFAA05"/><text x="180" y="214" font-size="13" text-anchor="middle">Customer value estimate</text><text class="b" transform="rotate(-90 30 143)" x="30" y="143" font-size="13" text-anchor="middle">Value</text><text class="b" x="320" y="292" font-size="13" text-anchor="middle">Feasibility</text><rect x="20" y="302" width="560" height="32" rx="16" fill="#FF672E"/><text class="b w" x="300" y="323" font-size="14" text-anchor="middle">SCORED ON VALUE, DATA READINESS AND RISK</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Candidate AI use cases placed on a grid of value against feasibility: the churn risk score is in the start-here corner, the win-back audience is valuable but harder, the next likely category is easy with a smaller gain, and the customer value estimate is parked for now"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="60" y="16" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="16" width="255" height="122" fill="#FBDACE" stroke="#FF672E" stroke-width="2"/><rect x="60" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><rect x="325" y="148" width="255" height="122" fill="#fff" stroke="#d8d8d8" stroke-width="2"/><text x="72" y="36" font-size="12" fill="#777">Valuable, harder</text><text class="b" x="337" y="36" font-size="13" style="fill:#AE3808">START HERE</text><text x="72" y="168" font-size="12" fill="#777">Park for now</text><text x="337" y="168" font-size="12" fill="#777">Easy, smaller gain</text><rect x="337" y="58" width="176" height="30" rx="15" fill="#FFAA05"/><text x="425" y="78" font-size="13" text-anchor="middle">Churn risk score</text><rect x="72" y="58" width="182" height="30" rx="15" fill="#FFAA05"/><text x="163" y="78" font-size="13" text-anchor="middle">Win-back audience</text><rect x="337" y="194" width="200" height="30" rx="15" fill="#FFAA05"/><text x="437" y="214" font-size="13" text-anchor="middle">Next likely category</text><rect x="72" y="194" width="216" height="30" rx="15" fill="#FFAA05"/><text x="180" y="214" font-size="13" text-anchor="middle">Customer value estimate</text><text class="b" transform="rotate(-90 30 143)" x="30" y="143" font-size="13" text-anchor="middle">Value</text><text class="b" x="320" y="292" font-size="13" text-anchor="middle">Feasibility</text><rect x="20" y="302" width="560" height="32" rx="16" fill="#FF672E"/><text class="b w" x="300" y="323" font-size="14" text-anchor="middle" style="fill:#1C1C1C">SCORED ON VALUE, DATA READINESS AND RISK</text></svg>
   </div>
 </div></section>
 
@@ -542,7 +544,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s3">AI Controls and Approvals: Limits Agreed Before Anything Is Built</h2>
     <p>AI Controls and Approvals are written before a use case is built. Each one records what the assistant may read, what it may propose and who approves it. An assistant sees only the fields its task needs, every step is logged, and questions with known answers test it before launch. The AI proposes; a named person decides.</p></div>
   <div class="gfx"><div class="pill">AI Controls</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="The AI may read only the fields its task needs, propose rankings, drafts and flags, and log every step; a person sets the limits, approves before anything is used and owns the use case" ><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="14" width="572" height="108" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="14" y="14" width="96" height="108" rx="12" fill="#FF672E"/><text class="b w" x="62" y="73" font-size="15" text-anchor="middle">AI may</text><rect x="122" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="195" y="63" font-size="12.5" text-anchor="middle">Reads only the</text><text x="195" y="80" font-size="12.5" text-anchor="middle">fields its task needs</text><rect x="276" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="349" y="63" font-size="12.5" text-anchor="middle">Proposes rankings,</text><text x="349" y="80" font-size="12.5" text-anchor="middle">drafts and flags</text><rect x="430" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="503" y="63" font-size="12.5" text-anchor="middle">Logs every</text><text x="503" y="80" font-size="12.5" text-anchor="middle">step</text><path d="M200 122 L200 164" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><text x="212" y="150" font-size="12" fill="#555">proposes</text><path d="M430 164 L430 126" stroke="#17173A" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><text x="442" y="150" font-size="12" fill="#555">decides</text><rect x="14" y="166" width="572" height="108" rx="12" fill="#fff" stroke="#17173A" stroke-width="2"/><rect x="14" y="166" width="96" height="108" rx="12" fill="#17173A"/><text class="b w" x="62" y="225" font-size="15" text-anchor="middle">A person</text><rect x="122" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="195" y="215" font-size="12.5" text-anchor="middle">Sets the limits</text><text x="195" y="232" font-size="12.5" text-anchor="middle">before the build</text><rect x="276" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="349" y="215" font-size="12.5" text-anchor="middle">Approves before</text><text x="349" y="232" font-size="12.5" text-anchor="middle">anything is used</text><rect x="430" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="503" y="215" font-size="12.5" text-anchor="middle">Owns the</text><text x="503" y="232" font-size="12.5" text-anchor="middle">use case</text><rect x="20" y="294" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="318" font-size="14" text-anchor="middle">AI PROPOSES, A NAMED PERSON DECIDES</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="The AI may read only the fields its task needs, propose rankings, drafts and flags, and log every step; a person sets the limits, approves before anything is used and owns the use case" ><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="14" width="572" height="108" rx="12" fill="#fff" stroke="#FF672E" stroke-width="2"/><rect x="14" y="14" width="96" height="108" rx="12" fill="#FF672E"/><text class="b w" x="62" y="73" font-size="15" text-anchor="middle" style="fill:#1C1C1C">AI may</text><rect x="122" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="195" y="63" font-size="12.5" text-anchor="middle">Reads only the</text><text x="195" y="80" font-size="12.5" text-anchor="middle">fields its task needs</text><rect x="276" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="349" y="63" font-size="12.5" text-anchor="middle">Proposes rankings,</text><text x="349" y="80" font-size="12.5" text-anchor="middle">drafts and flags</text><rect x="430" y="39" width="146" height="58" rx="10" fill="#FFAA05"/><text x="503" y="63" font-size="12.5" text-anchor="middle">Logs every</text><text x="503" y="80" font-size="12.5" text-anchor="middle">step</text><path d="M200 122 L200 164" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><text x="212" y="150" font-size="12" fill="#555">proposes</text><path d="M430 164 L430 126" stroke="#17173A" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><text x="442" y="150" font-size="12" fill="#555">decides</text><rect x="14" y="166" width="572" height="108" rx="12" fill="#fff" stroke="#17173A" stroke-width="2"/><rect x="14" y="166" width="96" height="108" rx="12" fill="#17173A"/><text class="b w" x="62" y="225" font-size="15" text-anchor="middle">A person</text><rect x="122" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="195" y="215" font-size="12.5" text-anchor="middle">Sets the limits</text><text x="195" y="232" font-size="12.5" text-anchor="middle">before the build</text><rect x="276" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="349" y="215" font-size="12.5" text-anchor="middle">Approves before</text><text x="349" y="232" font-size="12.5" text-anchor="middle">anything is used</text><rect x="430" y="191" width="146" height="58" rx="10" fill="#E3E3E3"/><text x="503" y="215" font-size="12.5" text-anchor="middle">Owns the</text><text x="503" y="232" font-size="12.5" text-anchor="middle">use case</text><rect x="20" y="294" width="560" height="38" rx="19" fill="#FF672E"/><text class="b w" x="300" y="318" font-size="14" text-anchor="middle" style="fill:#1C1C1C">AI PROPOSES, A NAMED PERSON DECIDES</text></svg>
   </div>
 </div></section>
 
@@ -550,7 +552,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <div class="sc"><h2 id="s4">Prove One Use Case: Built and Tested on Your Data</h2>
     <p>Prove One Use Case takes the first use case on the shortlist from idea to a working result on your own data. We build it, test it with questions that have known answers, and show what it does and where it stops, so the decision to scale rests on evidence. It starts with one use case and extends to the full shortlist as the controls prove themselves. We write test questions with known answers for each use case, using the same method as our <a href="benchmark-question-set.html">Benchmark Question Set</a>.</p></div>
   <div class="gfx"><div class="pill">Prove One Use Case</div>
-    <svg viewBox="0 0 600 340" role="img" aria-label="One shortlisted use case is built on your data, tested with questions that have known answers, then shown to an approver before scaling"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="94" y="72" font-size="15" text-anchor="middle">Use case</text><text x="94" y="94" font-size="13" text-anchor="middle">from the shortlist</text><path d="M174 76 L212 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="214" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="294" y="72" font-size="15" text-anchor="middle">Built on</text><text x="294" y="94" font-size="13" text-anchor="middle">your data</text><path d="M374 76 L412 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="36" width="170" height="80" rx="10" fill="#FF672E"/><text class="b w" x="499" y="72" font-size="15" text-anchor="middle">Tested with</text><text class="w" x="499" y="94" font-size="13" text-anchor="middle">known answers</text><path d="M499 116 L499 148" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="150" width="170" height="70" rx="10" fill="#FFAA05"/><text class="b" x="499" y="180" font-size="15" text-anchor="middle">Approver decides</text><text x="499" y="202" font-size="13" text-anchor="middle">before scaling</text><rect x="40" y="244" width="520" height="38" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="268" font-size="14" text-anchor="middle">What it does and where it stops, shown before it grows</text><rect x="20" y="298" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="321" font-size="14" text-anchor="middle">ONE USE CASE FIRST, THEN THE SHORTLIST</text></svg>
+    <svg viewBox="0 0 600 340" role="img" aria-label="One shortlisted use case is built on your data, tested with questions that have known answers, then shown to an approver before scaling"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#FF672E"/></marker></defs><rect x="14" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="94" y="72" font-size="15" text-anchor="middle">Use case</text><text x="94" y="94" font-size="13" text-anchor="middle">from the shortlist</text><path d="M174 76 L212 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="214" y="36" width="160" height="80" rx="10" fill="#fff" stroke="#FF672E" stroke-width="2"/><text class="b" x="294" y="72" font-size="15" text-anchor="middle">Built on</text><text x="294" y="94" font-size="13" text-anchor="middle">your data</text><path d="M374 76 L412 76" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="36" width="170" height="80" rx="10" fill="#FF672E"/><text class="b w" x="499" y="72" font-size="15" text-anchor="middle" style="fill:#1C1C1C">Tested with</text><text class="w" x="499" y="94" font-size="13" text-anchor="middle" style="fill:#1C1C1C">known answers</text><path d="M499 116 L499 148" stroke="#FF672E" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="414" y="150" width="170" height="70" rx="10" fill="#FFAA05"/><text class="b" x="499" y="180" font-size="15" text-anchor="middle">Approver decides</text><text x="499" y="202" font-size="13" text-anchor="middle">before scaling</text><rect x="40" y="244" width="520" height="38" rx="8" fill="#fff" stroke="#FF672E" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="268" font-size="14" text-anchor="middle">What it does and where it stops, shown before it grows</text><rect x="20" y="298" width="560" height="36" rx="18" fill="#FF672E"/><text class="b w" x="300" y="321" font-size="14" text-anchor="middle" style="fill:#1C1C1C">ONE USE CASE FIRST, THEN THE SHORTLIST</text></svg>
   </div>
 </div></section>
 
