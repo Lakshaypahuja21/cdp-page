@@ -57,3 +57,15 @@ summary::marker{color:var(--tpl-orange)}
 .chipx.ok,.tg.ok,.jp.ok,.prev .tg.ok,.fprev .tg.ok{background:var(--tpl-ink)!important;color:#fff!important}
 .lower.wwd{padding:76px var(--tpl-pad) 30px}
 .pn{background:#fff;border-bottom:1px solid #ddd}
+/* FAQ: two columns, same as landing */
+.fq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin-top:30px;align-items:stretch}
+.fq details{background:#fff;border:1px solid #dedede;border-radius:10px;padding:0;margin:0}
+.fq summary{cursor:pointer;list-style:none;font-weight:700;font-size:18px;line-height:1.4;padding:18px 54px 18px 22px;position:relative;color:#202124}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:22px;top:12px;color:#f15f2e;font-size:30px;line-height:34px;font-weight:400}
+.fq details[open]{border-color:#f15f2e}
+.fq details[open] summary::after{content:"";width:18px;height:3px;background:#f15f2e;top:27px;right:22px;font-size:0}
+.fq details p{margin:0;padding:0 22px 20px}
+.fq details p a{color:#b9401c}
+@media(max-width:850px){.fq{grid-template-columns:1fr}}
+.cta .btns{justify-content:flex-start}
