@@ -12,18 +12,19 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Gilroy-Medium",Arial,sans-serif;font-size:18px;line-height:28px}
-.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 56px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 56px}
 .logo img{height:38px;width:auto;display:block}
 h1{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:42px;line-height:50px;color:var(--navy);margin:44px 0 10px}
 .lede{margin:0 0 36px;max-width:640px}
-.pick{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pick{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
 .sq{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1/1;min-height:300px;padding:30px 30px 32px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s}
 .sq:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.24)}
 .sq:focus-visible{outline:4px solid var(--navy);outline-offset:4px}
 .sq.old{background:var(--navy);color:#fff}
 .sq.new{background:var(--orange);color:var(--navy)}
+.sq.tpl{background:#fbaa25;color:#202124}
 .sq .tag{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-.sq .big{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:54px;line-height:60px;margin:10px 0 12px}
+.sq .big{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:42px;line-height:48px;margin:10px 0 12px}
 .sq .sub{display:block;font-size:19px;line-height:28px;max-width:360px}
 .sq .ver{display:block;margin-top:12px;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:19px;line-height:26px}
 .sq .prev{display:block;margin-top:4px;font-size:15px;line-height:22px;max-width:360px}
@@ -32,12 +33,13 @@ h1{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:42px;line-height:50px;co
 .sq .go i::after{content:"";position:absolute;left:12px;top:12px;width:10px;height:10px;border-right:3px solid var(--navy);border-top:3px solid var(--navy);transform:rotate(45deg)}
 .sq.old .go i::after{border-color:var(--navy)}
 .sq.new .go i::after{border-color:var(--orange)}
+.sq.tpl .go i::after{border-color:#fbaa25}
 .note{margin:30px 0 0;font-size:15.5px;line-height:24px;color:#555}
 @media (max-width:720px){
   h1{font-size:32px;line-height:40px;margin-top:32px}
   .pick{grid-template-columns:1fr;gap:20px}
   .sq{aspect-ratio:auto;min-height:260px}
-  .sq .big{font-size:44px;line-height:50px}
+  .sq .big{font-size:40px;line-height:46px}
 }
 @media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
@@ -46,7 +48,7 @@ h1{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:42px;line-height:50px;co
 <main class="wrap" id="main">
   <a class="logo" href="https://xponent.ai/"><img src="new/assets/img/logo.png" alt="xponent.ai"></a>
   <h1>CDP Transformation: choose a version</h1>
-  <p class="lede">Two versions of the CDP Transformation pages are available for review. Pick one to open it.</p>
+  <p class="lede">Three versions of the CDP Transformation pages are available for review. Pick one to open it.</p>
   <div class="pick">
     <a class="sq old" href="old/index.html">
       <span><span class="tag">Version 1</span><span class="big">Old flow</span><span class="sub">The pages as they were before the redesign.</span></span>
@@ -55,6 +57,10 @@ h1{font-family:"Gilroy-Bold",Arial,sans-serif;font-size:42px;line-height:50px;co
     <a class="sq new" href="new/index.html">
       <span><span class="tag">Version 2</span><span class="big">New flow</span><span class="sub">The redesigned pages.</span><span class="ver">v2 - 3/12 - 9:30 pm</span><span class="prev">Previous version: updated 2 December 2026, 3 am.</span></span>
       <span class="go">Open the new flow <i aria-hidden="true"></i></span>
+    </a>
+    <a class="sq tpl" href="template/index.html">
+      <span><span class="tag">Version 3</span><span class="big">Template flow</span><span class="sub">The team template, applied to the CDP pages.</span><span class="ver">v1 - 4/12 - in progress</span><span class="prev">Landing page being moved across section by section.</span></span>
+      <span class="go">Open the template flow <i aria-hidden="true"></i></span>
     </a>
   </div>
   <p class="note">Draft pages for internal review. Not the live xponent.ai site.</p>
