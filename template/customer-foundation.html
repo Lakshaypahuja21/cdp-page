@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Customer Foundation | CDP Transformation – xponent.ai (template flow)</title>
+<style>
+
+/* Theme tokens measured from xponent.ai. Fonts are the site's own Gilroy files. */
+
+
+
+:root{--orange:#f15f2e;--orange-ink:#b9401c;--teal:#202124;--amber:#fbaa25;--peach:#fff0df;--grey:#f5f5f5;--navy:#202124;--ink:#202124;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
+h1,h2,h3,h4{font-family:Arial,Helvetica,sans-serif;margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* header (same as site) */
+.hdr{height:122px;display:flex;align-items:center;gap:36px;padding:0 40px;background:#fff}
+.hdr .logo img{display:block;width:119px;height:auto}
+.nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
+.nav a{text-decoration:none;white-space:nowrap}
+.nav a.on{color:var(--orange-ink)}
+.nav .caret{font-size:9px;margin-left:8px}
+.hdr .push{flex:1}
+.btn{display:inline-block;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1;padding:17px 22px;border-radius:10px;border:2px solid var(--orange);cursor:pointer}
+.btn.solid{background:var(--orange);color:var(--ink)}
+.btn.line{background:#fff;color:var(--orange-ink)}
+.btn.white{background:#fff;color:var(--orange-ink);border-color:#fff;padding:18px 34px}
+.btn.big{font-size:18px}
+.search{font-size:18px;margin-left:6px}
+
+
+/* Capabilities dropdown (the ten team services) */
+.nav .dd{position:relative;padding:40px 0;margin:-40px 0}
+.nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:none;border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
+.nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
+.nav .menu a{display:block;padding:10px 22px;font-size:16px;line-height:22px;white-space:normal}
+.nav .menu a:hover{background:var(--grey);color:var(--orange-ink)}
+.nav .menu a.cur{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif}
+
+/* hero */
+.hero{background:var(--teal);color:var(--ink);border-bottom:2px solid #111;padding:38px 47px 38px}
+.crumb{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
+.crumb a{text-decoration:none}
+.crumb span{margin:0 14px}
+.hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
+.hero .kicker{font-family:Arial,Helvetica,sans-serif;font-size:16px;margin:0 0 10px}
+.hero h1{font-size:56px;line-height:62px;color:var(--ink)}
+.hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
+.hero .sub{font-size:16px;line-height:22px;margin:14px 0 0}
+.hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
+
+/* page layout: sibling services menu + content */
+.layout{max-width:1100px;margin:0 auto;padding:36px 37px 20px}
+.content{min-width:0}
+
+/* previous / next */
+.pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.pn a{text-decoration:none}
+.pn a:hover{color:var(--orange-ink)}
+
+/* quick table of contents */
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.toc a{border:2px solid var(--orange);color:var(--orange-ink);border-radius:10px;padding:8px 18px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1}
+.toc a:hover{background:var(--orange);color:var(--ink)}
+
+section.blk{padding:38px 0 8px}
+section.blk h2{font-size:32px;line-height:42px;color:var(--navy)}
+section.blk>p.intro{margin:12px 0 22px;max-width:860px}
+section.blk>p.intro:empty{margin:6px 0 0}
+.cards{display:grid;gap:18px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.cards.c2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border-top:6px solid var(--orange);box-shadow:none;padding:20px 20px 24px}
+.card h3{font-size:22px;line-height:28px;color:var(--navy);margin-bottom:8px}
+.card p{margin:0;font-size:16px;line-height:25px}
+.card .tag{display:inline-block;margin-top:12px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:10px}
+.card.ai{border-top-color:var(--teal)}
+.svc .card{display:flex;flex-direction:column}
+.svc ul{margin:0;padding-left:18px;font-size:16px;line-height:24px}
+.svc li{margin:0 0 9px}
+.svc li strong{font-family:Arial,Helvetica,sans-serif;color:var(--navy)}
+.svc .tag{align-self:flex-start;margin-top:auto}
+.depth{margin-top:20px}
+.depth .h{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{background:var(--grey);border-radius:10px;padding:7px 14px;font-size:14px;line-height:20px}
+
+/* approach */
+.approach{background:var(--peach);padding:36px 30px 34px;margin-top:34px}
+.approach h2{font-size:32px;line-height:42px;color:var(--navy)}
+.approach .big{margin:12px 0 22px;max-width:900px;font-size:20px;line-height:29px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;padding:18px 18px 20px;box-shadow:none}
+.step .n{display:inline-block;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;border-radius:10px;padding:3px 14px;font-size:16px;line-height:22px}
+.step h3{font-size:22px;line-height:27px;margin:10px 0 6px}
+.step p{margin:0;font-size:16px;line-height:23px}
+.approach .note{margin:18px 0 0;font-size:16px}
+
+/* value */
+.value{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value article{border-left:6px solid var(--orange);background:var(--grey);padding:16px 18px 18px}
+.value h3{font-size:22px;line-height:27px;margin-bottom:6px}
+.value p{margin:0;font-size:16px;line-height:24px}
+
+/* FAQ */
+.faq details{border-top:1px solid #d8d8d8;padding:4px 0}
+.faq details:last-of-type{border-bottom:1px solid #d8d8d8}
+.faq summary{cursor:pointer;font-family:Arial,Helvetica,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange-ink);font-size:30px;line-height:36px}
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
+.faq details p{margin:0 0 16px;max-width:860px}
+
+
+/* service blocks: same pattern as the other product pages */
+.whathead{max-width:1366px;margin:30px auto 0;padding:10px 37px 26px}
+.whathead h2{font-size:38px;line-height:46px;color:var(--navy)}
+.whathead p{margin:10px 0 0;max-width:900px}
+.band{padding:40px 37px}
+.band.peach{background:var(--peach)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
+.sc{background:#fff;box-shadow:none;padding:24px 22px 28px}
+.sc .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 8px}
+.sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
+.sc p{margin:0}
+.sc p.inc{margin-top:14px;font-size:16px;line-height:23px;color:#444}
+.sc p.inc strong{font-family:Arial,Helvetica,sans-serif;color:var(--orange-ink)}
+.sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:10px}
+.gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
+.gfx svg{width:100%;height:auto;display:block}
+.gfx text{font-family:Arial,Helvetica,sans-serif;fill:var(--ink)}
+.gfx .b{font-family:Arial,Helvetica,sans-serif}
+.gfx .w{fill:#fff}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:10px;white-space:nowrap}
+.row.flip .sc{order:2}
+.row.flip .gfx{order:1}
+.wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
+@media (max-width:1100px){
+  .whathead{padding:10px 20px 20px}
+  .whathead h2{font-size:30px;line-height:38px}
+  .band{padding:28px 20px}
+  .row,.row.flip{grid-template-columns:1fr;gap:26px}
+  .row.flip .sc,.row.flip .gfx{order:0}
+  .pill{font-size:22px;padding:6px 24px;white-space:normal;text-align:center;width:90%}
+  .gfx{padding-top:82px;min-height:0}
+  .wrap{padding:10px 20px 0}
+}
+
+
+/* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
+.approach{background:var(--orange);color:var(--ink);padding:60px 37px 56px;margin:40px 0 0}
+.approach .in{max-width:1100px;margin:0 auto}
+.approach h2{color:var(--ink)}
+.approach .big{color:var(--ink);max-width:860px}
+/* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
+.sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:none;padding:24px 22px 28px;border:0;border-radius:0}
+.sc h2,.step h3,.asset h3,.value article h3{font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
+.sc p,.step p,.asset p,.value article p{margin:0;font-size:18px;line-height:28px}
+.sc .tag,.step .tag,.asset .used span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px}
+.step .tag{margin-top:14px}
+.approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
+.own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:26px}
+.own li{display:flex;align-items:center;gap:10px}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange-ink);font-size:16px;line-height:1}
+.value{gap:24px}
+@media (max-width:1100px){
+  .approach{padding:40px 20px}
+  .approach .steps{grid-template-columns:1fr}
+}
+
+.act{margin-top:20px}
+
+/* template sections: quick ToC, why now, what we bring, business value */
+.why,.lower{padding:52px 37px 56px}
+.why .in,.lower .in{max-width:1366px;margin:0 auto}
+.why h2,.lower h2{font-size:38px;line-height:46px;color:var(--navy)}
+.lower .intro{margin:10px 0 0;max-width:860px}
+.lower.grey{background:var(--grey)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.assets{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:26px}
+.asset{grid-column:span 2}
+.asset:nth-child(4){grid-column:2 / span 2}
+.asset:nth-child(5){grid-column:4 / span 2}
+.trio .asset{grid-column:auto}
+.asset .ico{display:flex;width:56px;height:56px;background:var(--peach);align-items:center;justify-content:center;border-radius:10px;margin-bottom:16px}
+.asset .ico svg{width:30px;height:30px;stroke:var(--orange);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asset .used{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.asset .used::before{content:"Used in";font-size:14px;line-height:1;color:#555;margin-right:2px}
+@media (max-width:1100px){
+  .why,.lower{padding:36px 20px}
+  .why h2,.lower h2{font-size:30px;line-height:38px}
+  .trio,.assets{grid-template-columns:1fr}
+  .asset,.asset:nth-child(4),.asset:nth-child(5){grid-column:auto}
+}
+
+/* what we deliver: the team draft's design (six cards in a row with chevrons, rounded cards, rounded bar and strip); site colours and font */
+.dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
+.dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+.dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
+.dlv .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0}
+.dlv h2{font-size:38px;line-height:1.2;color:var(--navy);margin:0}
+.dlv .lead{margin:0;font-size:18px;line-height:1.6;color:#555}
+.agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.agbar p{margin:0;font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
+.agbar p:first-of-type{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#fff}
+.agbar b{font-weight:400}
+.dico{width:46px;height:46px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
+.dico.soft{background:rgba(255,103,46,.1)}
+.agbar .dico{width:34px;height:34px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px}
+.dstep{position:relative;background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:none;color:var(--ink)}
+.dstep h3{font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;color:var(--navy);margin:0}
+.dstep p{margin:0;font-size:14px;line-height:1.55;color:#555}
+.dstep:not(:last-child)::after{content:"";position:absolute;right:-21px;top:44px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
+.gov{border:1.5px dashed var(--navy);border-radius:10px;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.gov p{margin:0;font-size:14px;line-height:21px;color:#555}
+.gov p:first-of-type{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--navy)}
+.gov b{font-weight:400}
+.why .sub{margin-top:56px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--ink);padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange-ink)}
+@media (max-width:1100px){
+  .dlv{padding:56px 20px}
+  .dlv h2{font-size:28px}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow .dstep:nth-child(3n)::after{display:none}
+  .why .sub{margin-top:40px}
+}
+@media (max-width:640px){
+  .flow{grid-template-columns:minmax(0,1fr);gap:26px}
+  .flow .dstep::after,.flow .dstep:nth-child(3n)::after{display:block;right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%) rotate(135deg)}
+  .flow .dstep:last-child::after{display:none}
+}
+
+/* leadership view: vision line, engagement strip, approach and assets row */
+.why .intro,.lower .intro{margin:12px 0 0;max-width:860px}
+.asset .tag{display:inline-block;align-self:flex-start;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px;margin-top:16px}
+.lower .more{margin:30px 0 0}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pbox{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:16px 22px}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
+.pbox p:first-child{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--navy);margin-bottom:4px}
+.pbox b{font-weight:400}
+a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:none}
+a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pbox .go{margin:8px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--orange-ink)}
+@media (max-width:1100px){.pair{grid-template-columns:1fr}}
+
+/* lead review: accelerators row and what you get */
+.pair.three{grid-template-columns:repeat(3,1fr)}
+.dlv .accel{margin-top:6px}
+.dlv .acch{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:28px;color:var(--navy);margin:0 0 14px}
+@media (max-width:1100px){.pair.three{grid-template-columns:1fr}}
+
+/* page completion: outcome line, proof sections, other services, orange hero */
+.dlv .outcome{margin:0;font-size:18px;line-height:26px;color:var(--ink)}
+.dlv .outcome b{font-family:Arial,Helvetica,sans-serif;color:var(--orange-ink)}
+.contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
+.contrast p{margin:0;font-size:20px;line-height:30px}
+.contrast b{font-family:Arial,Helvetica,sans-serif;color:var(--amber)}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:26px}
+.quad .asset,.pair .asset{grid-column:auto}
+.lower .pair{margin-top:26px}
+.asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
+.asset ul li{margin:0 0 6px}
+.asset .more{margin-top:14px;font-size:16px}
+.asset .more a{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;text-decoration:none}
+.asset .more a:hover{text-decoration:underline}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.line.big{background:transparent}
+@media (max-width:1100px){.quad{grid-template-columns:1fr}}
+
+/* what we do heading */
+.lower.wwd{padding:28px 37px 30px}
+@media (max-width:1100px){.lower.wwd{padding:20px 20px 24px}}
+
+/* next best action */
+.cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
+.cta h2{font-size:38px;line-height:48px;color:var(--navy)}
+.cta p{max-width:720px;margin:12px auto 26px}
+
+/* footer */
+.ftr{border-top:1px solid #e3e3e3;padding:34px 47px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;font-size:16px}
+.ftr nav{display:flex;gap:30px;flex-wrap:wrap}
+.ftr a{text-decoration:none}
+.ftr .push{flex:1}
+.ftr .soc{display:flex;gap:14px}
+.ftr .soc img{width:26px;height:26px;display:block}
+.ftr .legal{width:100%;display:flex;gap:30px;flex-wrap:wrap;font-size:14px;color:#555}
+
+@media (max-width:1100px){
+  .hdr{height:auto;padding:16px 20px;flex-wrap:wrap;gap:14px}
+  .nav{gap:18px;flex-wrap:wrap;margin:0}
+  .nav .dd{padding:0;margin:0}
+  .nav .menu{min-width:0;width:calc(100vw - 40px)}
+  .hero{padding:26px 20px 28px}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero h1{font-size:38px;line-height:44px}
+  .layout{grid-template-columns:1fr;padding:24px 20px}
+          .cards.c3,.cards.c2,.steps,.value{grid-template-columns:1fr}
+  section.blk h2,.approach h2{font-size:28px;line-height:36px}
+}
+
+/* sub-pages: previous / next strip, deliverables band, tile buttons */
+.pn{border-bottom:1px solid #e3e3e3}
+.pn .mid{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#555}
+.deliver{padding:52px 37px 56px}
+.deliver .in{max-width:1366px;margin:0 auto}
+.deliver h2{font-size:38px;line-height:46px;color:var(--navy)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.act{margin-top:20px}
+/* extra bands borrowed in idea from the team draft, rebuilt in site colours and the one card spec */
+.band.grey{background:var(--grey)}
+.band .head{max-width:1366px;margin:0 auto 26px}
+.band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
+.band .head p{margin:10px 0 0;max-width:860px}
+.pcard .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 14px}
+.pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .who b{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
+.pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:18px;line-height:25px}
+.pcard .pf span{color:#555}
+.pcard .pf b{font-family:Arial,Helvetica,sans-serif;text-align:right}
+.pcard .grp{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
+.pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px}
+.pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.dgrid.two{grid-template-columns:repeat(2,1fr)}
+.dgrid .asset,.quad .asset{grid-column:auto}
+.prev{background:var(--grey);padding:16px;margin:0 0 18px;min-height:190px;display:flex;flex-direction:column;gap:9px;justify-content:center}
+.prev .r{display:flex;align-items:center;gap:12px;font-size:16px;line-height:20px}
+.prev .r em{font-style:normal;width:96px;flex:none}
+.prev .trk{flex:1;height:14px;border-radius:10px;background:#e3e3e3;overflow:hidden}
+.prev .trk i{display:block;height:100%;background:var(--orange)}
+.prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:14px;line-height:1;padding:6px 0;border-radius:10px;background:var(--amber);color:#111}
+.prev .tg.big{background:var(--orange);color:var(--ink)}
+.prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.prev .fl .col{display:flex;flex-direction:column;gap:8px}
+.prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:10px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
+.prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
+.prev .fl .nd.no{border-style:dashed}
+.prev .fl .hub{background:var(--orange);color:var(--ink);border-radius:10px;padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+.prev .fl .ar{color:var(--orange-ink);font-size:20px}
+.prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.prev .doc .bar{display:block;height:8px;background:#e3e3e3}
+.prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
+.prev .doc .ft{display:flex;gap:8px;margin-top:4px}
+@media (max-width:1100px){
+  .band .head{padding:0}
+  .band .head h2{font-size:30px;line-height:38px}
+  .quad,.dgrid.two{grid-template-columns:1fr}
+  .deliver{padding:36px 20px}
+  .deliver h2{font-size:30px;line-height:38px}
+  .dgrid{grid-template-columns:1fr}
+  .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
+}
+
+
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:none;margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;border-radius:10px;padding:3px 14px;font-size:16px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange-ink);font-size:32px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--orange-ink)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:22px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
+.faq details p a{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;text-decoration:none}
+.faq details p a:hover{text-decoration:underline}
+/* foundation page: scoping strip, fit cards */
+.pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+.scope{background:var(--orange);color:var(--ink);padding:36px 37px}
+.scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
+.scope h2{font-size:32px;line-height:40px;color:var(--ink)}
+.scope p{margin:8px 0 0;max-width:780px;font-size:20px;line-height:29px}
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--ink);font-size:16px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:18px;line-height:26px}
+.deliver .depth{margin-top:26px}
+.deliver .depth+.dgrid{margin-top:12px}
+@media (max-width:1100px){
+  .scope{padding:28px 20px}
+  .scope h2{font-size:28px;line-height:34px}
+}
+.pn .cur{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+/* foundation page rebuild: matching examples, comparison, record with provenance, document previews */
+.mx{margin-top:22px}
+.mx .mh,.mx .mr{display:grid;grid-template-columns:1.1fr 1.1fr 1fr 1.15fr;gap:12px 20px;align-items:center}
+.mx .mh{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);padding:0 22px 10px}
+.mx .mr{background:#fff;box-shadow:none;padding:16px 22px;margin:0 0 14px;font-size:16px;line-height:23px}
+.mx .mr b{display:block;font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--navy)}
+.mx .mr small{display:block;color:#666;font-size:14px;line-height:20px}
+.mx .oc{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.chipx{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1;padding:7px 13px;border-radius:10px}
+.chipx.ok{background:var(--teal);color:var(--ink)}
+.chipx.no{background:var(--orange);color:var(--ink)}
+.chipx.rv{background:var(--amber);color:#111}
+.chipx.un{background:#d9d9d9;color:#111}
+.mnote,.mnote2{margin:18px 0 0;padding:16px 22px;font-size:18px;line-height:26px}
+.mnote{background:var(--navy);color:#fff}
+.mnote b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--amber)}
+.mnote2{background:#fff;border-left:6px solid var(--orange)}
+.asset .k{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 4px}
+.mergev{max-width:1366px;margin:0 auto;display:grid;grid-template-columns:1fr 130px 1.4fr;gap:18px;align-items:center}
+.mergev .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 10px}
+.mergev .src{background:#fff;box-shadow:none;padding:14px 16px;margin:0 0 12px}
+.mergev .src b{display:block;font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:18px;line-height:24px}
+.mergev .src small{display:block;font-size:16px;line-height:22px;color:#555}
+.mergev .arw{text-align:center;color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px}
+.mergev .arw i{display:block;font-size:38px;line-height:44px;font-style:normal}
+.mergev .rec{background:#fff;box-shadow:none;padding:20px 22px}
+.mergev .fr{display:grid;grid-template-columns:90px 1fr;gap:2px 14px;padding:10px 0;border-top:1px solid #e6e6e6}
+.mergev .fr>span{color:#666;font-size:16px;line-height:24px}
+.mergev .fr b{display:block;font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:18px;line-height:26px}
+.mergev .fr small{display:block;font-size:14px;line-height:20px;color:#666}
+.mergev .foot{margin:10px 0 0;padding-top:10px;border-top:1px solid #e6e6e6;font-size:16px;line-height:22px;color:#555}
+.fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink)}
+.fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
+.fprev .r3{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;background:#fff;padding:7px 10px;font-size:14px}
+.fprev .tg{display:inline-block;flex:none;font-size:14px;line-height:1;padding:6px 10px;border-radius:10px;background:var(--amber);color:#111}
+.fprev .tg.ok{background:var(--teal);color:var(--ink)}
+.fprev .tg.big{background:var(--orange);color:var(--ink)}
+@media (max-width:1100px){
+  .mx .mh{display:none}
+  .mx .mr{grid-template-columns:1fr}
+  .mx .mr>div::before{content:attr(data-l);display:block;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin-bottom:2px}
+  .mergev{grid-template-columns:1fr;padding:0}
+  .mergev .arw i{transform:rotate(90deg);height:44px}
+}
+@media print{.mx .mr,.mergev .src,.mergev .rec,.fprev{break-inside:avoid;page-break-inside:avoid}}
+/* print and PDF: keep every colour, open every answer, drop the controls */
+@page{size:A4;margin:10mm 8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
+  .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  h1,h2,h3{break-after:avoid;page-break-after:avoid}
+  .gfx svg{max-width:100%;height:auto}
+  .hero .art{display:none !important}
+  html{scroll-behavior:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/*peachbtn*/.band.peach .btn.solid,.cta .btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+/* contrast pass: outline buttons on coloured planes */
+.scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
+
+</style>
+<link rel="stylesheet" href="template.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+
+
+<main id="main">
+<section class="hero" aria-labelledby="h1"><div class="crumb">Home &rsaquo; Capabilities &rsaquo; <a href="index.html">Customer Data Platform (CDP) Transformation</a> &rsaquo; Customer Foundation</div>
+  <div class="hero-grid">
+    <div>
+      <p class="kicker">CDP Transformation</p>
+      <h1 id="h1">Customer <em>Foundation</em></h1>
+      <p class="lede">One trusted record per customer, built from every system that holds their details. We connect the sources, match the records and keep the record owned and measured.</p>
+      <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Build Your Customer Foundation</a><a class="btn ghost big" href="#record">See what the record looks like</a></div>
+    </div>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Matching rules, Trusted record"><rect width="640" height="440" fill="#202124"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#b9401c">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#b9401c">Matching rules</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#b9401c">Trusted record</text></g><circle cx="320" cy="230" r="82" fill="#fbaa25"/><circle cx="320" cy="230" r="68" fill="#f15f2e"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Foundation</text></svg>
+  </div>
+</section>
+
+<nav class="pn" aria-label="CDP services"><a href="index.html">&larr; CDP Transformation</a><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a class="cur" aria-current="page" href="customer-foundation.html">Customer Foundation</a><a href="ai-customer-intelligence.html">AI Customer Intelligence</a><a href="audience-activation.html">Audience Activation</a></nav>
+
+<div class="whathead"><h2>What the Customer Foundation covers</h2>
+  <p>Three parts that work together or on their own. Take all three, or only the part your data needs.</p></div>
+
+<section class="band peach" aria-labelledby="s1"><div class="row">
+  <div class="sc"><h2 id="s1">Data Ingestion and Modeling: Every Customer System Connected and Shaped</h2>
+    <p>We connect each system that holds customer data, such as point-of-sale systems, web orders, the email platform, the mobile app and consent records, then clean and standardise the details and shape them into one agreed customer model. Each source is documented with its owner, its refresh schedule and the details it uses to identify a customer, such as email address, phone number or customer number. The connections are built to carry sales, web and app activity and in-person data, so the record stays current.</p></div>
+  <div class="gfx"><div class="pill">Ingestion and Modeling</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Five source systems are connected, cleaned and standardised, and shaped into one customer model, each documented with its owner and refresh schedule"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="14" y="30" width="128" height="34" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="78" y="52" font-size="13" text-anchor="middle">Point of sale</text><path d="M142 47 L184 122" stroke="#f15f2e" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="76" width="128" height="34" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="78" y="98" font-size="13" text-anchor="middle">Web orders</text><path d="M142 93 L184 136" stroke="#f15f2e" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="122" width="128" height="34" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="78" y="144" font-size="13" text-anchor="middle">Email platform</text><path d="M142 139 L184 150" stroke="#f15f2e" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="168" width="128" height="34" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="78" y="190" font-size="13" text-anchor="middle">Mobile app</text><path d="M142 185 L184 164" stroke="#f15f2e" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="14" y="214" width="128" height="34" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="78" y="236" font-size="13" text-anchor="middle">Consent records</text><path d="M142 231 L184 178" stroke="#f15f2e" stroke-width="2" fill="none" marker-end="url(#ah)"/><rect x="188" y="24" width="228" height="246" rx="12" fill="#fff" stroke="#f15f2e" stroke-width="2"/><rect x="188" y="24" width="228" height="36" rx="12" fill="#f15f2e"/><text class="b w" x="302" y="48" font-size="13" text-anchor="middle" style="fill:#202124">FROM SOURCES TO MODEL</text><rect x="204" y="72" width="196" height="50" rx="10" fill="#fbaa25"/><text class="b" x="302" y="94" font-size="14" text-anchor="middle">1  Connect</text><text x="302" y="111" font-size="11.5" text-anchor="middle">each source, on its schedule</text><rect x="204" y="132" width="196" height="50" rx="10" fill="#fbaa25"/><text class="b" x="302" y="154" font-size="14" text-anchor="middle">2  Clean and standardise</text><text x="302" y="171" font-size="11.5" text-anchor="middle">formats and repeats inside a system</text><rect x="204" y="192" width="196" height="50" rx="10" fill="#fbaa25"/><text class="b" x="302" y="214" font-size="14" text-anchor="middle">3  Shape into one model</text><text x="302" y="231" font-size="11.5" text-anchor="middle">one agreed set of fields</text><path d="M416 147 L454 147" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="456" y="98" width="132" height="100" rx="10" fill="#f15f2e"/><text class="b w" x="522" y="140" font-size="14" text-anchor="middle" style="fill:#202124">Customer</text><text class="b w" x="522" y="158" font-size="14" text-anchor="middle" style="fill:#202124">model</text><text class="w" x="522" y="182" font-size="11.5" text-anchor="middle" style="fill:#202124">documented</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#f15f2e"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle" style="fill:#202124">EVERY SOURCE DOCUMENTED WITH ITS OWNER AND SCHEDULE</text></svg>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="s2"><div class="row flip">
+  <div class="sc"><h2 id="s2">Identity Resolution: Matching Rules Written Down and Approved</h2>
+    <p>Identity Resolution decides which records belong to the same person, giving every system one person-based identity instead of a different ID in each tool. Clear written rules say which details to trust first, such as customer number before email, and which records must never be combined, such as two people sharing a family email address. Business owners approve the rules. Uncertain matches go to a review queue, and a person decides before any records are combined.</p></div>
+  <div class="gfx"><div class="pill">Identity Resolution</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Two records are compared against rules in order; the outcome is combined, kept apart, or sent to a review queue where a person decides"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="14" y="60" width="130" height="70" rx="10" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="79" y="92" font-size="14" text-anchor="middle">Record A</text><text x="79" y="112" font-size="12" text-anchor="middle">from one system</text><rect x="14" y="160" width="130" height="70" rx="10" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="79" y="192" font-size="14" text-anchor="middle">Record B</text><text x="79" y="212" font-size="12" text-anchor="middle">from another system</text><path d="M144 95 L190 128" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M144 195 L190 162" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="190" y="24" width="208" height="236" rx="12" fill="#fff" stroke="#f15f2e" stroke-width="2"/><rect x="190" y="24" width="208" height="36" rx="12" fill="#f15f2e"/><text class="b w" x="294" y="48" font-size="13" text-anchor="middle" style="fill:#202124">RULES, IN ORDER</text><rect x="198" y="74" width="188" height="30" rx="15" fill="#fbaa25"/><text x="292" y="94" font-size="13" text-anchor="middle">1  Customer number</text><rect x="198" y="112" width="188" height="30" rx="15" fill="#fbaa25"/><text x="292" y="132" font-size="13" text-anchor="middle">2  Email address</text><rect x="198" y="150" width="188" height="30" rx="15" fill="#fbaa25"/><text x="292" y="170" font-size="13" text-anchor="middle">3  Phone and name</text><rect x="198" y="192" width="188" height="56" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2" stroke-dasharray="6 5"/><text x="292" y="215" font-size="12.5" text-anchor="middle">Never combine:</text><text x="292" y="234" font-size="12.5" text-anchor="middle">a shared family email</text><path d="M398 70 L424 70" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 142 L424 142" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M398 216 L424 216" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="426" y="44" width="162" height="52" rx="10" fill="#fff0df"/><text class="b w" x="507" y="76" font-size="14" text-anchor="middle" style="fill:#202124">Combined</text><rect x="426" y="116" width="162" height="52" rx="10" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="507" y="148" font-size="14" text-anchor="middle">Kept apart</text><rect x="426" y="190" width="162" height="56" rx="10" fill="#fbaa25"/><text class="b" x="507" y="215" font-size="14" text-anchor="middle">Review queue</text><text x="507" y="234" font-size="12" text-anchor="middle">a person decides</text><rect x="20" y="294" width="560" height="36" rx="18" fill="#f15f2e"/><text class="b w" x="300" y="317" font-size="13.5" text-anchor="middle" style="fill:#202124">NOTHING IS COMBINED UNTIL THE EVIDENCE IS ENOUGH</text></svg>
+  </div>
+</div></section>
+
+<section class="band peach" aria-labelledby="s3"><div class="row">
+  <div class="sc"><h2 id="s3">Customer Record Ownership and Quality: One Record, Owned and Measured</h2>
+    <p>Ownership and Quality keeps the customer record centralised and governed. Source ownership: each source system has an owner responsible for its data, and it is agreed which source wins when details conflict. Field ownership: each field on the record has one owner who approves changes, and every change is logged. The share of customers matched across systems, the number of duplicate records and the number left unmatched are tracked every week, so a drop is visible when it happens. Every combined record can be traced back to the rule that combined it.</p></div>
+  <div class="gfx"><div class="pill">Ownership and Quality</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="A customer record whose fields each have an owner, with match, duplicate and unmatched rates tracked weekly"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="20" y="20" width="270" height="290" rx="12" fill="#fff" stroke="#f15f2e" stroke-width="2"/><rect x="20" y="20" width="270" height="38" rx="12" fill="#f15f2e"/><text class="b w" x="155.0" y="44.25" font-size="15" text-anchor="middle" style="fill:#202124">CUSTOMER RECORD</text><text x="38" y="100" font-size="15" text-anchor="start">Name</text><rect x="180" y="80" width="92" height="30" rx="15" fill="#fbaa25"/><text x="226.0" y="99.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="146" font-size="15" text-anchor="start">Email</text><rect x="180" y="126" width="92" height="30" rx="15" fill="#fbaa25"/><text x="226.0" y="145.55" font-size="13" text-anchor="middle">CRM</text><text x="38" y="192" font-size="15" text-anchor="start">Consent</text><rect x="180" y="172" width="92" height="30" rx="15" fill="#fbaa25"/><text x="226.0" y="191.55" font-size="13" text-anchor="middle">Privacy</text><text x="38" y="238" font-size="15" text-anchor="start">Value</text><rect x="180" y="218" width="92" height="30" rx="15" fill="#fbaa25"/><text x="226.0" y="237.55" font-size="13" text-anchor="middle">Finance</text><text x="38" y="284" font-size="15" text-anchor="start">Last order</text><rect x="180" y="264" width="92" height="30" rx="15" fill="#fbaa25"/><text x="226.0" y="283.55" font-size="13" text-anchor="middle">Sales</text><text class="b" x="435" y="38" font-size="14" text-anchor="middle">MONITORED WEEKLY</text><text x="335" y="70" font-size="14" text-anchor="start">Match rate</text><rect x="335" y="96.0" width="42" height="36.0" fill="#fbaa25"/><rect x="393" y="88.80000000000001" width="42" height="43.199999999999996" fill="#fbaa25"/><rect x="451" y="84.0" width="42" height="48.0" fill="#fbaa25"/><rect x="509" y="80.4" width="42" height="51.6" fill="#fbaa25"/><text x="335" y="160" font-size="14" text-anchor="start">Duplicates</text><rect x="335" y="192.0" width="42" height="30.0" fill="#fbaa25"/><rect x="393" y="199.2" width="42" height="22.8" fill="#fbaa25"/><rect x="451" y="205.2" width="42" height="16.8" fill="#fbaa25"/><rect x="509" y="210.0" width="42" height="12.0" fill="#fbaa25"/><text x="335" y="250" font-size="14" text-anchor="start">Unmatched</text><rect x="335" y="284.4" width="42" height="27.599999999999998" fill="#fbaa25"/><rect x="393" y="288.0" width="42" height="24.0" fill="#fbaa25"/><rect x="451" y="294.0" width="42" height="18.0" fill="#fbaa25"/><rect x="509" y="297.6" width="42" height="14.399999999999999" fill="#fbaa25"/></svg>
+  </div>
+</div></section>
+
+<section class="lower" id="matching" aria-labelledby="mxh"><div class="in">
+  <h2 id="mxh">Matching rules in action</h2>
+  <p class="intro">Rules run in order: customer number first, then email, then phone and name. Five fictional examples show what each rule decides, including what happens when the evidence is not strong enough.</p>
+  <div class="mx">
+    <div class="mh"><span>Record A</span><span>Record B</span><span>What they share</span><span>Outcome</span></div>
+    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>Customer no. 1042, web account</small></div><div data-l="Record B"><b>J. Smith</b><small>Customer no. 1042, point of sale</small></div><div data-l="What they share">The same customer number</div><div data-l="Outcome" class="oc"><span class="chipx ok">Combined</span><small>Rule 1: customer number is trusted first</small></div></div>
+    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>jane.s@example.com, email list</small></div><div data-l="Record B"><b>J. Smith</b><small>jane.s@example.com, mobile app</small></div><div data-l="What they share">The same email and a similar name</div><div data-l="Outcome" class="oc"><span class="chipx ok">Combined</span><small>Rule 2: email address</small></div></div>
+    <div class="mr"><div data-l="Record A"><b>Mark Lee</b><small>lee.family@example.com</small></div><div data-l="Record B"><b>Anna Lee</b><small>lee.family@example.com</small></div><div data-l="What they share">The same email, different first names</div><div data-l="Outcome" class="oc"><span class="chipx no">Kept apart</span><small>Never combine: a shared family email</small></div></div>
+    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>+61 4xx xxx 111</small></div><div data-l="Record B"><b>Jane Smyth</b><small>+61 4xx xxx 111</small></div><div data-l="What they share">The same phone and a close but different surname</div><div data-l="Outcome" class="oc"><span class="chipx rv">Review queue</span><small>A person decides</small></div></div>
+    <div class="mr"><div data-l="Record A"><b>Sam Jones</b><small>Web visitor, no other details</small></div><div data-l="Record B"><b>No match found</b><small></small></div><div data-l="What they share">Nothing to match on</div><div data-l="Outcome" class="oc"><span class="chipx un">Stays unmatched</span><small>Counted in the weekly report</small></div></div>
+  </div>
+  <p class="mnote"><b>Not every record can be matched.</b> When the evidence is not strong enough, nothing is combined. The pair goes to a review queue where a person decides with the evidence in front of them, the decision is logged, and records that cannot be matched stay apart and are counted every week.</p>
+</div></section>
+
+<section class="scope" aria-labelledby="scoph"><div class="in">
+  <div><h2 id="scoph">Not sure which part you need?</h2>
+    <p>Tell us where your customer data is today. We will sort it into what to fix now, what can wait and what you can skip.</p></div>
+  <a class="btn white big" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a>
+</div></section>
+
+<section class="lower fit" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">Is this the right moment?</h2>
+  <p class="intro">A foundation pays off when the same customer is hard to see. It can wait when the problem is somewhere else.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>Customer records sit in several systems that disagree</li>
+        <li>The same person appears more than once</li>
+        <li>Teams report different customer counts</li>
+        <li>AI or audience work is waiting on data you can trust</li>
+      </ul></article>
+    <article class="asset no"><h3>This can wait when</h3>
+      <ul>
+        <li>One broken connection explains the gap</li>
+        <li>The details are wrong at the point of entry, and that needs fixing first</li>
+        <li>No one will own the rules once they are live</li>
+      </ul>
+      <p class="more">Not sure which applies? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>. Record already trusted? Go straight to <a href="ai-customer-intelligence.html">AI Customer Intelligence</a> or <a href="audience-activation.html">Audience Activation</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="lower grey" id="vs" aria-labelledby="vsh"><div class="in">
+  <h2 id="vsh">Customer Foundation or the assessment?</h2>
+  <p class="intro">They answer different questions, and you can begin with either.</p>
+  <div class="pair">
+    <article class="asset"><h3>Agentic CDP Assessment</h3><p class="k">Tells you what to fix</p><ul><li>Reviews the CDP and workspace you already have</li><li>Scores quality and maturity, with evidence behind every finding</li><li>Hands you a ranked plan: scorecard, flow map, fix list and findings report</li></ul><p class="more"><a href="cdp-health-checkup.html">See the assessment &rarr;</a></p></article>
+    <article class="asset"><h3>Customer Foundation</h3><p class="k">Does the building</p><ul><li>Connects every source and shapes one customer model</li><li>Builds and tests the matching, with a review queue for uncertain matches</li><li>Delivers the working record, its owners and a weekly quality report</li></ul></article>
+  </div>
+  <p class="mnote2">An assessment&rsquo;s findings are a ready starting point for the foundation, but neither depends on the other.</p>
+</div></section>
+
+<section class="band grey" id="record" aria-labelledby="pfh"><div class="head">
+  <h2 id="pfh">What the working record looks like</h2>
+  <p>An illustrative example with fictional details. Every value shows where it came from and which rule chose it.</p>
+</div>
+<div class="mergev">
+  <div class="srcs"><p class="eyebrow">Three records</p><div class="src"><b>Web account</b><small>jane.s@example.com</small></div><div class="src"><b>Mobile app</b><small>+61 4xx xxx 111</small></div><div class="src"><b>Point of sale</b><small>Jane Smith, customer no. 1042</small></div></div>
+  <div class="arw"><i>&rarr;</i>matched by customer number, then email</div>
+  <div class="rec"><p class="eyebrow">One customer record</p><div class="fr"><span>Name</span><div><b>Jane Smith</b><small>From point of sale &middot; customer number rule &middot; owner: Sales operations</small></div></div><div class="fr"><span>Email</span><div><b>jane.s@example.com</b><small>From web account &middot; wins for email &middot; owner: Marketing</small></div></div><div class="fr"><span>Phone</span><div><b>+61 4xx xxx 111</b><small>From mobile app &middot; only source &middot; owner: Marketing</small></div></div><div class="fr"><span>Consent</span><div><b>Email yes, SMS no</b><small>From consent records &middot; wins for consent &middot; owner: Privacy</small></div></div><p class="foot">Last updated this week. Every change is logged against the rule that made it.</p></div>
+</div></section>
+
+<section class="approach" aria-labelledby="runh"><div class="in">
+  <h2 id="runh">How it runs</h2>
+  <p class="big">Every foundation engagement follows four steps. The first two end in a written customer model and rules, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find where one person sits under several records</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the systems that hold customer details, what each can hand over, and where one person sits under several records.</p>
+      <p><b>What you hold</b> A map of your sources, with the duplicates and gaps marked.</p>
+      <p><b>What we need</b> Access to the source systems and one person who knows each.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Design</b><small>Agree the customer model before anything is built</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree the customer model, which source wins when details conflict, and who owns each field.</p>
+      <p><b>What you hold</b> A written customer model and matching rules to read before any build starts.</p>
+      <p><b>What we need</b> Decisions from the people who own each field.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Connect the sources and prove the matching</small></span></summary>
+      <div class="body"><p><b>What we do</b> We connect the sources, build the matching and test it on a sample of real records before it runs on everything.</p>
+      <p><b>What you hold</b> A tested matching process that resolves your sample correctly.</p>
+      <p><b>What we need</b> A few people to check the sample merges.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Your team runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the working record, the written rules and the weekly quality report, and show your team how to run them.</p>
+      <p><b>What you hold</b> A record your team can run and explain.</p>
+      <p><b>What we need</b> The named owners, ready to take it on.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent for your customer foundation</h2>
+  <div class="quad">
+    <article class="asset"><h3>Works with what you run</h3><p>We build on the CDP or data platform you already have, so the record is not tied to one tool.</p></article>
+    <article class="asset"><h3>One team, design to build</h3><p>The people who design the customer model also build the connections and the matching, so nothing is lost between a plan and a working record.</p></article>
+    <article class="asset"><h3>Written down and handed over</h3><p>Rules, measures and controls are documented and handed over, so the client&rsquo;s team can run them.</p></article>
+    <article class="asset"><h3>Finished when the record holds</h3><p>The work is complete when the record follows the agreed rules and the weekly figures show it holding, not when a document is delivered.</p></article>
+  </div>
+</div></section>
+
+<section class="deliver" aria-labelledby="dh"><div class="in">
+  <h2 id="dh">What you get</h2>
+  <div class="depth"><p class="h">Built and running</p></div>
+  <div class="dgrid">
+    <article class="asset"><div class="fprev"><div class="hd"><span>Connected sources</span><span>Illustrative</span></div><div class="r"><span>Point of sale</span><span class="tg ok">Connected</span></div><div class="r"><span>Web orders</span><span class="tg ok">Connected</span></div><div class="r"><span>Email platform</span><span class="tg ok">Connected</span></div><div class="r"><span>Mobile app</span><span class="tg ok">Connected</span></div></div><h3>Connected sources</h3><p>Each customer system feeding the record on its own schedule.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Review queue</span><span>Illustrative</span></div><div class="r"><span>Pair 1: same phone, close surname</span><span class="tg">Waiting</span></div><div class="r"><span>Pair 2: same email, similar name</span><span class="tg ok">Combined</span></div><div class="r"><span>Pair 3: shared family email</span><span class="tg big">Kept apart</span></div><div class="r"><span>Every decision</span><span>Logged</span></div></div><h3>Working matching</h3><p>Rules running on your data, with a review queue for uncertain matches.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Weekly quality report</span><span>Illustrative</span></div><div class="r"><span>Customers matched across systems</span><span class="tg ok">Steady</span></div><div class="r"><span>Duplicate records</span><span class="tg">Falling</span></div><div class="r"><span>Customers left unmatched</span><span class="tg">Steady</span></div></div><h3>Live customer record</h3><p>One record per customer, with field owners, a change log and a weekly quality report.</p></article>
+  </div>
+  <div class="depth"><p class="h">Written down</p></div>
+  <div class="dgrid">
+    <article class="asset"><div class="fprev"><div class="hd"><span>Customer systems</span><span>Illustrative</span></div><div class="r3"><b>System</b><b>Owner</b><b>Updates</b></div><div class="r3"><span>Point of sale</span><span>Operations</span><span>Daily</span></div><div class="r3"><span>Web orders</span><span>E-commerce</span><span>On change</span></div><div class="r3"><span>Email platform</span><span>Marketing</span><span>Daily</span></div></div><h3>List of customer systems</h3><p>Every system that holds customer details, with its owner, how often it updates and the details it uses to identify a customer.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Matching rules</span><span>Illustrative</span></div><div class="r"><span>Rule 1: customer number</span><span class="tg ok">Trusted first</span></div><div class="r"><span>Rule 2: email, similar name</span><span class="tg">Then this</span></div><div class="r"><span>Shared family email</span><span class="tg big">Never combine</span></div><div class="r"><span>Approved by</span><span>Customer data owner</span></div></div><h3>Matching rules</h3><p>Written rules for matching records, approved by business owners.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Record specification</span><span>Illustrative</span></div><div class="r3"><b>Field</b><b>Owner</b><b>Source wins</b></div><div class="r3"><span>Email</span><span>Marketing</span><span>Web account</span></div><div class="r3"><span>Consent</span><span>Privacy</span><span>Consent records</span></div><div class="r"><span>Change log</span><span class="tg ok">On</span></div></div><h3>Customer record specification</h3><p>Fields, ownership, source priority and the change log.</p></article>
+  </div>
+</div></section>
+
+<section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Questions we are often asked</h2>
+  <div class="faq" style="margin-top:22px">
+    <details><summary>We already have a CDP. Can you work with it?</summary><p>Yes. We start by checking how it matches records today, then improve the connections and the rules rather than replacing what already works.</p></details>
+    <details><summary>Do we need clean data before we start?</summary><p>No. The record inherits the quality of its sources, so the audit shows which are reliable, which need fixing first and which can wait.</p></details>
+    <details><summary>Can we take only part of the foundation?</summary><p>Yes. Connection and modeling, identity resolution, and ownership and quality are offered together or separately. The audit shows which parts your data needs.</p></details>
+    <details><summary>Does the record have to live in a CDP?</summary><p>No. It can live in a CDP, in your data platform, or in both, as long as one place is the trusted home of the customer record.</p></details>
+    <details><summary>How is this different from AI Customer Intelligence?</summary><p>The foundation builds the customer record. AI Customer Intelligence uses it: it defines the measures, chooses the AI use cases worth building and sets the controls. If your records are already trusted, you can start with <a href="ai-customer-intelligence.html">AI Customer Intelligence</a>.</p></details>
+  </div>
+</div></section>
+
+<section class="cta" aria-labelledby="ctah">
+  <h2 id="ctah">Ready for one trusted record per customer?</h2>
+  <p>Tell us which systems hold your customer data. We will come back with a plan for the foundation.</p>
+  <div class="btns"><a class="btn solid big" href="https://xponent.ai/contact-us/">Build Your Customer Foundation</a><a class="btn line big" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div>
+</section>
+</main>
+
+
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
+<script>
+(function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
+function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
+window.addEventListener('beforeprint',openAll);window.addEventListener('afterprint',restore);
+if(window.matchMedia){var mq=window.matchMedia('print');var h=function(e){if(e.matches)openAll();else restore()};if(mq.addEventListener)mq.addEventListener('change',h);else if(mq.addListener)mq.addListener(h)}})();
+</script>
+</body>
+</html>

@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audience Activation | CDP Transformation – xponent.ai (template flow)</title>
+<style>
+
+/* Theme tokens measured from xponent.ai. Fonts are the site's own Gilroy files. */
+
+
+
+:root{--orange:#f15f2e;--orange-ink:#b9401c;--teal:#202124;--amber:#fbaa25;--peach:#fff0df;--grey:#f5f5f5;--navy:#202124;--ink:#202124;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:28px}
+h1,h2,h3,h4{font-family:Arial,Helvetica,sans-serif;margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+
+/* header (same as site) */
+.hdr{height:122px;display:flex;align-items:center;gap:36px;padding:0 40px;background:#fff}
+.hdr .logo img{display:block;width:119px;height:auto}
+.nav{display:flex;gap:40px;margin-left:12px;align-items:center;font-size:16px}
+.nav a{text-decoration:none;white-space:nowrap}
+.nav a.on{color:var(--orange-ink)}
+.nav .caret{font-size:9px;margin-left:8px}
+.hdr .push{flex:1}
+.btn{display:inline-block;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1;padding:17px 22px;border-radius:10px;border:2px solid var(--orange);cursor:pointer}
+.btn.solid{background:var(--orange);color:var(--ink)}
+.btn.line{background:#fff;color:var(--orange-ink)}
+.btn.white{background:#fff;color:var(--orange-ink);border-color:#fff;padding:18px 34px}
+.btn.big{font-size:18px}
+.search{font-size:18px;margin-left:6px}
+
+
+/* Capabilities dropdown (the ten team services) */
+.nav .dd{position:relative;padding:40px 0;margin:-40px 0}
+.nav .menu{display:none;position:absolute;top:100%;left:-18px;min-width:380px;background:#fff;box-shadow:none;border-top:3px solid var(--orange);padding:8px 0;margin:0;list-style:none;z-index:30}
+.nav .dd:hover .menu,.nav .dd:focus-within .menu{display:block}
+.nav .menu a{display:block;padding:10px 22px;font-size:16px;line-height:22px;white-space:normal}
+.nav .menu a:hover{background:var(--grey);color:var(--orange-ink)}
+.nav .menu a.cur{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif}
+
+/* hero */
+.hero{background:var(--teal);color:var(--ink);border-bottom:2px solid #111;padding:38px 47px 38px}
+.crumb{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;padding:10px 15px 0}
+.crumb a{text-decoration:none}
+.crumb span{margin:0 14px}
+.hero-grid{display:grid;grid-template-columns:1fr 520px;gap:48px;align-items:center;margin-top:0}
+.hero .kicker{font-family:Arial,Helvetica,sans-serif;font-size:16px;margin:0 0 10px}
+.hero h1{font-size:56px;line-height:62px;color:var(--ink)}
+.hero p.lede{font-size:20px;line-height:30px;margin:20px 0 28px;max-width:640px}
+.hero .sub{font-size:16px;line-height:22px;margin:14px 0 0}
+.hero .art{width:100%;height:auto;aspect-ratio:640/440;display:block}
+
+/* page layout: sibling services menu + content */
+.layout{max-width:1100px;margin:0 auto;padding:36px 37px 20px}
+.content{min-width:0}
+
+/* previous / next */
+.pn{display:flex;justify-content:space-between;padding:22px 47px;font-family:Arial,Helvetica,sans-serif;font-size:18px}
+.pn a{text-decoration:none}
+.pn a:hover{color:var(--orange-ink)}
+
+/* quick table of contents */
+.toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.toc a{border:2px solid var(--orange);color:var(--orange-ink);border-radius:10px;padding:8px 18px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1}
+.toc a:hover{background:var(--orange);color:var(--ink)}
+
+section.blk{padding:38px 0 8px}
+section.blk h2{font-size:32px;line-height:42px;color:var(--navy)}
+section.blk>p.intro{margin:12px 0 22px;max-width:860px}
+section.blk>p.intro:empty{margin:6px 0 0}
+.cards{display:grid;gap:18px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.cards.c2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border-top:6px solid var(--orange);box-shadow:none;padding:20px 20px 24px}
+.card h3{font-size:22px;line-height:28px;color:var(--navy);margin-bottom:8px}
+.card p{margin:0;font-size:16px;line-height:25px}
+.card .tag{display:inline-block;margin-top:12px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:10px}
+.card.ai{border-top-color:var(--teal)}
+.svc .card{display:flex;flex-direction:column}
+.svc ul{margin:0;padding-left:18px;font-size:16px;line-height:24px}
+.svc li{margin:0 0 9px}
+.svc li strong{font-family:Arial,Helvetica,sans-serif;color:var(--navy)}
+.svc .tag{align-self:flex-start;margin-top:auto}
+.depth{margin-top:20px}
+.depth .h{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips span{background:var(--grey);border-radius:10px;padding:7px 14px;font-size:14px;line-height:20px}
+
+/* approach */
+.approach{background:var(--peach);padding:36px 30px 34px;margin-top:34px}
+.approach h2{font-size:32px;line-height:42px;color:var(--navy)}
+.approach .big{margin:12px 0 22px;max-width:900px;font-size:20px;line-height:29px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:#fff;padding:18px 18px 20px;box-shadow:none}
+.step .n{display:inline-block;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;border-radius:10px;padding:3px 14px;font-size:16px;line-height:22px}
+.step h3{font-size:22px;line-height:27px;margin:10px 0 6px}
+.step p{margin:0;font-size:16px;line-height:23px}
+.approach .note{margin:18px 0 0;font-size:16px}
+
+/* value */
+.value{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value article{border-left:6px solid var(--orange);background:var(--grey);padding:16px 18px 18px}
+.value h3{font-size:22px;line-height:27px;margin-bottom:6px}
+.value p{margin:0;font-size:16px;line-height:24px}
+
+/* FAQ */
+.faq details{border-top:1px solid #d8d8d8;padding:4px 0}
+.faq details:last-of-type{border-bottom:1px solid #d8d8d8}
+.faq summary{cursor:pointer;font-family:Arial,Helvetica,sans-serif;font-size:20px;line-height:28px;padding:14px 40px 14px 0;list-style:none;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:8px;color:var(--orange-ink);font-size:30px;line-height:36px}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 16px;max-width:860px}
+
+
+/* service blocks: same pattern as the other product pages */
+.whathead{max-width:1366px;margin:30px auto 0;padding:10px 37px 26px}
+.whathead h2{font-size:38px;line-height:46px;color:var(--navy)}
+.whathead p{margin:10px 0 0;max-width:900px}
+.band{padding:40px 37px}
+.band.peach{background:var(--peach)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:1366px;margin:0 auto}
+.sc{background:#fff;box-shadow:none;padding:24px 22px 28px}
+.sc .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 8px}
+.sc h2{font-size:28px;line-height:35px;margin-bottom:14px;color:var(--ink)}
+.sc p{margin:0}
+.sc p.inc{margin-top:14px;font-size:16px;line-height:23px;color:#444}
+.sc p.inc strong{font-family:Arial,Helvetica,sans-serif;color:var(--orange-ink)}
+.sc .tag{display:inline-block;margin-top:14px;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:6px 12px;border-radius:10px}
+.gfx{position:relative;background:var(--grey);padding:70px 18px 18px;min-height:420px;display:flex;align-items:center}
+.gfx svg{width:100%;height:auto;display:block}
+.gfx text{font-family:Arial,Helvetica,sans-serif;fill:var(--ink)}
+.gfx .b{font-family:Arial,Helvetica,sans-serif}
+.gfx .w{fill:#fff}
+.pill{position:absolute;top:0;left:50%;transform:translateX(-50%);background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:38px;padding:6px 48px;border-radius:10px;white-space:nowrap}
+.row.flip .sc{order:2}
+.row.flip .gfx{order:1}
+.wrap{max-width:1100px;margin:0 auto;padding:10px 37px 0}
+@media (max-width:1100px){
+  .whathead{padding:10px 20px 20px}
+  .whathead h2{font-size:30px;line-height:38px}
+  .band{padding:28px 20px}
+  .row,.row.flip{grid-template-columns:1fr;gap:26px}
+  .row.flip .sc,.row.flip .gfx{order:0}
+  .pill{font-size:22px;padding:6px 24px;white-space:normal;text-align:center;width:90%}
+  .gfx{padding-top:82px;min-height:0}
+  .wrap{padding:10px 20px 0}
+}
+
+
+/* approach band (orange band with white cards, as the Generative AI tile) and toolkit cards */
+.approach{background:var(--orange);color:var(--ink);padding:60px 37px 56px;margin:40px 0 0}
+.approach .in{max-width:1100px;margin:0 auto}
+.approach h2{color:var(--ink)}
+.approach .big{color:var(--ink);max-width:860px}
+/* ONE card spec for the whole page (the site's own tile card): white, soft shadow, 24/22/28 padding, 28/35 heading, 18/28 text, 14px amber badges */
+.sc,.step,.asset,.value article{background:#fff;color:var(--ink);box-shadow:none;padding:24px 22px 28px;border:0;border-radius:0}
+.sc h2,.step h3,.asset h3,.value article h3{font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:35px;color:var(--ink);margin:0 0 14px}
+.sc p,.step p,.asset p,.value article p{margin:0;font-size:18px;line-height:28px}
+.sc .tag,.step .tag,.asset .used span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px}
+.step .tag{margin-top:14px}
+.approach .steps{grid-template-columns:repeat(2,1fr);gap:24px}
+.own{list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:2px solid rgba(255,255,255,.55);display:flex;gap:14px 40px;flex-wrap:wrap;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:26px}
+.own li{display:flex;align-items:center;gap:10px}
+.own li::before{content:"\2713";display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--orange-ink);font-size:16px;line-height:1}
+.value{gap:24px}
+@media (max-width:1100px){
+  .approach{padding:40px 20px}
+  .approach .steps{grid-template-columns:1fr}
+}
+
+.act{margin-top:20px}
+
+/* template sections: quick ToC, why now, what we bring, business value */
+.why,.lower{padding:52px 37px 56px}
+.why .in,.lower .in{max-width:1366px;margin:0 auto}
+.why h2,.lower h2{font-size:38px;line-height:46px;color:var(--navy)}
+.lower .intro{margin:10px 0 0;max-width:860px}
+.lower.grey{background:var(--grey)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.assets{display:grid;grid-template-columns:repeat(6,1fr);gap:24px;margin-top:26px}
+.asset{grid-column:span 2}
+.asset:nth-child(4){grid-column:2 / span 2}
+.asset:nth-child(5){grid-column:4 / span 2}
+.trio .asset{grid-column:auto}
+.asset .ico{display:flex;width:56px;height:56px;background:var(--peach);align-items:center;justify-content:center;border-radius:10px;margin-bottom:16px}
+.asset .ico svg{width:30px;height:30px;stroke:var(--orange);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asset .used{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.asset .used::before{content:"Used in";font-size:14px;line-height:1;color:#555;margin-right:2px}
+@media (max-width:1100px){
+  .why,.lower{padding:36px 20px}
+  .why h2,.lower h2{font-size:30px;line-height:38px}
+  .trio,.assets{grid-template-columns:1fr}
+  .asset,.asset:nth-child(4),.asset:nth-child(5){grid-column:auto}
+}
+
+/* what we deliver: the team draft's design (six cards in a row with chevrons, rounded cards, rounded bar and strip); site colours and font */
+.dlv{background:var(--grey);padding:88px 37px;border-top:1px solid #e3e3e3}
+.dlv .in{max-width:1366px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+.dlv .head{display:flex;flex-direction:column;gap:12px;max-width:780px}
+.dlv .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0}
+.dlv h2{font-size:38px;line-height:1.2;color:var(--navy);margin:0}
+.dlv .lead{margin:0;font-size:18px;line-height:1.6;color:#555}
+.agbar{background:var(--navy);color:#fff;padding:14px 20px;border-radius:10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.agbar p{margin:0;font-size:14px;line-height:21px;color:rgba(255,255,255,.82)}
+.agbar p:first-of-type{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#fff}
+.agbar b{font-weight:400}
+.dico{width:46px;height:46px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;flex:none}
+.dico.soft{background:rgba(255,103,46,.1)}
+.agbar .dico{width:34px;height:34px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:30px}
+.dstep{position:relative;background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:none;color:var(--ink)}
+.dstep h3{font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:24px;color:var(--navy);margin:0}
+.dstep p{margin:0;font-size:14px;line-height:1.55;color:#555}
+.dstep:not(:last-child)::after{content:"";position:absolute;right:-21px;top:44px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
+.gov{border:1.5px dashed var(--navy);border-radius:10px;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.gov p{margin:0;font-size:14px;line-height:21px;color:#555}
+.gov p:first-of-type{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--navy)}
+.gov b{font-weight:400}
+.why .sub{margin-top:56px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn.ghost{background:transparent;color:#fff;border-color:var(--ink);padding:18px 34px}
+.btn.ghost:hover{background:#fff;color:var(--orange-ink)}
+@media (max-width:1100px){
+  .dlv{padding:56px 20px}
+  .dlv h2{font-size:28px}
+  .flow{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .flow .dstep:nth-child(3n)::after{display:none}
+  .why .sub{margin-top:40px}
+}
+@media (max-width:640px){
+  .flow{grid-template-columns:minmax(0,1fr);gap:26px}
+  .flow .dstep::after,.flow .dstep:nth-child(3n)::after{display:block;right:auto;left:50%;top:auto;bottom:-19px;transform:translateX(-50%) rotate(135deg)}
+  .flow .dstep:last-child::after{display:none}
+}
+
+/* leadership view: vision line, engagement strip, approach and assets row */
+.why .intro,.lower .intro{margin:12px 0 0;max-width:860px}
+.asset .tag{display:inline-block;align-self:flex-start;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px;margin-top:16px}
+.lower .more{margin:30px 0 0}
+.pair{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.pbox{background:#fff;border:1px solid #e3e3e3;border-radius:10px;padding:16px 22px}
+.pbox p{margin:0;font-size:14px;line-height:21px;color:#555}
+.pbox p:first-child{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--navy);margin-bottom:4px}
+.pbox b{font-weight:400}
+a.pbox.link{display:block;color:inherit;text-decoration:none;transition:box-shadow .15s,border-color .15s}
+a.pbox.link:hover,a.pbox.link:focus-visible{border-color:var(--orange);box-shadow:none}
+a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pbox .go{margin:8px 0 0;font-family:Arial,Helvetica,sans-serif;font-size:16px;color:var(--orange-ink)}
+@media (max-width:1100px){.pair{grid-template-columns:1fr}}
+
+/* lead review: accelerators row and what you get */
+.pair.three{grid-template-columns:repeat(3,1fr)}
+.dlv .accel{margin-top:6px}
+.dlv .acch{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:28px;color:var(--navy);margin:0 0 14px}
+@media (max-width:1100px){.pair.three{grid-template-columns:1fr}}
+
+/* page completion: outcome line, proof sections, other services, orange hero */
+.dlv .outcome{margin:0;font-size:18px;line-height:26px;color:var(--ink)}
+.dlv .outcome b{font-family:Arial,Helvetica,sans-serif;color:var(--orange-ink)}
+.contrast{background:var(--navy);color:#fff;padding:20px 28px;margin-top:26px}
+.contrast p{margin:0;font-size:20px;line-height:30px}
+.contrast b{font-family:Arial,Helvetica,sans-serif;color:var(--amber)}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:26px}
+.quad .asset,.pair .asset{grid-column:auto}
+.lower .pair{margin-top:26px}
+.asset ul{margin:14px 0 0;padding-left:22px;font-size:18px;line-height:28px}
+.asset ul li{margin:0 0 6px}
+.asset .more{margin-top:14px;font-size:16px}
+.asset .more a{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;text-decoration:none}
+.asset .more a:hover{text-decoration:underline}
+.cta .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn.line.big{background:transparent}
+@media (max-width:1100px){.quad{grid-template-columns:1fr}}
+
+/* what we do heading */
+.lower.wwd{padding:28px 37px 30px}
+@media (max-width:1100px){.lower.wwd{padding:20px 20px 24px}}
+
+/* next best action */
+.cta{background:var(--peach);color:var(--ink);text-align:center;padding:56px 37px;margin-top:0}
+.cta h2{font-size:38px;line-height:48px;color:var(--navy)}
+.cta p{max-width:720px;margin:12px auto 26px}
+
+/* footer */
+.ftr{border-top:1px solid #e3e3e3;padding:34px 47px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;font-size:16px}
+.ftr nav{display:flex;gap:30px;flex-wrap:wrap}
+.ftr a{text-decoration:none}
+.ftr .push{flex:1}
+.ftr .soc{display:flex;gap:14px}
+.ftr .soc img{width:26px;height:26px;display:block}
+.ftr .legal{width:100%;display:flex;gap:30px;flex-wrap:wrap;font-size:14px;color:#555}
+
+@media (max-width:1100px){
+  .hdr{height:auto;padding:16px 20px;flex-wrap:wrap;gap:14px}
+  .nav{gap:18px;flex-wrap:wrap;margin:0}
+  .nav .dd{padding:0;margin:0}
+  .nav .menu{min-width:0;width:calc(100vw - 40px)}
+  .hero{padding:26px 20px 28px}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero h1{font-size:38px;line-height:44px}
+  .layout{grid-template-columns:1fr;padding:24px 20px}
+          .cards.c3,.cards.c2,.steps,.value{grid-template-columns:1fr}
+  section.blk h2,.approach h2{font-size:28px;line-height:36px}
+}
+
+/* sub-pages: previous / next strip, deliverables band, tile buttons */
+.pn{border-bottom:1px solid #e3e3e3}
+.pn .mid{font-family:Arial,Helvetica,sans-serif;font-size:16px;color:#555}
+.deliver{padding:52px 37px 56px}
+.deliver .in{max-width:1366px;margin:0 auto}
+.deliver h2{font-size:38px;line-height:46px;color:var(--navy)}
+.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+.act{margin-top:20px}
+/* extra bands borrowed in idea from the team draft, rebuilt in site colours and the one card spec */
+.band.grey{background:var(--grey)}
+.band .head{max-width:1366px;margin:0 auto 26px}
+.band .head h2{font-size:38px;line-height:46px;color:var(--navy)}
+.band .head p{margin:10px 0 0;max-width:860px}
+.pcard .eyebrow{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:18px;color:var(--orange-ink);margin:0 0 14px}
+.pcard .who{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.pcard .av{width:52px;height:52px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.pcard .who b{font-family:Arial,Helvetica,sans-serif;font-size:22px;line-height:28px;display:block;margin-bottom:6px}
+.pcard .pf{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #e3e3e3;padding:11px 0;font-size:18px;line-height:25px}
+.pcard .pf span{color:#555}
+.pcard .pf b{font-family:Arial,Helvetica,sans-serif;text-align:right}
+.pcard .grp{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:12px 0 8px;border-top:1px solid #e3e3e3;padding-top:12px}
+.pcard .chs{display:flex;gap:8px;flex-wrap:wrap}
+.pcard .chs span{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px}
+.pcard .chs span.line{background:#fff;border:2px solid var(--orange);padding:5px 12px}
+.quad{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.dgrid.two{grid-template-columns:repeat(2,1fr)}
+.dgrid .asset,.quad .asset{grid-column:auto}
+.prev{background:var(--grey);padding:16px;margin:0 0 18px;min-height:190px;display:flex;flex-direction:column;gap:9px;justify-content:center}
+.prev .r{display:flex;align-items:center;gap:12px;font-size:16px;line-height:20px}
+.prev .r em{font-style:normal;width:96px;flex:none}
+.prev .trk{flex:1;height:14px;border-radius:10px;background:#e3e3e3;overflow:hidden}
+.prev .trk i{display:block;height:100%;background:var(--orange)}
+.prev .tg{display:inline-block;flex:none;width:92px;text-align:center;font-size:14px;line-height:1;padding:6px 0;border-radius:10px;background:var(--amber);color:#111}
+.prev .tg.big{background:var(--orange);color:var(--ink)}
+.prev .fl{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.prev .fl .col{display:flex;flex-direction:column;gap:8px}
+.prev .fl .nd{background:#fff;border:2px solid var(--orange);border-radius:10px;padding:6px 12px;font-size:14px;line-height:18px;text-align:center}
+.prev .fl .nd.ok{background:var(--amber);border-color:var(--amber)}
+.prev .fl .nd.no{border-style:dashed}
+.prev .fl .hub{background:var(--orange);color:var(--ink);border-radius:10px;padding:12px 16px;font-family:Arial,Helvetica,sans-serif;font-size:16px}
+.prev .fl .ar{color:var(--orange-ink);font-size:20px}
+.prev .doc{background:#fff;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.prev .doc .bar{display:block;height:8px;background:#e3e3e3}
+.prev .doc .hd{display:block;height:10px;width:46%;background:var(--orange)}
+.prev .doc .ft{display:flex;gap:8px;margin-top:4px}
+@media (max-width:1100px){
+  .band .head{padding:0}
+  .band .head h2{font-size:30px;line-height:38px}
+  .quad,.dgrid.two{grid-template-columns:1fr}
+  .deliver{padding:36px 20px}
+  .deliver h2{font-size:30px;line-height:38px}
+  .dgrid{grid-template-columns:1fr}
+  .pn{padding:18px 20px;font-size:16px;flex-wrap:wrap;gap:8px 24px}
+}
+/* how it runs: collapsible steps (minimise / maximise), native details so it works without scripts */
+.acc{margin-top:26px}
+.acc details{background:#fff;color:var(--ink);box-shadow:none;margin:0 0 16px}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:18px 24px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{flex:none;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;border-radius:10px;padding:3px 14px;font-size:16px;line-height:22px}
+.acc summary .tt{display:flex;flex-direction:column;min-width:0}
+.acc summary .tt b{font-family:Arial,Helvetica,sans-serif;font-size:28px;line-height:32px;font-weight:400}
+.acc summary .tt small{font-size:16px;line-height:24px;color:#555}
+.acc summary::after{content:"+";margin-left:auto;flex:none;color:var(--orange-ink);font-size:32px;line-height:34px}
+.acc details[open] summary::after{content:"";width:20px;height:3px;background:var(--orange);margin-right:7px;font-size:0;line-height:0}
+.acc details[open] summary{padding-bottom:10px}
+.acc .body{padding:0 24px 22px 24px}
+.acc .body p{margin:0 0 10px;font-size:18px;line-height:28px}
+.acc .body p b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--orange-ink)}
+.acc .body .tag{display:inline-block;background:var(--amber);color:#111;font-size:14px;line-height:1;padding:7px 14px;border-radius:10px;margin-top:4px}
+.approach .allbtn{margin-top:18px}
+@media (max-width:1100px){
+  .acc summary{padding:16px 16px;gap:12px}
+  .acc summary .tt b{font-size:22px;line-height:27px}
+  .acc .body{padding:0 16px 18px}
+}
+.faq details p a{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;text-decoration:none}
+.faq details p a:hover{text-decoration:underline}
+/* foundation page: scoping strip, fit cards */
+.pn{justify-content:flex-start;gap:12px 44px;align-items:baseline;flex-wrap:wrap}
+.scope{background:var(--orange);color:var(--ink);padding:36px 37px}
+.scope .in{max-width:1366px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:22px 40px;flex-wrap:wrap}
+.scope h2{font-size:32px;line-height:40px;color:var(--ink)}
+.scope p{margin:8px 0 0;max-width:780px;font-size:20px;line-height:29px}
+.fit ul{list-style:none;padding:0;margin:16px 0 0}
+.fit li{position:relative;padding:0 0 0 40px;margin:0 0 14px}
+.fit li::before{content:"\2713";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--ink);font-size:16px;line-height:26px;text-align:center}
+.fit .no li::before{content:"\2715";background:var(--orange)}
+.fit .more{margin-top:18px;padding-top:14px;border-top:1px solid #e3e3e3;font-size:18px;line-height:26px}
+.deliver .depth{margin-top:26px}
+.deliver .depth+.dgrid{margin-top:12px}
+@media (max-width:1100px){
+  .scope{padding:28px 20px}
+  .scope h2{font-size:28px;line-height:34px}
+}
+
+.faq details[open] summary::after{content:"";width:18px;height:3px;background:var(--orange);top:22px;right:12px;font-size:0}
+.pn .cur{color:var(--orange-ink);font-family:Arial,Helvetica,sans-serif;border-bottom:3px solid var(--orange);padding-bottom:2px}
+/* activation page rebuild: journey, audience definition, channel table, who does what, previews */
+.jr{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;margin-top:26px}
+.jc{position:relative;background:#fff;box-shadow:none;padding:18px 16px 20px}
+.jc:not(:last-child)::after{content:"";position:absolute;right:-17px;top:36px;width:11px;height:11px;border-top:3px solid var(--orange);border-right:3px solid var(--orange);transform:rotate(45deg)}
+.jc .n{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:28px;text-align:center}
+.jc h3{font-size:20px;line-height:26px;margin:10px 0 6px}
+.jc p{margin:0;font-size:16px;line-height:22px}
+.loop{margin:18px 0 0;border:2px dashed var(--orange);border-radius:10px;padding:12px 18px;text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:18px;color:var(--navy)}
+.loop span{color:var(--orange-ink);font-size:22px;margin-right:6px}
+.arow{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start;margin-top:22px}
+.adef{background:#fff;box-shadow:none;padding:20px 22px}
+.adef .eyebrow{display:flex;justify-content:space-between;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin:0 0 8px}
+.adef .fr{display:grid;grid-template-columns:118px 1fr;gap:4px 14px;padding:9px 0;border-top:1px solid #e6e6e6}
+.adef .fr span{color:#666;font-size:16px;line-height:24px}
+.adef .fr b{font-family:Arial,Helvetica,sans-serif;font-weight:400;font-size:18px;line-height:25px}
+.alife h3{font-size:28px;line-height:33px;margin:0 0 12px}
+.alife ol{list-style:none;counter-reset:s;margin:0;padding:0}
+.alife li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-top:1px solid #d8d8d8;font-size:18px;line-height:26px}
+.alife li::before{content:counter(s);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;background:var(--orange);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:30px;text-align:center}
+.alife li b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--navy)}
+.mnote,.mnote2{margin:18px 0 0;padding:16px 22px;font-size:18px;line-height:26px}
+.mnote{background:var(--navy);color:#fff}
+.mnote b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--amber)}
+.mnote2{background:#fff;border-left:6px solid var(--orange)}
+.mnote2 b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--orange-ink)}
+.ch{margin-top:22px}
+.ch .chh,.ch .cr{display:grid;grid-template-columns:.9fr 1.2fr 1.3fr 1.4fr;gap:12px 20px;align-items:start}
+.ch .chh{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);padding:0 22px 10px}
+.ch .cr{background:#fff;box-shadow:none;padding:16px 22px;margin:0 0 12px;font-size:16px;line-height:24px}
+.ch .cr b{font-family:Arial,Helvetica,sans-serif;font-weight:400;color:var(--navy);font-size:18px}
+.fprev{background:var(--grey);padding:12px 14px;margin:0 0 16px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:20px}
+.fprev .hd{display:flex;justify-content:space-between;gap:8px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink)}
+.fprev .r{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:7px 10px}
+.fprev .r3{display:grid;grid-template-columns:1.2fr 1fr .8fr;gap:8px;background:#fff;padding:7px 10px;font-size:14px}
+.fprev .tg{display:inline-block;flex:none;font-size:14px;line-height:1;padding:6px 10px;border-radius:10px;background:var(--amber);color:#111}
+.fprev .tg.ok{background:var(--teal);color:var(--ink)}
+@media (max-width:1100px){
+  .jr{grid-template-columns:1fr;gap:26px}
+  .jc:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%) rotate(135deg)}
+  .arow{grid-template-columns:1fr}
+  .ch .chh{display:none}
+  .ch .cr{grid-template-columns:1fr}
+  .ch .cr>div::before{content:attr(data-l);display:block;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--orange-ink);margin-bottom:2px}
+}
+@media print{.jc,.adef,.ch .cr,.fprev,.alife li{break-inside:avoid;page-break-inside:avoid}}
+/* print and PDF: keep every colour, open every answer, drop the controls */
+@page{size:A4;margin:10mm 8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .skip,.tst-ctl,.tst-btn,.allbtn,#runall,#quick-check,.tools,#try,.try,#openAll,#tryShow,#tryNext{display:none !important}
+  .tst-track{overflow:visible !important;grid-auto-flow:row !important;grid-template-columns:repeat(2,1fr) !important;grid-auto-columns:auto !important}
+  .asset,.sc,.step,.card,.tcard,.q,.pbox,.dstep,details,figure,.scope,.assure,.contrast,.gfx{break-inside:avoid;page-break-inside:avoid}
+  h1,h2,h3{break-after:avoid;page-break-after:avoid}
+  .gfx svg{max-width:100%;height:auto}
+  .hero .art{display:none !important}
+  html{scroll-behavior:auto}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/*peachbtn*/.band.peach .btn.solid,.cta .btn.solid{background:var(--navy);border-color:var(--navy);color:#fff}
+/* contrast pass: outline buttons on coloured planes */
+.scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
+
+</style>
+<link rel="stylesheet" href="template.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+
+
+
+<main id="main">
+<section class="hero" aria-labelledby="h1"><div class="crumb">Home &rsaquo; Capabilities &rsaquo; <a href="index.html">Customer Data Platform (CDP) Transformation</a> &rsaquo; Audience Activation</div>
+  <div class="hero-grid">
+    <div>
+      <p class="kicker">CDP Transformation</p>
+      <h1 id="h1">Audience <em>Activation</em></h1>
+      <p class="lede">We plan who to reach and how, turn your trusted customer record into audiences ready to use, and connect them to email, ads and your sales and service teams, with permissions checked before anything is sent.</p>
+      <div class="btns"><a class="btn white big" href="https://xponent.ai/contact-us/">Plan Your First Audience</a><a class="btn ghost big" href="#get">See what you get</a></div>
+    </div>
+    <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Audience Activation: Audience, Consent check, Channels"><rect width="640" height="440" fill="#202124"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#b9401c">Audience</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#b9401c">Consent check</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#b9401c">Channels</text></g><circle cx="320" cy="230" r="82" fill="#fbaa25"/><circle cx="320" cy="230" r="68" fill="#f15f2e"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Audience</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Activation</text></svg>
+  </div>
+</section>
+
+<nav class="pn" aria-label="CDP services"><a href="index.html">&larr; CDP Transformation</a><a href="cdp-health-checkup.html">Agentic CDP Assessment</a><a href="customer-foundation.html">Customer Foundation</a><a href="ai-customer-intelligence.html">AI Customer Intelligence</a><a class="cur" aria-current="page" href="audience-activation.html">Audience Activation</a></nav>
+<div class="whathead"><h2>What Audience Activation covers</h2>
+  <p>Four parts that work together or on their own. Take all four, or only the part you need.</p></div>
+
+<section class="lower" id="journey" aria-labelledby="jh"><div class="in">
+  <h2 id="jh">The journey, from segment to feedback</h2>
+  <p class="intro">Every audience follows the same path. Marketing writes the rule, consent is checked before anything leaves, and the results come back so the next send starts from the latest record.</p>
+  <div class="jr">
+    <div class="jc"><span class="n">1</span><h3>Segment</h3><p>Decide who to reach and why.</p></div>
+    <div class="jc"><span class="n">2</span><h3>Audience rule</h3><p>Write it once in business terms, with an owner.</p></div>
+    <div class="jc"><span class="n">3</span><h3>Consent check</h3><p>Opt-outs and exclusions are applied.</p></div>
+    <div class="jc"><span class="n">4</span><h3>Channels</h3><p>Email, advertising, sales and service teams receive it.</p></div>
+    <div class="jc"><span class="n">5</span><h3>Campaign</h3><p>Every send is recorded.</p></div>
+    <div class="jc"><span class="n">6</span><h3>Results</h3><p>Responses and purchases come back.</p></div>
+  </div>
+  <p class="loop"><span aria-hidden="true">&larr;</span> Results return to the audience, so it stays current</p>
+</div></section>
+
+<section class="band peach" aria-labelledby="s0"><div class="row">
+  <div class="sc"><h2 id="s0">Audience Strategy: Segments and Journeys Planned Around Your Customers</h2>
+    <p>Audience Strategy sets out who you want to reach, why, and through which journeys, before any audience is built. We work with marketing, service and data teams to define person-based segments, map the journeys each one should follow across channels, and agree how every programme will be measured. It starts with the segments that matter most and extends, as your channels, products and priorities grow, into a full programme of audiences and journeys.</p></div>
+  <div class="gfx"><div class="pill">Audience Strategy</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Segments feed a journey map that reaches email, ads and sales teams, and every programme is measured against agreed goals"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="14" y="26" width="160" height="44" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="94" y="53.5" font-size="14" text-anchor="middle">New customers</text><rect x="14" y="94" width="160" height="44" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="94" y="121.5" font-size="14" text-anchor="middle">Active customers</text><rect x="14" y="162" width="160" height="44" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text x="94" y="189.5" font-size="14" text-anchor="middle">Lapsing customers</text><path d="M174 48 L236 110" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 116 L236 116" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M174 184 L236 122" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="300" cy="116" r="60" fill="#f15f2e"/><text class="b w" x="300" y="112" font-size="16" text-anchor="middle" style="fill:#202124">Journey map</text><text class="w" x="300" y="132" font-size="12" text-anchor="middle" style="fill:#202124">across channels</text><path d="M360 100 L426 52" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 116 L426 116" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M360 132 L426 180" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="428" y="30" width="158" height="44" rx="8" fill="#fbaa25"/><text x="507" y="57.5" font-size="15" text-anchor="middle">Email</text><rect x="428" y="94" width="158" height="44" rx="8" fill="#fbaa25"/><text x="507" y="121.5" font-size="15" text-anchor="middle">Ads</text><rect x="428" y="158" width="158" height="44" rx="8" fill="#fbaa25"/><text x="507" y="185.5" font-size="15" text-anchor="middle">Sales teams</text><rect x="90" y="236" width="420" height="40" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2" stroke-dasharray="6 5"/><text x="300" y="261.5" font-size="14" text-anchor="middle">Every programme measured against agreed goals</text><rect x="20" y="292" width="560" height="38" rx="19" fill="#f15f2e"/><text class="b w" x="300" y="316" font-size="15" text-anchor="middle" style="fill:#202124">PLANNED BEFORE ANYTHING IS BUILT</text></svg>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="s1"><div class="row flip">
+  <div class="sc"><h2 id="s1">Audience Building: Defined Once in Business Terms</h2>
+    <p>Audience Building turns a business request, such as customers who have stopped buying, into a saved rule on the customer record. Marketers create and change audiences without an engineering ticket. Each audience has a named owner, a version history and a size that is checked before it is sent.</p></div>
+  <div class="gfx"><div class="pill">Audience Building</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="A business request becomes a saved audience rule with an owner, version history and a size check"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="14" y="40" width="170" height="80" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="99.0" y="85.25" font-size="15" text-anchor="middle">Business request</text><text x="300" y="168" font-size="13" text-anchor="middle">for example: customers who have stopped buying</text><path d="M184 80 L232 80" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="234" y="30" width="170" height="100" rx="10" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="319" y="62" font-size="15" text-anchor="middle">Who to reach</text><rect x="256" y="78" width="126" height="8" fill="#E3E3E3"/><rect x="256" y="96" width="96" height="8" fill="#E3E3E3"/><path d="M404 80 L440 80" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="442" y="30" width="144" height="100" rx="10" fill="#f15f2e"/><text class="b w" x="514" y="62" font-size="14" text-anchor="middle" style="fill:#202124">Saved audience</text><text class="w" x="514" y="90" font-size="13" text-anchor="middle" style="fill:#202124">owner</text><text class="w" x="514" y="110" font-size="13" text-anchor="middle" style="fill:#202124">version history</text><rect x="20" y="220" width="176" height="34" rx="17" fill="#fbaa25"/><text x="108.0" y="241.9" font-size="14" text-anchor="middle">Owner named</text><rect x="212" y="220" width="176" height="34" rx="17" fill="#fbaa25"/><text x="300.0" y="241.9" font-size="14" text-anchor="middle">Versions kept</text><rect x="404" y="220" width="176" height="34" rx="17" fill="#fbaa25"/><text x="492.0" y="241.9" font-size="14" text-anchor="middle">Size checked</text><rect x="20" y="284" width="560" height="40" rx="20" fill="#f15f2e"/><text class="b w" x="300.0" y="309.25" font-size="15" text-anchor="middle" style="fill:#202124">BUILT WITHOUT AN ENGINEERING TICKET</text></svg>
+  </div>
+</div></section>
+
+<section class="lower grey" id="audience" aria-labelledby="auh"><div class="in">
+  <h2 id="auh">One audience, defined once and kept current</h2>
+  <p class="intro">An illustrative audience definition, and what happens to it after it is saved.</p>
+  <div class="arow">
+    <div class="adef"><p class="eyebrow">Saved audience <span>Illustrative</span></p><div class="fr"><span>Name</span><b>Customers who have stopped buying</b></div><div class="fr"><span>Written as</span><b>Bought before, and nothing in the last 12 months</b></div><div class="fr"><span>Includes only</span><b>Customers who agreed to be contacted on that channel</b></div><div class="fr"><span>Leaves out</span><b>Recent purchasers, open complaints and anyone who has opted out</b></div><div class="fr"><span>Owner</span><b>Retention lead</b></div><div class="fr"><span>Version</span><b>Version 3, edited this week</b></div><div class="fr"><span>Size</span><b>Checked before every send</b></div><div class="fr"><span>Sent to</span><b>Email, advertising, sales and service teams</b></div></div>
+    <div class="alife"><h3>How it is created and kept current</h3>
+      <ol>
+        <li><b>Marketing writes the rule</b> in business terms. No engineering ticket.</li>
+        <li><b>The size and the exclusions are checked</b> before the audience is saved.</li>
+        <li><b>It updates</b> as customers buy, change their preferences or opt out.</li>
+        <li><b>Every edit makes a new version</b>, so any send can be reproduced later.</li>
+      </ol>
+      <p class="mnote2"><b>Example.</b> A customer buys after the win-back email. Their purchase returns to the customer record, the rule no longer matches them, and they leave the audience before the next send.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band peach" aria-labelledby="s2"><div class="row">
+  <div class="sc"><h2 id="s2">Consent and Opt-outs: Every Opt-out Reaches Every Tool</h2>
+    <p>Consent and Opt-outs store each customer’s permissions on the customer record, by channel. An opt-out in one tool is applied to every audience and every tool that receives it on the next update. Exclusion lists, such as recent purchasers or complaints, are applied in the same step, so no audience leaves the platform unchecked. Opt-outs are applied each time audiences update, which is not instant, so we agree with you how often each channel updates.</p></div>
+  <div class="gfx"><div class="pill">Consent and Opt-outs</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="Consent stored by channel on the customer record is applied on every sync, so an opted-out channel receives nothing"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="20" y="30" width="190" height="200" rx="12" fill="#fff" stroke="#f15f2e" stroke-width="2"/><rect x="20" y="30" width="190" height="36" rx="12" fill="#f15f2e"/><text class="b w" x="115.0" y="52.9" font-size="14" text-anchor="middle" style="fill:#202124">CONSENT ON RECORD</text><text x="36" y="106" font-size="14" text-anchor="start">Email</text><rect x="150" y="88" width="46" height="28" rx="14" fill="#fbaa25"/><text x="173.0" y="106.55" font-size="13" text-anchor="middle">Yes</text><text x="36" y="154" font-size="14" text-anchor="start">Ads</text><rect x="150" y="136" width="46" height="28" rx="14" fill="#E3E3E3"/><text x="173.0" y="154.55" font-size="13" text-anchor="middle">No</text><text x="36" y="202" font-size="14" text-anchor="start">Sales teams</text><rect x="150" y="184" width="46" height="28" rx="14" fill="#fbaa25"/><text x="173.0" y="202.55" font-size="13" text-anchor="middle">Yes</text><path d="M210 130 L262 130" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="316" cy="130" r="54" fill="#f15f2e"/><text class="b w" x="316" y="124" font-size="15" text-anchor="middle" style="fill:#202124">Applied</text><text class="b w" x="316" y="144" font-size="15" text-anchor="middle" style="fill:#202124">every update</text><path d="M370 112 L438 74" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M370 130 L438 130" stroke="#f15f2e" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><path d="M370 148 L438 190" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="440" y="54" width="140" height="40" rx="8" fill="#fbaa25"/><text x="510.0" y="79.25" font-size="15" text-anchor="middle">Email</text><rect x="440" y="110" width="140" height="40" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2" stroke-dasharray="6 5"/><text x="510.0" y="134.9" font-size="14" text-anchor="middle">Ads: opted out</text><rect x="440" y="170" width="140" height="40" rx="8" fill="#fbaa25"/><text x="510.0" y="195.25" font-size="15" text-anchor="middle">Sales teams</text><rect x="20" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2" stroke-dasharray="6 5"/><text x="155.0" y="291.9" font-size="14" text-anchor="middle">Exclusion lists applied</text><rect x="310" y="262" width="270" height="50" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2" stroke-dasharray="6 5"/><text x="445.0" y="291.9" font-size="14" text-anchor="middle">Opt-out reaches every tool</text></svg>
+  </div>
+</div></section>
+
+<section class="band" aria-labelledby="s3"><div class="row flip">
+  <div class="sc"><h2 id="s3">Channel Delivery and Feedback: Every Channel Kept Current</h2>
+    <p>Channel Delivery sends each audience to email, advertising platforms and sales and service teams, and keeps them current as customers buy, change preferences or opt out. Campaign results return to each audience, so campaigns learn from real outcomes. Every send is recorded, so any campaign can be reproduced later. Each connection is tested on a small send before the full audience goes out.</p></div>
+  <div class="gfx"><div class="pill">Channel Delivery</div>
+    <svg viewBox="0 0 600 340" role="img" aria-label="An audience is delivered to email, ad platforms and sales teams and kept current, and campaign results are returned to the audience"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#f15f2e"/></marker></defs><rect x="14" y="100" width="140" height="70" rx="8" fill="#fff" stroke="#f15f2e" stroke-width="2"/><text class="b" x="84.0" y="140.6" font-size="16" text-anchor="middle">Audience</text><path d="M154 135 L204 135" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><circle cx="258" cy="135" r="54" fill="#f15f2e"/><text class="b w" x="258" y="132" font-size="16" text-anchor="middle" style="fill:#202124">Delivery</text><text class="w" x="258" y="152" font-size="12" text-anchor="middle" style="fill:#fff;fill:#202124">kept current</text><path d="M310 118 L418 66" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M312 135 L418 135" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><path d="M310 152 L418 204" stroke="#f15f2e" stroke-width="2.5" fill="none" marker-end="url(#ah)"/><rect x="420" y="44" width="166" height="44" rx="8" fill="#fbaa25"/><text x="503.0" y="71.25" font-size="15" text-anchor="middle">Email</text><rect x="420" y="112" width="166" height="44" rx="8" fill="#fbaa25"/><text x="503.0" y="138.9" font-size="14" text-anchor="middle">Sales teams</text><rect x="420" y="182" width="166" height="44" rx="8" fill="#fbaa25"/><text x="503.0" y="208.9" font-size="14" text-anchor="middle">Advertising platforms</text><path d="M503 226 C503 270 258 270 258 192" stroke="#f15f2e" stroke-width="2.5" fill="none" stroke-dasharray="5 5" marker-end="url(#ah)"/><text x="300" y="292" font-size="13" text-anchor="middle">Campaign results go back to each audience</text><rect x="150" y="304" width="300" height="30" rx="15" fill="#fbaa25"/><text x="300.0" y="323.55" font-size="13" text-anchor="middle">Audience members recorded for every send</text></svg>
+  </div>
+</div></section>
+
+<section class="lower" id="channels" aria-labelledby="chh"><div class="in">
+  <h2 id="chh">What each channel receives, and what to know</h2>
+  <p class="intro">Audiences reach each channel in the form it accepts. This shows what each receives, how consent is applied and what to know before you rely on it.</p>
+  <div class="ch">
+    <div class="chh"><span>Channel</span><span>What it receives</span><span>How consent is applied</span><span>What to know</span></div>
+    <div class="cr"><div data-l="Channel"><b>Email</b></div><div data-l="What it receives">The audience list, with each customer&rsquo;s email permission.</div><div data-l="How consent is applied">Customers who opted out of email are left out before the send.</div><div data-l="What to know">Your email platform must accept audience lists, and a send uses the permissions as of the last update.</div></div>
+    <div class="cr"><div data-l="Channel"><b>Advertising</b></div><div data-l="What it receives">A matched audience for each advertising platform you choose.</div><div data-l="How consent is applied">Customers who opted out of advertising are left out, and recent purchasers can be excluded.</div><div data-l="What to know">Each platform has its own matching rules and delays, so an audience refreshes on that platform&rsquo;s schedule.</div></div>
+    <div class="cr"><div data-l="Channel"><b>Sales and service teams</b></div><div data-l="What it receives">A list of customers to contact, with the reason each is on it.</div><div data-l="How consent is applied">Only customers who agreed to be contacted that way.</div><div data-l="What to know">The team needs a place to receive the list, such as a tool they already use.</div></div>
+  </div>
+  <p class="mnote"><b>Not every tool can receive audiences directly, and updates are not instant.</b> For each channel we confirm what it accepts and how often it can update before we build, and we say plainly when a channel cannot be connected.</p>
+</div></section>
+
+<section class="lower grey" id="who" aria-labelledby="whoh"><div class="in">
+  <h2 id="whoh">Who does what</h2>
+  <p class="intro">Marketing manages the audiences. Engineering effort goes into the setup, not into each audience.</p>
+  <div class="pair">
+    <article class="asset"><h3>Marketing, every day</h3><ul><li>Writes or changes an audience rule in business terms</li><li>Checks the size and the exclusions before it is saved</li><li>Sees each version and who owns each audience</li><li>Reads the results that come back</li></ul></article>
+    <article class="asset"><h3>Set up once, with your team</h3><ul><li>The connection to each channel, tested on a small send</li><li>The consent rules and exclusion lists</li><li>The customer record that feeds every audience</li></ul></article>
+  </div>
+</div></section>
+
+<section class="scope" aria-labelledby="scoph"><div class="in">
+  <div><h2 id="scoph">Not sure which part you need?</h2>
+    <p>Tell us which channels you use and how audiences are built today. We will sort it into what to set up now, what can wait and what to skip.</p></div>
+  <a class="btn white big" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a>
+</div></section>
+
+<section class="lower fit" aria-labelledby="fith"><div class="in">
+  <h2 id="fith">Is this the right moment?</h2>
+  <p class="intro">Audience Activation pays off when reaching customers takes too long or too much engineering. It can wait when the customer record is not yet trusted.</p>
+  <div class="pair">
+    <article class="asset"><h3>This fits when</h3>
+      <ul>
+        <li>Marketing waits on engineering for every audience</li>
+        <li>An opt-out reaches some tools and not others</li>
+        <li>The same person gets the same offer through several channels</li>
+        <li>Campaign results never make it back to the audience</li>
+      </ul></article>
+    <article class="asset no"><h3>This can wait when</h3>
+      <ul>
+        <li>Customer records still disagree across systems</li>
+        <li>No one will own the audiences once they are live</li>
+        <li>The channels are not chosen yet</li>
+      </ul>
+      <p class="more">Records not yet trusted? Start with <a href="customer-foundation.html">Customer Foundation</a>. Not sure what is in place? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></article>
+  </div>
+</div></section>
+
+<section class="approach" aria-labelledby="runh"><div class="in">
+  <h2 id="runh">How it runs</h2>
+  <p class="big">Every engagement follows four steps. The first two end in a written audience strategy and consent rules, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
+  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
+  <div class="acc">
+    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find what is in place today</small></span></summary>
+      <div class="body"><p><b>What we do</b> We list the audiences that exist today, where each is sent, what permissions each tool holds, and which sends skip the check.</p>
+      <p><b>What you hold</b> A map of your audiences, channels and consent gaps.</p>
+      <p><b>What we need</b> Access to your messaging and advertising tools, and the people who run them.</p>
+      <span class="tag">Shortened after our assessment</span></div></details>
+    <details><summary><span class="n">Step 2</span><span class="tt"><b>Design</b><small>Agree who to reach and how</small></span></summary>
+      <div class="body"><p><b>What we do</b> We agree the segments and journeys, who you can contact and who you must leave out, and who owns each audience.</p>
+      <p><b>What you hold</b> A written audience strategy and consent rules.</p>
+      <p><b>What we need</b> Decisions from marketing, service and the owner of each audience.</p></div></details>
+    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Connect the channels and prove each one</small></span></summary>
+      <div class="body"><p><b>What we do</b> We build the audiences, connect the channels and test each connection on a small send before the full audience goes out.</p>
+      <p><b>What you hold</b> Audiences live in the channels you choose.</p>
+      <p><b>What we need</b> A few people to check the first sends.</p></div></details>
+    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Marketing runs it</small></span></summary>
+      <div class="body"><p><b>What we do</b> We hand over the catalogue, the consent rules and the delivery map, and show your team how to add audiences.</p>
+      <p><b>What you hold</b> A programme your marketing team can run without help.</p>
+      <p><b>What we need</b> Named owners for each audience, ready to take it on.</p></div></details>
+  </div>
+</div></section>
+
+<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
+  <h2 id="wxh">Why Xponent for your audience activation</h2>
+  <div class="quad">
+    <article class="asset"><h3>Works with the channels you use</h3><p>We connect the email, advertising and sales tools you already have, so nothing has to be replaced to get started.</p></article>
+    <article class="asset"><h3>One team, plan to connection</h3><p>The people who plan the audiences also build and connect them, so a strategy never waits for a handover.</p></article>
+    <article class="asset"><h3>Written down and handed over</h3><p>Rules, measures and controls are documented and handed over, so the client&rsquo;s team can run them.</p></article>
+    <article class="asset"><h3>Finished when marketing is sending</h3><p>The work is complete when your marketing team is sending to the audiences without help, and results are coming back.</p></article>
+  </div>
+</div></section>
+
+<section class="deliver" id="get" aria-labelledby="dh"><div class="in">
+  <h2 id="dh">What you get</h2>
+  <div class="depth"><p class="h">Built and running</p></div>
+  <div class="dgrid">
+    <article class="asset"><div class="fprev"><div class="hd"><span>Audiences</span><span>Illustrative</span></div><div class="r"><span>Customers who have stopped buying</span><span class="tg ok">Live</span></div><div class="r"><span>New product launch</span><span class="tg">Draft</span></div><div class="r"><span>Opted-in, high value</span><span class="tg ok">Live</span></div></div><h3>Audiences ready to use</h3><p>Saved audiences with owners, ready for marketing to use.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Consent by channel</span><span>Illustrative</span></div><div class="r"><span>Email</span><span class="tg ok">Opt-outs applied</span></div><div class="r"><span>Advertising</span><span class="tg ok">Opt-outs applied</span></div><div class="r"><span>Sales and service teams</span><span class="tg ok">Opt-outs applied</span></div></div><h3>Consent rules in force</h3><p>Permissions applied by channel before every send.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Channels</span><span>Illustrative</span></div><div class="r"><span>Email</span><span class="tg ok">Connected</span></div><div class="r"><span>Advertising</span><span class="tg ok">Connected</span></div><div class="r"><span>Sales and service teams</span><span class="tg ok">Connected</span></div><div class="r"><span>Each connection</span><span class="tg">Small send tested</span></div></div><h3>Channels connected</h3><p>Each channel connected, tested on a small send and kept current.</p></article>
+  </div>
+  <div class="depth"><p class="h">Written down</p></div>
+  <div class="dgrid">
+    <article class="asset"><div class="fprev"><div class="hd"><span>Audience catalogue</span><span>Illustrative</span></div><div class="r3"><b>Audience</b><b>Owner</b><b>Version</b></div><div class="r3"><span>Stopped buying</span><span>Retention</span><span>3</span></div><div class="r3"><span>Product launch</span><span>Brand</span><span>1</span></div><div class="r3"><span>Opted-in, high value</span><span>CRM</span><span>2</span></div></div><h3>Audience catalogue</h3><p>Each audience with its rule, owner, version history and size.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Consent and opt-out rules</span><span>Illustrative</span></div><div class="r"><span>Email opt-out</span><span class="tg ok">Every audience</span></div><div class="r"><span>Exclusion: recent purchasers</span><span class="tg ok">Applied</span></div><div class="r"><span>Exclusion: open complaints</span><span class="tg ok">Applied</span></div></div><h3>Consent and opt-out rules</h3><p>Permissions by channel and the lists applied before every send.</p></article>
+    <article class="asset"><div class="fprev"><div class="hd"><span>Delivery map</span><span>Illustrative</span></div><div class="r3"><b>Audience</b><b>Goes to</b><b>Returns</b></div><div class="r3"><span>Stopped buying</span><span>Email, ads</span><span>Results</span></div><div class="r3"><span>Product launch</span><span>Email</span><span>Results</span></div></div><h3>Channel delivery map</h3><p>Which audience goes to which channel, and which results come back.</p></article>
+  </div>
+</div></section>
+
+<section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
+  <h2 id="faqh">Questions we are often asked</h2>
+  <div class="faq" style="margin-top:22px">
+    <details><summary>We already send campaigns. Where does this fit?</summary><p>We start by checking what is in place and improve it, rather than replacing what already works.</p></details>
+    <details><summary>Do we have to choose every channel up front?</summary><p>No. Start with one or two channels and extend as the programme grows.</p></details>
+    <details><summary>Which channels can you connect?</summary><p>The channels you already use, such as email, advertising platforms and sales and service teams. Not every tool can receive audiences directly and updates are not instant, so we confirm what each one accepts and how often it can update before we build, and say plainly when a channel cannot be connected.</p></details>
+    <details><summary>Can we take only part of this?</summary><p>Yes. Audience strategy, building, consent and delivery are offered together or separately. The audit shows which parts you need.</p></details>
+    <details><summary>How is this different from Customer Foundation?</summary><p>The foundation builds the trusted customer record. Audience Activation uses it to reach customers. If your records are not trusted yet, start with <a href="customer-foundation.html">Customer Foundation</a>.</p></details>
+    <details><summary>How is this different from the assessment?</summary><p>The assessment reviews what you have and gives you a written plan. Audience Activation does the building: it plans the audiences, sets the consent rules and connects the channels. See the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>.</p></details>
+  </div>
+</div></section>
+
+<section class="cta" aria-labelledby="ctah">
+  <h2 id="ctah">Ready to plan your first audience?</h2>
+  <p>Tell us which tools hold your audiences and consent today. We will come back with a plan for the first audience.</p>
+  <div class="btns"><a class="btn solid big" href="https://xponent.ai/contact-us/">Plan Your First Audience</a><a class="btn line big" href="https://xponent.ai/contact-us/">Book a 30-Minute Conversation</a></div>
+</section>
+</main>
+
+
+<script>
+(function(){var b=document.getElementById("runall");if(!b)return;var d=document.querySelectorAll(".acc details");
+b.addEventListener("click",function(){var open=b.getAttribute("aria-pressed")!=="true";d.forEach(function(x){x.open=open});b.setAttribute("aria-pressed",open?"true":"false");b.textContent=open?"Close all steps":"Open all steps"});})();
+</script>
+<script>
+(function(){var kept=[];function openAll(){if(kept.length)return;document.querySelectorAll('details').forEach(function(d){kept.push([d,d.open]);d.open=true})}
+function restore(){kept.forEach(function(x){x[0].open=x[1]});kept=[]}
+window.addEventListener('beforeprint',openAll);window.addEventListener('afterprint',restore);
+if(window.matchMedia){var mq=window.matchMedia('print');var h=function(e){if(e.matches)openAll();else restore()};if(mq.addEventListener)mq.addEventListener('change',h);else if(mq.addListener)mq.addListener(h)}})();
+</script>
+</body>
+</html>

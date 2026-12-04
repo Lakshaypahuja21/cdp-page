@@ -1,0 +1,59 @@
+/* Template flow, sub-pages: the team template's look laid over each page's own component CSS.
+   Arial, #f15f2e / #fbaa25, grey and white sections, 10px cards with a 3px orange top rule, yellow 5px buttons, no shadows. */
+:root{--tpl-orange:#f15f2e;--tpl-yellow:#fbaa25;--tpl-ink:#202124;--tpl-muted:#555b61;--tpl-grey:#f5f5f5;--tpl-pad:max(5%,calc((100% - 1240px)/2))}
+html,body{overflow-x:clip}
+body{font:16px/1.6 Arial,Helvetica,sans-serif;color:var(--tpl-ink);background:#fff}
+h1,h2,h3,h4{font-family:Arial,Helvetica,sans-serif;color:var(--tpl-ink)}
+p{color:var(--tpl-muted)}
+em{font-style:normal;color:var(--tpl-orange)}
+:focus-visible{outline:3px solid var(--tpl-ink);outline-offset:3px}
+
+/* hero */
+.hero{background:linear-gradient(115deg,#fff 55%,#fff4e9);color:var(--tpl-ink);border:0;padding:25px var(--tpl-pad) 64px}
+.crumb{font-size:13px;color:#666;margin-bottom:40px}
+.crumb a{color:inherit}
+.hero-grid{grid-template-columns:1.2fr 1fr;gap:55px;max-width:none;margin:0}
+.hero h1{font-size:clamp(38px,4.6vw,65px);line-height:1.08;letter-spacing:-2px;color:var(--tpl-ink)}
+.hero p.lede,.hero .lede{font-size:18px;line-height:1.6;color:var(--tpl-muted);max-width:640px}
+.hero .sub{color:var(--tpl-muted);font-size:15px}
+.hero .art{border-radius:12px}
+
+/* buttons: yellow, square-ish, dark text */
+.btn,.btn.solid,.btn.white,.btn.line,.btn.big,button.btn{background:var(--tpl-yellow);color:var(--tpl-ink);border:0;border-radius:5px;padding:13px 23px;font:700 15px Arial,Helvetica,sans-serif;text-decoration:none;display:inline-block;cursor:pointer}
+.btn.ghost,.hero .btn.ghost{background:transparent;color:var(--tpl-ink);border:2px solid var(--tpl-ink);padding:11px 21px}
+.btn.ghost:hover{background:var(--tpl-ink);color:#fff}
+.band.peach .btn.solid,.cta .btn.solid,.cta .btn.s{background:var(--tpl-yellow);color:var(--tpl-ink);border:0}
+
+/* sections: white and grey, template padding */
+.band,.lower,.bq,.approach,.deliver,.assure,.scope,.pgroup,.cta{padding:76px var(--tpl-pad);background:#fff;color:var(--tpl-ink);text-align:left}
+.band.peach,.band.grey,.lower.grey,.bq.grey,.lower.fit,.approach{background:var(--tpl-grey)}
+.lower.fit{background:#fff}
+.in,.band .head,.band .in{max-width:none;margin-left:0;margin-right:0}
+h2,.band .head h2,.lower h2,.cta h2,.scope h2,.approach h2{font-size:clamp(28px,3vw,40px);line-height:1.16;letter-spacing:-1px;color:var(--tpl-ink)}
+h3{color:var(--tpl-ink)}
+.eyebrow,.kicker,.hero .kicker{font:700 12px Arial,Helvetica,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#b9401c;display:block;margin:0 0 14px}
+
+/* cards */
+.sc,.step,.asset,.card,.value article,.pbox,.dstep,.q,.cmp .c,.tcard,.run .step{background:#fff!important;color:var(--tpl-ink)!important;border:1px solid #dedede!important;border-top:3px solid var(--tpl-orange)!important;border-radius:10px!important;box-shadow:none!important;padding:25px}
+.tag,.sc .tag,.step .tag,.card .tag,.asset .tag,.asset .used span{background:#eee!important;color:var(--tpl-ink)!important;border-radius:6px!important;font-size:13px;padding:8px 10px}
+
+/* scope strip and call to action */
+.scope{background:#fff0df;color:var(--tpl-ink)}
+.scope h2,.scope p{color:var(--tpl-ink)}
+.cta{background:var(--tpl-ink);color:#fff;border-radius:12px;margin:0 var(--tpl-pad) 76px;padding:45px;text-align:left}
+.cta h2{color:#fff}
+.cta p{color:#ddd;margin-left:0}
+
+/* faq */
+details{border-bottom:1px solid #ddd}
+summary{font-weight:700}
+summary::marker{color:var(--tpl-orange)}
+.fq details,.fqs details{background:transparent!important;box-shadow:none!important}
+
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.cta{margin:0 5% 42px;padding:24px}}
+@media(max-width:600px){.band,.lower,.bq,.approach,.deliver,.assure,.scope,.pgroup{padding:42px 6%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* status chips: ok = ink with white text (the page's own teal is not in the template palette) */
+.chipx.ok,.tg.ok,.jp.ok,.prev .tg.ok,.fprev .tg.ok{background:var(--tpl-ink)!important;color:#fff!important}
+.lower.wwd{padding:76px var(--tpl-pad) 30px}
+.pn{background:#fff;border-bottom:1px solid #ddd}
