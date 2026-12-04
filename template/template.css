@@ -8,3 +8,6 @@ html,body{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 /* hero diagram (slide 1) */
 .art-wrap{width:100%}.art{display:block;width:100%;height:auto;border-radius:12px}.art text{font-family:Arial,Helvetica,sans-serif}.art .b{font-weight:700}
+/* hero carousel: slides move sideways, loop 1-2-3-1 */
+.slides{overflow:hidden}.track{display:flex;transition:transform .7s ease}.track .slide{flex:0 0 100%;min-width:0}.slide[hidden]{display:grid}.hero .controls{margin-top:25px}
+@media (prefers-reduced-motion:reduce){.track{transition:none}}
