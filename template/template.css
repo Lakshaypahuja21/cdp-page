@@ -11,3 +11,6 @@ html,body{overflow-x:clip}
 /* hero carousel: slides move sideways, loop 1-2-3-1 */
 .slides{overflow:hidden}.track{display:flex;transition:transform .7s ease}.track .slide{flex:0 0 100%;min-width:0}.slide[hidden]{display:grid}.hero .controls{margin-top:25px}
 @media (prefers-reduced-motion:reduce){.track{transition:none}}
+/* CDP content components */
+.stats.three{grid-template-columns:repeat(3,1fr)}.btn.alt{background:transparent;color:#fff;border:2px solid #fff}.areas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:25px}.areas span{background:#fff;color:#202124;padding:10px 16px;border-radius:6px;font-weight:700}.related a{display:flex;justify-content:space-between;color:inherit;text-decoration:none;font-weight:700}a.tag{display:block;color:inherit;text-decoration:none}a.tag:hover{background:#e4e4e4}.faq a,.card p a{color:#b9401c}.contact .btn{margin-bottom:6px}
+@media(max-width:850px){.stats.three{grid-template-columns:1fr}}
