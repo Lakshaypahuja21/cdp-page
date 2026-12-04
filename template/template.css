@@ -6,3 +6,5 @@ html,body{overflow-x:clip}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .contact :focus-visible,.dark :focus-visible{outline-color:#fff}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* hero diagram (slide 1) */
+.art-wrap{width:100%}.art{display:block;width:100%;height:auto;border-radius:12px}.art text{font-family:Arial,Helvetica,sans-serif}.art .b{font-weight:700}
