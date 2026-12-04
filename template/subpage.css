@@ -69,3 +69,5 @@ summary::marker{color:var(--tpl-orange)}
 .fq details p a{color:#b9401c}
 @media(max-width:850px){.fq{grid-template-columns:1fr}}
 .cta .btns{justify-content:flex-start}
+/* a very light shadow on cards, in the spirit of the New flow */
+.sc,.step,.asset,.card,.value article,.pbox,.dstep,.q,.cmp .c,.tcard,.run .step,.fq details{box-shadow:0 3px 12px rgba(0,0,0,.08)!important}
