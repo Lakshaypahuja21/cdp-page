@@ -34,3 +34,5 @@ html,body{overflow-x:clip}
 :root{--soft:0 3px 12px rgba(0,0,0,.08)}.card,.ptile,.stats div,.fq details{box-shadow:var(--soft)}.fq details[open]{box-shadow:var(--soft)}
 /* related services: name plus a one-line reason */
 .related .sub{display:block;font-weight:400;font-size:15px;line-height:1.45;color:#555b61;margin-top:3px}.related a{align-items:center;gap:20px}
+/* note under the getting-started steps */
+.timing-note{max-width:760px;margin:26px auto 0;font-size:15px;line-height:1.55;color:#555b61}.timing-note b{color:#202124}
