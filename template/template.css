@@ -36,3 +36,5 @@ html,body{overflow-x:clip}
 .related .sub{display:block;font-weight:400;font-size:15px;line-height:1.45;color:#555b61;margin-top:3px}.related a{align-items:center;gap:20px}
 /* note under the getting-started steps */
 .timing-note{max-width:none;margin:22px 0 0;text-align:left;font-size:14px;line-height:1.55;font-style:italic;color:#555b61}
+/* getting-started cards: every row lines up across the three cards (shared rows via subgrid) */
+.grid.steps3{row-gap:0}.grid.steps3>.card.step{display:grid;grid-template-rows:subgrid;grid-row:span 7;align-content:start}
