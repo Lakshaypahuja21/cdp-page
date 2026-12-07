@@ -44,3 +44,5 @@ html,body{overflow-x:clip}
 .grid.out4{row-gap:0}.grid.out4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 2;align-content:start}
 /* approach cards: six shared rows (label, title, outcome, description, tools, link) so everything lines up */
 .grid.app4{row-gap:0}.grid.app4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 6;align-content:start}.grid.app4 .acc-row hr{margin:4px 0 14px}.grid.app4 .learn-row small{margin-top:14px}
+/* approach cards: learn more first, tools below only where a service has them */
+.grid.app4 .learn-row small{margin-top:4px}.grid.app4 .learn-row{margin-bottom:18px}.grid.app4 .acc-row hr{margin:0 0 14px}
