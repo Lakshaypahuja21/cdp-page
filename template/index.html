@@ -12,8 +12,7 @@
 function show(i){index=i;track.style.transform='translateX(-'+(i*100)+'%)';slides.forEach(function(s,j){s.setAttribute('aria-hidden',j!==i?'true':'false');if(j!==i){s.setAttribute('inert','')}else{s.removeAttribute('inert')}});dots.forEach(function(d,j){d.classList.toggle('active',j===i);d.setAttribute('aria-current',j===i?'true':'false')})}
 function next(){show((index+1)%slides.length)}
 function stop(){if(timer){clearInterval(timer);timer=null}}
-function start(){stop();if(!reduce.matches&&!document.hidden){timer=setInterval(next,GAP)}}
+function start(){stop();if(!document.hidden){timer=setInterval(next,GAP)}}
 dots.forEach(function(d,j){d.addEventListener('click',function(){show(j);start()})});
-hero.addEventListener('mouseenter',stop);hero.addEventListener('mouseleave',start);hero.addEventListener('focusin',stop);hero.addEventListener('focusout',start);
 document.addEventListener('visibilitychange',function(){document.hidden?stop():start()});
 show(0);start()})();</script></body></html>
