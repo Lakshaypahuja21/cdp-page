@@ -48,3 +48,5 @@ html,body{overflow-x:clip}
 .grid.app4 .learn-row small{margin-top:4px}.grid.app4 .learn-row{margin-bottom:18px}.grid.app4 .acc-row hr{margin:0 0 14px}
 /* challenge cards: number, title and text line up across each row of three */
 .grid.chal6>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0;align-content:start}
+/* proof tile caption: picture fills the left panel, caption flush along the bottom */
+.pmedia{justify-content:flex-start}.pmedia img{flex:1 1 auto;min-height:0;width:100%;height:auto;object-fit:contain;object-position:center}.pmedia figcaption{flex:none;margin-top:0}
