@@ -32,3 +32,5 @@ html,body{overflow-x:clip}
 .controls{display:flex;justify-content:center;align-items:center;gap:6px}.dot{position:relative;width:9px;height:9px;padding:0;margin:0 7px;border:0;border-radius:50%;background:#c9c9c9;cursor:pointer}.dot::before{content:"";position:absolute;inset:-10px}.dot.active{width:24px;border-radius:5px;background:var(--orange)}
 /* a very light shadow on cards, in the spirit of the New flow */
 :root{--soft:0 3px 12px rgba(0,0,0,.08)}.card,.ptile,.stats div,.fq details{box-shadow:var(--soft)}.fq details[open]{box-shadow:var(--soft)}
+/* related services: name plus a one-line reason */
+.related .sub{display:block;font-weight:400;font-size:15px;line-height:1.45;color:#555b61;margin-top:3px}.related a{align-items:center;gap:20px}
