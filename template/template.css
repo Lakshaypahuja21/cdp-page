@@ -38,3 +38,5 @@ html,body{overflow-x:clip}
 .timing-note{max-width:none;margin:22px 0 0;text-align:left;font-size:14px;line-height:1.55;font-style:italic;color:#555b61}
 /* getting-started cards: every row lines up across the three cards (shared rows via subgrid) */
 .grid.steps3{row-gap:0}.grid.steps3>.card.step{display:grid;grid-template-rows:subgrid;grid-row:span 7;align-content:start}
+/* why xponent cards: number, title and text line up across the three cards */
+.grid.why3{row-gap:0}.grid.why3>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-content:start}
