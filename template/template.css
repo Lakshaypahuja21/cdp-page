@@ -40,3 +40,5 @@ html,body{overflow-x:clip}
 .grid.steps3{row-gap:0}.grid.steps3>.card.step{display:grid;grid-template-rows:subgrid;grid-row:span 7;align-content:start}
 /* why xponent cards: number, title and text line up across the three cards */
 .grid.why3{row-gap:0}.grid.why3>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;align-content:start}
+/* outcome cards: title and text line up across the four cards */
+.grid.out4{row-gap:0}.grid.out4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 2;align-content:start}
