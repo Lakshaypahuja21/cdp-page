@@ -109,3 +109,6 @@ html,body{overflow-x:clip}
 /* why xponent: v2 360 block with four points */
 .t360r{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:16px}.t360r .card h3{font-size:17px;line-height:1.3;margin-bottom:8px}.t360r .card p{font-size:15px;margin:0}
 @media(max-width:850px){.t360r{grid-template-columns:1fr;grid-template-rows:none}}
+
+/* get-started timing pill stays on one line on mid-width screens */
+@media(max-width:1250px) and (min-width:851px){.steps3>.card.step>b{font-size:12.5px;padding:5px 10px;letter-spacing:-.1px}}
