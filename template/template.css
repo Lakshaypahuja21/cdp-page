@@ -112,3 +112,8 @@ html,body{overflow-x:clip}
 
 /* get-started timing pill stays on one line on mid-width screens */
 @media(max-width:1250px) and (min-width:851px){.steps3>.card.step>b{font-size:12.5px;padding:5px 10px;letter-spacing:-.1px}}
+
+/* contrast fixes: small orange text darkened, white on orange raised above 4.5:1 */
+.t360l .pills i{color:#b9401c}
+.startpill{background:#c94a1c}
+a em{color:#b9401c}

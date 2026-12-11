@@ -88,3 +88,10 @@ summary::marker{color:var(--tpl-orange)}
 .sc.tile .res span{display:block;font:700 11px Arial;letter-spacing:1.4px;text-transform:uppercase;color:#8a8f94;margin-bottom:3px}
 .gfx .pill{font-size:14px!important;line-height:20px!important;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:8px 18px!important;border-radius:8px!important;width:auto!important;max-width:90%}
 @media(max-width:850px){.row .sc.tile{padding:24px 22px 22px!important}.sc.tile h2{font-size:23px}}
+
+/* contrast fixes */
+.cta .btn.line,.cta a.btn.line.big{background:transparent!important;color:#fff!important;border:2px solid #fff!important}
+.cta .btn.line:hover{background:#fff!important;color:#202124!important}
+.passbar p{color:#d0d3d6!important}
+.sc.tile .num{color:#f15f2e!important}
+.sc.tile .res span{color:#6b7075!important}
