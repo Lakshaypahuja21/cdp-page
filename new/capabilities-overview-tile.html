@@ -478,6 +478,8 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 .band.mint{background:var(--mint)}
 /* contrast pass: outline buttons on coloured planes */
 .scope .btn.ghost,.approach .btn.ghost,.run .btn.ghost,.hero .btn.ghost{color:var(--ink);border-color:var(--ink)}
+
+.pdone{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:20px;padding-top:18px;border-top:1px solid #d8d8d8}.pdone b{display:block;font-family:"Gilroy-Bold",Arial,sans-serif;font-size:16px;line-height:22px;color:var(--orange-ink);margin-bottom:4px}.pdone span{display:block;font-size:16px;line-height:24px;color:#555}.pdone+.psrc{margin-top:16px}@media (max-width:720px){.pdone{grid-template-columns:1fr}}
 </style>
 </head>
 <body id="top">
@@ -689,13 +691,13 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   <article class="ptile" id="proof">
     <figure class="pmedia"><img src="assets/img/oroton-fragmented-identities.webp" width="900" height="600" loading="lazy" alt="Illustration: the same shopper appears under a different identity in web, point-of-sale, mobile, email and warehouse systems"><figcaption>Before: the same shopper, a different identity in every system.</figcaption></figure>
     <div class="pbody">
-      <p class="eyebrow">Proof &middot; Published case study</p>
-      <h3 id="proofh">Oroton: 34 million fragmented records became 1.34 million real customers</h3>
+      <p class="eyebrow">Proof &middot; Foundation and activation</p>
+      <h3 id="proofh">Oroton: one trusted customer record, built and put to work</h3>
       <p class="plede">Australia&rsquo;s oldest luxury fashion house could recognise only 8% of its shoppers. After rebuilding its customer foundation with Xponent, 42% are known customers.</p>
       <ul class="pfig"><li><b>8% &rarr; 42%</b><span>known-customer rate</span></li><li><b>~34M &rarr; ~1.34M</b><span>unified customer profiles</span></li><li><b>~90M+</b><span>records backfilled</span></li></ul>
-      <p class="psum">One governed record per customer, built on a single Universal Customer ID, explicit survivorship rules and guardrails against bad merges.</p>
-      <p class="psrc">Source: published Twilio customer story. Xponent was the data and AI delivery partner.</p>
-      <div class="act"><a class="btn solid" href="https://customers.twilio.com/en-us/oroton" target="_blank" rel="noopener">Read the full story</a></div>
+      <div class="pdone"><div><b>Foundation</b><span>One governed record per customer, built on a single Universal Customer ID, explicit survivorship rules and guardrails against bad merges.</span></div><div><b>Activation</b><span>Customer traits and audiences built on that record and refreshed on a schedule in the email and paid-media tools.</span></div></div>
+      <p class="psrc">Figures: published Twilio customer story. Xponent was the data and AI delivery partner.</p>
+      <div class="act"><a class="btn solid" href="https://customers.twilio.com/en-us/oroton" target="_blank" rel="noopener">Read the published case study</a></div>
     </div>
   </article>
 </div></section>
