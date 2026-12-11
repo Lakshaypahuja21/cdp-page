@@ -98,3 +98,5 @@ html,body{overflow-x:clip}
 /* contact: full-width dark band */
 #contact{background:#202124;color:#fff}#contact .contact{padding:0;border-radius:0;background:transparent}
 @media(max-width:850px){.team360{grid-template-columns:1fr}.grid.acc3{grid-template-columns:1fr}}
+/* walk-through: numbers band, explore more */
+.subh.first{margin-top:36px}.statband{display:grid;grid-template-columns:repeat(3,1fr);background:#202124;border-radius:12px;margin-top:16px;overflow:hidden}.statband>div{padding:30px 34px;border-left:1px solid rgba(255,255,255,.14)}.statband>div:first-child{border-left:0}.statband strong{display:block;font-size:clamp(28px,3.2vw,44px);line-height:1.1;color:#fbaa25}.statband span{display:block;color:#fff;font-size:15px;margin-top:8px}.bandsrc{font-size:13px;color:#555b61;margin:10px 0 28px}.grid.why3{margin-top:0}.exh+.ptile{margin-top:28px}@media(max-width:850px){.statband{grid-template-columns:1fr}.statband>div{border-left:0;border-top:1px solid rgba(255,255,255,.14)}.statband>div:first-child{border-top:0}}
