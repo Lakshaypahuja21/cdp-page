@@ -488,7 +488,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
       <p class="kicker">CDP Transformation</p>
       <h1 id="h1">Customer <em>Foundation</em></h1>
       <p class="lede">A single customer view: one trusted record per customer, built from every system that holds their details. We connect the sources, match the records and keep the record owned and measured.</p>
-      <div class="btns"><a class="btn white big" href="index.html#contact">Build Your Customer Foundation</a><a class="btn ghost big" href="#record">See what the record looks like</a></div>
+      <div class="btns"><a class="btn white big" href="index.html#contact">Build Your Customer Foundation</a><a class="btn ghost big" href="#covers">See what it covers</a></div>
     </div>
     <svg class="art" viewBox="0 0 640 440" role="img" aria-label="Customer Foundation: Sources, Matching rules, Trusted record"><rect width="640" height="440" fill="#202124"/><circle cx="320" cy="230" r="205" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="2"/><circle cx="320" cy="230" r="140" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="4 8"/><g stroke="#fff" stroke-opacity=".7" stroke-width="2.5" stroke-dasharray="3 7" fill="none"><path d="M320 230 L320 82"/><path d="M320 230 L500 330"/><path d="M320 230 L140 330"/></g><g font-family="Gilroy-Bold,Arial,sans-serif" font-size="17" text-anchor="middle"><rect x="245" y="60" width="150" height="44" rx="22" fill="#fff"/><text x="320" y="88" fill="#b9401c">Sources</text><rect x="425" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="500" y="336" fill="#b9401c">Matching rules</text><rect x="65" y="308" width="150" height="44" rx="22" fill="#fff"/><text x="140" y="336" fill="#b9401c">Trusted record</text></g><circle cx="320" cy="230" r="82" fill="#fbaa25"/><circle cx="320" cy="230" r="68" fill="#f15f2e"/><text x="320" y="225" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Customer</text><text x="320" y="247" text-anchor="middle" font-family="Gilroy-Bold,Arial,sans-serif" font-size="18" fill="#fff" style="fill:#202124">Foundation</text></svg>
   </div>
@@ -499,7 +499,7 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
 <div class="whathead"><h2>What the Customer Foundation covers</h2>
   <p>Three parts that work together or on their own. Take all three, or only the part your data needs.</p></div>
 
-<section class="band peach" aria-labelledby="s1"><div class="row">
+<section class="band peach" id="covers" aria-labelledby="s1"><div class="row">
   <div class="sc"><h2 id="s1">Connect Your Customer Systems: Every Source Brought Together</h2>
     <p>We connect each system that holds customer data, such as point-of-sale systems, web orders, the email platform, the mobile app and consent records. We then clean and standardise the details into one agreed customer model. Each source is documented with its owner, its refresh schedule and the details it uses to identify a customer, such as email address, phone number or customer number. The connections are built to carry sales, web and app activity and in-person data, so the record stays current.</p></div>
   <div class="gfx"><div class="pill">Connecting Systems</div>
@@ -523,116 +523,10 @@ a.pbox.link:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
   </div>
 </div></section>
 
-<section class="lower" id="matching" aria-labelledby="mxh"><div class="in">
-  <h2 id="mxh">Matching rules in action</h2>
-  <p class="intro">Rules run in order: customer number first, then email, then phone and name. Five fictional examples show what each rule decides, including what happens when the evidence is not strong enough.</p>
-  <div class="mx">
-    <div class="mh"><span>Record A</span><span>Record B</span><span>What they share</span><span>Outcome</span></div>
-    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>Customer no. 1042, web account</small></div><div data-l="Record B"><b>J. Smith</b><small>Customer no. 1042, point of sale</small></div><div data-l="What they share">The same customer number</div><div data-l="Outcome" class="oc"><span class="chipx ok">Combined</span><small>Rule 1: customer number is trusted first</small></div></div>
-    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>jane.s@example.com, email list</small></div><div data-l="Record B"><b>J. Smith</b><small>jane.s@example.com, mobile app</small></div><div data-l="What they share">The same email and a similar name</div><div data-l="Outcome" class="oc"><span class="chipx ok">Combined</span><small>Rule 2: email address</small></div></div>
-    <div class="mr"><div data-l="Record A"><b>Mark Lee</b><small>lee.family@example.com</small></div><div data-l="Record B"><b>Anna Lee</b><small>lee.family@example.com</small></div><div data-l="What they share">The same email, different first names</div><div data-l="Outcome" class="oc"><span class="chipx no">Kept apart</span><small>Never combine: a shared family email</small></div></div>
-    <div class="mr"><div data-l="Record A"><b>Jane Smith</b><small>+61 4xx xxx 111</small></div><div data-l="Record B"><b>Jane Smyth</b><small>+61 4xx xxx 111</small></div><div data-l="What they share">The same phone and a close but different surname</div><div data-l="Outcome" class="oc"><span class="chipx rv">Review queue</span><small>A person decides</small></div></div>
-    <div class="mr"><div data-l="Record A"><b>Sam Jones</b><small>Web visitor, no other details</small></div><div data-l="Record B"><b>No match found</b><small></small></div><div data-l="What they share">Nothing to match on</div><div data-l="Outcome" class="oc"><span class="chipx un">Stays unmatched</span><small>Counted in the weekly report</small></div></div>
-  </div>
-  <p class="mnote"><b>Not every record can be matched.</b> When the evidence is not strong enough, nothing is combined. The pair goes to a review queue where a person decides with the evidence in front of them, the decision is logged, and records that cannot be matched stay apart and are counted every week.</p>
-</div></section>
-
 <section class="scope" aria-labelledby="scoph"><div class="in">
   <div><h2 id="scoph">Not sure which part you need?</h2>
     <p>Tell us where your customer data is today. We will sort it into what to fix now, what can wait and what you can skip.</p></div>
   <a class="btn white big" href="index.html#contact">Book a 30-Minute Conversation</a>
-</div></section>
-
-<section class="lower fit" aria-labelledby="fith"><div class="in">
-  <h2 id="fith">Is this the right moment?</h2>
-  <p class="intro">A foundation pays off when the same customer is hard to see. It can wait when the problem is somewhere else.</p>
-  <div class="pair">
-    <article class="asset"><h3>This fits when</h3>
-      <ul>
-        <li>Customer records sit in several systems that disagree</li>
-        <li>The same person appears more than once</li>
-        <li>Teams report different customer counts</li>
-        <li>AI or audience work is waiting on data you can trust</li>
-      </ul></article>
-    <article class="asset no"><h3>This can wait when</h3>
-      <ul>
-        <li>One broken connection explains the gap</li>
-        <li>The details are wrong at the point of entry, and that needs fixing first</li>
-        <li>No one will own the rules once they are live</li>
-      </ul>
-      <p class="more">Not sure which applies? Start with the <a href="cdp-health-checkup.html">Agentic CDP Assessment</a>. Record already trusted? Go straight to <a href="ai-customer-intelligence.html">Customer Intelligence</a> or <a href="audience-activation.html">Audience Activation</a>.</p></article>
-  </div>
-</div></section>
-
-<section class="lower grey" id="vs" aria-labelledby="vsh"><div class="in">
-  <h2 id="vsh">Customer Foundation or the assessment?</h2>
-  <p class="intro">They answer different questions, and you can begin with either.</p>
-  <div class="pair">
-    <article class="asset"><h3>Agentic CDP Assessment</h3><p class="k">Tells you what to fix</p><ul><li>Reviews the CDP account you already have</li><li>Scores quality and maturity, with evidence behind every finding</li><li>Hands you a ranked plan: scorecard, flow map, fix list and findings report</li></ul><p class="more"><a href="cdp-health-checkup.html">See the assessment &rarr;</a></p></article>
-    <article class="asset"><h3>Customer Foundation</h3><p class="k">Does the building</p><ul><li>Connects every source and shapes one customer model</li><li>Builds and tests the matching, with a review queue for uncertain matches</li><li>Delivers the working record, its owners and a weekly quality report</li></ul></article>
-  </div>
-  <p class="mnote2">An assessment&rsquo;s findings are a ready starting point for the foundation, but neither depends on the other.</p>
-</div></section>
-
-<section class="band grey" id="record" aria-labelledby="pfh"><div class="head">
-  <h2 id="pfh">What the working record looks like</h2>
-  <p>An illustrative example with fictional details. Every value shows where it came from and which rule chose it.</p>
-</div>
-<div class="mergev">
-  <div class="srcs"><p class="eyebrow">Three records</p><div class="src"><b>Web account</b><small>jane.s@example.com</small></div><div class="src"><b>Mobile app</b><small>+61 4xx xxx 111</small></div><div class="src"><b>Point of sale</b><small>Jane Smith, customer no. 1042</small></div></div>
-  <div class="arw"><i>&rarr;</i>matched by customer number, then email</div>
-  <div class="rec"><p class="eyebrow">One customer record</p><div class="fr"><span>Name</span><div><b>Jane Smith</b><small>From point of sale &middot; customer number rule &middot; owner: Sales operations</small></div></div><div class="fr"><span>Email</span><div><b>jane.s@example.com</b><small>From web account &middot; wins for email &middot; owner: Marketing</small></div></div><div class="fr"><span>Phone</span><div><b>+61 4xx xxx 111</b><small>From mobile app &middot; only source &middot; owner: Marketing</small></div></div><div class="fr"><span>Consent</span><div><b>Email yes, SMS no</b><small>From consent records &middot; wins for consent &middot; owner: Privacy</small></div></div><p class="foot">Last updated this week. Every change is logged against the rule that made it.</p></div>
-</div></section>
-
-<section class="approach" aria-labelledby="runh"><div class="in">
-  <h2 id="runh">How it runs</h2>
-  <p class="big">Every foundation engagement follows four steps. The first two end in a written customer model and rules, so you see the plan before anything is built. If you have already had our assessment, we start from its findings.</p>
-  <button type="button" class="btn ghost allbtn" id="runall" aria-pressed="false">Open all steps</button>
-  <div class="acc">
-    <details open><summary><span class="n">Step 1</span><span class="tt"><b>Audit</b><small>Find where one person sits under several records</small></span></summary>
-      <div class="body"><p><b>What we do</b> We list the systems that hold customer details, what each can hand over, and where one person sits under several records.</p>
-      <p><b>What you hold</b> A map of your sources, with the duplicates and gaps marked.</p>
-      <p><b>What we need</b> Access to the source systems and one person who knows each.</p>
-      <span class="tag">Shortened after our assessment</span></div></details>
-    <details><summary><span class="n">Step 2</span><span class="tt"><b>Design</b><small>Agree the customer model before anything is built</small></span></summary>
-      <div class="body"><p><b>What we do</b> We agree the customer model, which source wins when details conflict, and who owns each field.</p>
-      <p><b>What you hold</b> A written customer model and matching rules to read before any build starts.</p>
-      <p><b>What we need</b> Decisions from the people who own each field.</p></div></details>
-    <details><summary><span class="n">Step 3</span><span class="tt"><b>Build and test</b><small>Connect the sources and prove the matching</small></span></summary>
-      <div class="body"><p><b>What we do</b> We connect the sources, build the matching and test it on a sample of real records before it runs on everything.</p>
-      <p><b>What you hold</b> A tested matching process that matches your sample correctly.</p>
-      <p><b>What we need</b> A few people to check the sample matches.</p></div></details>
-    <details><summary><span class="n">Step 4</span><span class="tt"><b>Hand over</b><small>Your team runs it</small></span></summary>
-      <div class="body"><p><b>What we do</b> We hand over the working record, the written rules and the weekly quality report, and show your team how to run them.</p>
-      <p><b>What you hold</b> A record your team can run and explain.</p>
-      <p><b>What we need</b> The named owners, ready to take it on.</p></div></details>
-  </div>
-</div></section>
-
-<section class="lower" id="why-xponent" aria-labelledby="wxh"><div class="in">
-  <h2 id="wxh">Why Xponent for your customer foundation</h2>
-  <div class="quad">
-    <article class="asset"><h3>Starts From Your Systems</h3><p>We start from the CDP and data you already have, so the record is built on what your team already uses.</p></article>
-    <article class="asset"><h3>One team, design to build</h3><p>The people who design the customer model also build the connections and the matching, so nothing is lost between a plan and a working record.</p></article>
-    <article class="asset"><h3>Written down and handed over</h3><p>Rules, measures and controls are documented and handed over, so your team can run them.</p></article>
-    <article class="asset"><h3>Finished when the record holds</h3><p>The work is complete when the record follows the agreed rules and the weekly figures show it holding, not when a document is delivered.</p></article>
-  </div>
-</div></section>
-
-<section class="deliver" aria-labelledby="dh"><div class="in">
-  <h2 id="dh">What you get</h2>
-  <div class="depth"><p class="h">Built and running</p></div>
-  <div class="dgrid">
-    <article class="asset"><div class="fprev"><div class="hd"><span>Connected sources</span><span>Illustrative</span></div><div class="r"><span>Point of sale</span><span class="tg ok">Connected</span></div><div class="r"><span>Web orders</span><span class="tg ok">Connected</span></div><div class="r"><span>Email platform</span><span class="tg ok">Connected</span></div><div class="r"><span>Mobile app</span><span class="tg ok">Connected</span></div></div><h3>Connected sources</h3><p>Each customer system feeding the record on its own schedule.</p></article>
-    <article class="asset"><div class="fprev"><div class="hd"><span>Review queue</span><span>Illustrative</span></div><div class="r"><span>Pair 1: same phone, close surname</span><span class="tg">Waiting</span></div><div class="r"><span>Pair 2: same email, similar name</span><span class="tg ok">Combined</span></div><div class="r"><span>Pair 3: shared family email</span><span class="tg big">Kept apart</span></div><div class="r"><span>Every decision</span><span>Logged</span></div></div><h3>Working matching</h3><p>Rules running on your data, with a review queue for uncertain matches.</p></article>
-    <article class="asset"><div class="fprev"><div class="hd"><span>Weekly quality report</span><span>Illustrative</span></div><div class="r"><span>Customers matched across systems</span><span class="tg ok">Steady</span></div><div class="r"><span>Duplicate records</span><span class="tg">Falling</span></div><div class="r"><span>Customers left unmatched</span><span class="tg">Steady</span></div></div><h3>Live customer record</h3><p>One record per customer, with field owners, a change log and a weekly quality report.</p></article>
-  </div>
-  <div class="depth"><p class="h">Written down</p></div>
-  <div class="dgrid">
-    <article class="asset"><div class="fprev"><div class="hd"><span>Customer systems</span><span>Illustrative</span></div><div class="r3"><b>System</b><b>Owner</b><b>Updates</b></div><div class="r3"><span>Point of sale</span><span>Operations</span><span>Daily</span></div><div class="r3"><span>Web orders</span><span>E-commerce</span><span>On change</span></div><div class="r3"><span>Email platform</span><span>Marketing</span><span>Daily</span></div></div><h3>List of customer systems</h3><p>Every system that holds customer details, with its owner, how often it updates and the details it uses to identify a customer.</p></article>
-    <article class="asset"><div class="fprev"><div class="hd"><span>Matching rules</span><span>Illustrative</span></div><div class="r"><span>Rule 1: customer number</span><span class="tg ok">Trusted first</span></div><div class="r"><span>Rule 2: email, similar name</span><span class="tg">Then this</span></div><div class="r"><span>Shared family email</span><span class="tg big">Never combine</span></div><div class="r"><span>Approved by</span><span>Customer data owner</span></div></div><h3>Matching rules</h3><p>Written rules for matching records, approved by business owners.</p></article>
-    <article class="asset"><div class="fprev"><div class="hd"><span>Record specification</span><span>Illustrative</span></div><div class="r3"><b>Field</b><b>Owner</b><b>Source wins</b></div><div class="r3"><span>Email</span><span>Marketing</span><span>Web account</span></div><div class="r3"><span>Consent</span><span>Privacy</span><span>Consent records</span></div><div class="r"><span>Change log</span><span class="tg ok">On</span></div></div><h3>Customer record specification</h3><p>Fields, ownership, source priority and the change log.</p></article>
-  </div>
 </div></section>
 
 <section class="lower grey" id="faq" aria-labelledby="faqh"><div class="in">
