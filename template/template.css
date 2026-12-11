@@ -50,3 +50,6 @@ html,body{overflow-x:clip}
 .grid.chal6>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0;align-content:start}
 /* proof tile caption: picture fills the left panel, caption flush along the bottom */
 .pmedia{justify-content:flex-start}.pmedia img{flex:1 1 auto;min-height:0;width:100%;height:auto;object-fit:contain;object-position:center}.pmedia figcaption{flex:none;margin-top:0}
+/* proof tile: what was done, foundation and activation side by side */
+.pdone{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-top:20px;padding-top:18px;border-top:1px solid #dedede}.pdone b{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#b9401c;margin-bottom:6px}.pdone span{display:block;font-size:15px;line-height:1.55;color:#555b61}@media(max-width:600px){.pdone{grid-template-columns:1fr}}
+.pbody .pdone+.psrc{margin-top:16px}
