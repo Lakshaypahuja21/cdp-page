@@ -65,3 +65,36 @@ html,body{overflow-x:clip}
 .part strong{display:block;font-size:19px;line-height:1.3;margin:2px 0}.part .t{display:block;font-weight:700;font-size:14px;color:#202124;margin-bottom:4px}
 .part .d{display:block;font-size:15px;line-height:1.55;color:#555b61}
 @media(max-width:1000px){.grid.path3{grid-template-columns:1fr;row-gap:36px}.grid.path3>.card.pstage:not(:last-child)::after{content:"\2193";right:auto;left:0;top:auto;bottom:-34px;width:100%}.grid.path3>.card.pstage{grid-row:auto;display:block}}
+/* ---- adapted from template v2 ---- */
+.learn{display:inline-block;color:#b9401c;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.learn:hover{color:#f15f2e}
+/* approach: label, outcome-led title, one sentence, one link */
+.grid.apr4{row-gap:0}.grid.apr4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;align-content:start}
+.grid.apr4 .learn{align-self:end;margin-top:6px}
+/* what it unlocks: number and icon on the first line */
+.grid.unl4{row-gap:0}.grid.unl4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0;align-content:start}
+.icrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.icrow .ico{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;background:#fff;border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.1)}
+.icrow .num{color:#f15f2e;font-size:24px;font-weight:700}
+/* why xponent: one-team formula and accelerators */
+.team360{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;align-items:stretch;background:#fff;border:1px solid #dedede;border-radius:12px;padding:32px;margin-top:28px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+.t360l h3{font-size:26px;line-height:1.25;margin:4px 0 18px}
+.t360l .pills{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:16px}
+.t360l .pills span{background:#fff;border:1px solid #dedede;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px}
+.t360l .pills i{font-style:normal;color:#f15f2e;font-weight:700}
+.t360r{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.subh{margin:44px 0 0;font-size:22px}
+.grid.acc3{grid-template-columns:repeat(3,1fr);row-gap:0}.grid.acc3>.card{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;align-content:start}
+.grid.acc3 .learn{align-self:end}
+/* related services and the case study card */
+.relsplit+.ptile{margin-top:44px}
+/* step cards: START HERE pill, duration pill, ticks */
+.startpill{float:right;background:#f15f2e;color:#fff;border-radius:999px;padding:4px 12px;font-size:11px;letter-spacing:1.2px;font-weight:700;margin-top:-4px}
+.steps3>.card.step>b{justify-self:start;align-self:center;display:inline-block;padding:5px 14px;border:1px solid #dedede;border-radius:999px;background:#fff;font-size:14px;margin-bottom:10px}
+.steps3>.card.step>small:nth-child(5){border-top:1px solid #e3e3e3;padding-top:14px;margin-top:6px}
+.steps3 ul{list-style:none;padding:0}.steps3 li{position:relative;padding-left:28px;margin-bottom:8px}
+.steps3 li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f15f2e' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") no-repeat center/contain}
+.steps3>.card.step>p:last-child{font-size:14px}
+/* contact: full-width dark band */
+#contact{background:#202124;color:#fff}#contact .contact{padding:0;border-radius:0;background:transparent}
+@media(max-width:850px){.team360{grid-template-columns:1fr}.grid.acc3{grid-template-columns:1fr}}
