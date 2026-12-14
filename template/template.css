@@ -117,3 +117,6 @@ html,body{overflow-x:clip}
 .t360l .pills i{color:#b9401c}
 .startpill{background:#c94a1c}
 a em{color:#b9401c}
+
+/* challenges: a seventh card runs the full width so the grid ends 3 + 3 + 1 */
+.grid.chal6>.card:nth-child(7){grid-column:1/-1}.grid.chal6>.card:nth-child(7)>p{max-width:760px}
