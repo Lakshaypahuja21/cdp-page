@@ -72,7 +72,7 @@ html,body{overflow-x:clip}
 .grid.apr4{row-gap:0}.grid.apr4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;align-content:start}
 .grid.apr4 .learn{align-self:end;margin-top:6px}
 /* what it unlocks: number and icon on the first line */
-.grid.unl4{row-gap:0}.grid.unl4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0;align-content:start}
+.grid.unl4{row-gap:0}.grid.unl4>.card{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0;align-content:start}
 .icrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
 .icrow .ico{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;background:#fff;border-radius:10px;box-shadow:0 3px 12px rgba(0,0,0,.1)}
 .icrow .num{color:#f15f2e;font-size:24px;font-weight:700}
@@ -169,3 +169,6 @@ a em{color:#b9401c}
 .t360l .skills-m{display:none}
 @media(max-width:850px){.team360{grid-template-columns:1fr}}
 @media(max-width:700px){.t360l .t360art{display:none}.t360l .skills-m{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}.t360l .skills-m li{background:#fff;border:1px solid #dedede;border-radius:999px;padding:7px 16px;font-weight:700;font-size:14px}}
+
+/* what changes for marketing: the icon and the heading share one row, no number */
+.unl4 .icrow{justify-content:flex-start;gap:16px;margin-bottom:14px}.unl4 .icrow .ico{flex:none}.unl4 .icrow h3{margin:0;flex:1;min-width:0;font-size:18px;line-height:1.28}
