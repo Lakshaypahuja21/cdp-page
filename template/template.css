@@ -153,3 +153,12 @@ a em{color:#b9401c}
 .pstages li:not(:last-child)::after{content:"→";color:#b9401c;font-weight:700;margin-left:12px}
 .pstages p{margin:0;font-size:16px;line-height:1.55;color:#555b61}
 .pstages+.psrc{margin-top:16px}
+
+/* proof tile: the figures sit in a full-width bold row at the bottom of the tile */
+.ptile .pband{grid-column:1/-1;border-top:1px solid #dedede;background:#fff}
+.ptile .pband .pfig{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.ptile .pband .pfig li{padding:26px 34px 28px;border-left:1px solid #ececec}
+.ptile .pband .pfig li:first-child{border-left:0}
+.ptile .pband .pfig b{font-size:clamp(26px,3.2vw,46px);line-height:1.05;font-weight:700;color:#c94a1c;letter-spacing:-1px;white-space:nowrap}
+.ptile .pband .pfig span{margin-top:6px;font-size:16px;font-weight:700;color:#202124}
+@media(max-width:850px){.ptile .pband .pfig{grid-template-columns:1fr}.ptile .pband .pfig li{border-left:0;border-top:1px solid #ececec;padding:18px 20px}.ptile .pband .pfig li:first-child{border-top:0}}
