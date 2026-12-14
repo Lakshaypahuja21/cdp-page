@@ -95,3 +95,10 @@ summary::marker{color:var(--tpl-orange)}
 .passbar p{color:#d0d3d6!important}
 .sc.tile .num{color:#f15f2e!important}
 .sc.tile .res span{color:#6b7075!important}
+
+/* full-width closing banner (trial): edge to edge at the foot of the page, like the landing page contact band */
+.cta{margin:0!important;border-radius:0!important;padding:76px max(5%,calc((100% - 1240px)/2))!important;width:100%}
+.cta h2{font-size:clamp(28px,3.4vw,44px)!important;line-height:1.15!important;margin:0 0 14px!important}
+.cta p{font-size:18px!important;max-width:720px!important;margin:0 0 8px!important}
+.cta .btns{margin-top:26px!important}
+@media(max-width:600px){.cta{padding:48px 6%!important}}
