@@ -125,3 +125,7 @@ a em{color:#b9401c}
 .apr4>.card:first-child{grid-column:1/-1}.apr4>.card:first-child>p{max-width:760px}.apr4{row-gap:22px}.apr4>.card:first-child{margin-bottom:0}
 
 .grid.apr4>.card:first-child{margin-bottom:22px}
+
+/* proof tile: five short lines instead of two boxes */
+.pdone.lines{grid-template-columns:1fr;gap:0;padding-top:6px}.pdone.lines>div{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:baseline;padding:10px 0;border-bottom:1px solid #eee}.pdone.lines>div:last-child{border-bottom:0}.pdone.lines b{margin:0}
+@media(max-width:600px){.pdone.lines>div{grid-template-columns:1fr;gap:2px}}
