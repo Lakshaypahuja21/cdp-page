@@ -71,6 +71,7 @@
 .pk li{padding-left:28px;position:relative;font-size:15.5px;color:var(--mu)}.pk li b{color:var(--ink);display:block}
 .pk li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f15f2e' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") no-repeat center/contain}
 .next-line{margin-top:18px;font-size:15.5px;color:var(--mu)}
+.facts{margin:20px 0 0;padding-top:16px;border-top:1px solid #ececec;display:grid;gap:10px}.facts div{display:grid;grid-template-columns:78px 1fr;gap:12px;align-items:baseline}.facts dt{font:700 11px Arial;letter-spacing:1.2px;text-transform:uppercase;color:#6b7075}.facts dd{margin:0;font-size:15px;color:var(--ink)}
 .finds{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;margin:0;padding:0}
 .finds li{background:#fff;border:1px solid #dedede;border-top:3px solid var(--o);border-radius:10px;padding:18px 20px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
 .finds b{display:block;font-size:17px;margin-bottom:4px;color:var(--ink)}.finds span{font-size:15px;color:var(--mu)}
@@ -136,9 +137,9 @@
   <p class="intro">Two parts. The Audit includes everything in the Assessment.</p>
   <div class="two">
     <article class="pk"><span class="tm">5 to 7 business days</span><h3>Health &amp; Maturity Assessment</h3><p class="sub">Find the issues.</p>
-      <ul><li><b>Maturity snapshot</b>Your data, customer profiles and channels each scored on one maturity scale.</li><li><b>Scorecard with evidence</b>Every measure rated, with the evidence behind the rating.</li><li><b>Findings at a glance</b>What we found, why it matters and what to fix first.</li></ul></article>
+      <ul><li><b>Maturity snapshot</b>Your data, customer profiles and channels each scored on one maturity scale.</li><li><b>Scorecard with evidence</b>Every measure rated, with the evidence behind the rating.</li><li><b>Findings at a glance</b>What we found, why it matters and what to fix first.</li></ul><dl class="facts"><div><dt>Led by</dt><dd>A senior CDP consultant, with our AI assessment agent</dd></div><div><dt>Scope</dt><dd>Your production CDP workspace and its main profile space</dd></div><div><dt>Access</dt><dd>Read-only, revoked when we finish</dd></div></dl></article>
     <article class="pk"><span class="tm">2 weeks &middot; includes the Assessment</span><h3>Architecture Audit</h3><p class="sub">Identify the fix.</p>
-      <ul><li><b>Recommendations and designs</b>Validated designs for the issues you agree to fix first.</li><li><b>Target architecture</b>How customer data flows today, and how it should flow.</li><li><b>Implementation roadmap</b>Sequenced into now, next and later, with open dependencies noted.</li></ul></article>
+      <ul><li><b>Recommendations and designs</b>Validated designs for the issues you agree to fix first: tracking plan changes, destination mappings, identity rules, consent setup and one shared schema.</li><li><b>Target architecture</b>How customer data flows today, and how it should flow.</li><li><b>Implementation roadmap</b>Sequenced into now, next and later, with open dependencies noted.</li></ul><dl class="facts"><div><dt>Led by</dt><dd>A senior solution architect, with our AI assessment agent</dd></div><div><dt>Scope</dt><dd>Up to 10 sources, 1 workspace, 1 warehouse and 8 stakeholders</dd></div><div><dt>Access</dt><dd>Read-only, revoked when we finish</dd></div></dl></article>
   </div>
   <p class="next-line">What comes next, implementation and activation, is scoped after the assessment. Contained issues can go straight to a targeted fix.</p>
 </div></section>
