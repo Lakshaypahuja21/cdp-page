@@ -173,5 +173,5 @@ a em{color:#b9401c}
 /* what changes for marketing: the icon and the heading share one row, no number */
 .unl4 .icrow{justify-content:flex-start;gap:16px;margin-bottom:14px}.unl4 .icrow .ico{flex:none}.unl4 .icrow h3{margin:0;flex:1;min-width:0;font-size:18px;line-height:1.28}
 
-/* what changes for marketing: the card text is justified (LP, 15 Dec); headings stay left */
-.unl4>.card>p{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+/* what changes for marketing: whole words only, no hyphenation, left aligned, lines wrapped so a last line is not a lone word */
+.unl4>.card>p{text-align:left;hyphens:none;-webkit-hyphens:none;overflow-wrap:normal;word-break:normal;text-wrap:pretty}
