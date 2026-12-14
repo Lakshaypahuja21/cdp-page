@@ -145,3 +145,11 @@ a em{color:#b9401c}
 .grid.apr4>.card:nth-child(5){grid-column:4/6;grid-row:5/9;margin-top:20px}
 @media(max-width:1000px){.grid.four.apr4{grid-template-columns:1fr 1fr;column-gap:16px;row-gap:16px;margin-left:0;margin-right:0}.grid.apr4>.card:nth-child(n){grid-column:auto;grid-row:span 4;margin-top:0}}
 @media(max-width:600px){.grid.four.apr4{grid-template-columns:1fr}}
+
+/* proof tile: five stage tags and one sentence */
+.pstages{margin-top:20px;padding-top:18px;border-top:1px solid #dedede}
+.pstages ol{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}
+.pstages li{background:#fff;border:1px solid #dedede;border-radius:999px;padding:7px 16px;font:700 14px Arial;color:#202124}
+.pstages li:not(:last-child)::after{content:"→";color:#b9401c;font-weight:700;margin-left:12px}
+.pstages p{margin:0;font-size:16px;line-height:1.55;color:#555b61}
+.pstages+.psrc{margin-top:16px}
