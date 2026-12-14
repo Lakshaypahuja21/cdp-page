@@ -120,3 +120,8 @@ a em{color:#b9401c}
 
 /* challenges: a seventh card runs the full width so the grid ends 3 + 3 + 1 */
 .grid.chal6>.card:nth-child(7){grid-column:1/-1}.grid.chal6>.card:nth-child(7)>p{max-width:760px}
+
+/* approach: the assessment is a wide first card, then the four CDP phases in one row */
+.apr4>.card:first-child{grid-column:1/-1}.apr4>.card:first-child>p{max-width:760px}.apr4{row-gap:22px}.apr4>.card:first-child{margin-bottom:0}
+
+.grid.apr4>.card:first-child{margin-bottom:22px}
